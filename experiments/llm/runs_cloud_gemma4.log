@@ -1,0 +1,159 @@
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+60 calls written
+70 calls written
+80 calls written
+90 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 1, 150 files, Sat Nov  7 16:45:26 GST 2026
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+60 calls written
+70 calls written
+80 calls written
+90 calls written
+100 calls written
+110 calls written
+== HPC attempt 1, 260 files, 2026-11-07T21:12:08+0100
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+60 calls written
+70 calls written
+80 calls written
+90 calls written
+100 calls written
+110 calls written
+120 calls written
+130 calls written
+140 calls written
+150 calls written
+160 calls written
+170 calls written
+180 calls written
+190 calls written
+200 calls written
+210 calls written
+220 calls written
+230 calls written
+240 calls written
+250 calls written
+260 calls written
+270 calls written
+280 calls written
+290 calls written
+300 calls written
+310 calls written
+320 calls written
+330 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== HPC attempt 2, 590 files, 2026-11-08T06:44:57+0100
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+60 calls written
+70 calls written
+80 calls written
+90 calls written
+100 calls written
+110 calls written
+120 calls written
+130 calls written
+140 calls written
+150 calls written
+160 calls written
+170 calls written
+180 calls written
+190 calls written
+200 calls written
+210 calls written
+220 calls written
+230 calls written
+240 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== HPC attempt 3, 838 files, 2026-11-08T15:26:31+0100
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+60 calls written
+70 calls written
+80 calls written
+90 calls written
+100 calls written
+110 calls written
+120 calls written
+130 calls written
+140 calls written
+150 calls written
+160 calls written
+170 calls written
+180 calls written
+190 calls written
+200 calls written
+210 calls written
+220 calls written
+230 calls written
+240 calls written
+250 calls written
+260 calls written
+270 calls written
+280 calls written
+290 calls written
+300 calls written
+310 calls written
+320 calls written
+330 calls written
+340 calls written
+350 calls written
+360 calls written
+finished: 362 new records in runs_cloud/gemma-4-31b-it
+== done 1200 files 2026-11-09T01:14:40+0100
+== retry of 16 transient-error records (HTTP 500/timeout), laptop, Mon Nov  9 21:06:05 GST 2026
+10 calls written
+finished: 16 new records in runs_cloud\gemma-4-31b-it

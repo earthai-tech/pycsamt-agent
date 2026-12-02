@@ -1,0 +1,42 @@
+{
+ "task_id": "paper-v2-021",
+ "condition": "B5",
+ "kind": "code",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "aa3da08d6a7414532d232c6b8e6fe60e84449b2d2a86229246cc95008ac60b64",
+ "user_prompt": "pyCSAMT package context (authoritative; prefer these real names):\nRelated API (called by the top symbol):\n  - pycsamt.assistant.tools.repository.is_developer_question\n  - pycsamt.agents.metrics.looks_like_metric_query\n\n[1] MTLoaderAgent\n    (source: docs/source/user_guide/agents/foundation_agents.rst)\n``MTLoaderAgent`` loads MT, AMT, or CSAMT survey data into a pyCSAMT ``Sites``\nobject.  It accepts a single file, a directory, a list of paths, an existing\n``Sites`` object, or an EDI collection supported by the lower-level loading\nutilities.  ``sites`` is what every processing, inversion, and reporting\nagent downstream actually consumes -- everything else in ``data`` is a\nsummary of that same object, computed once so later steps and reports do\nnot each recompute it.\n\nTypical output keys:\n\n.. list-table::\n   :header-rows: 1\n   :widths: 30 70\n\n   * - Key\n     - Meaning\n   * - ``sites``\n     - Loaded ``Sites`` object for downstream agents.\n   * - ``station_names``\n     - Ordered station names. \u2026\n\n[2] pycsamt.agents.router.classify_intent_offline  \u2014  classify_intent_offline(text: str) -> tuple[str, float]\n    (source: pycsamt/agents/router.py)\nAPI: classify_intent_offline(text: str) -> tuple[str, float]\n  - text: str\n  -> tuple[str, float]\nClassify *text* into an intent without any LLM call.\n\nReturns ``(intent, confidence)``.  Fast and deterministic; used both as\nthe offline router backend and as the GUI pre-check that decides whether a\nmessage needs an EDI dataset (so questions/code/help never trip the data\nguard).\n\n[3] pycsamt.agents.ai_inversion.AIInversionAgent.execute  \u2014  execute(self, input_data: dict[str, Any]) -> AgentResult\n    (source: pycsamt/agents/ai_inversion.py)\nSymbol: pycsamt.agents.ai_inversion.AIInversionAgent.execute\n\nDocstring:\n\nCode:\n    def execute(self, input_data: dict[str, Any]) -> AgentResult:\n        self._last_cost = 0.0\n        t0 = time.time()\n        warnings: list[str] = []\n\n        # \u2500\u2500 check AI backend \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n        try:\n            from ..ai.inversion.inv1d import EMInverter1D\n            from ..backends import get_backend_instance\n            from ..forward.batch import (\n                ForwardDataset,\n                generate_dataset,\n            )\n\n            if get_backend_instance() is None:\n                raise ImportError(\n                    \"No DL backend available (torch \u2026\n\n[4] pycsamt.agents.inversion_backend.InversionBackendAgent.execute  \u2014  execute(self, input_data: dict[str, Any]) -> AgentResult\n    (source: pycsamt/agents/inversion_backend.py)\nSymbol: pycsamt.agents.inversion_backend.InversionBackendAgent.execute\n\nDocstring:\n\nCode:\n    def execute(self, input_data: dict[str, Any]) -> AgentResult:\n        self._last_cost = 0.0\n        t0 = time.time()\n        warnings: list[str] = []\n\n        try:\n            from ..inversion import (\n                InversionConfig,\n                available_backends,\n                run_inversion,\n            )\n        except ImportError as exc:\n            return AgentResult.failed(\n                f\"pycsamt.inversion not available: {exc}\",\n                hint=\"Ensure pycsamt.inversion is installed.\",\n                elapsed=time.time() - t0,\n            )\n\n        from ..emtools._core import e \u2026\n\n[5] pycsamt.agents\n    (source: pycsamt/agents/__init__.py)\nAI-assisted MT, AMT, and CSAMT workflow automation.\n\nAll agents are **lazy-loaded**: importing this module costs nothing unless\nyou actually instantiate an agent.  This keeps the base pycsamt import fast\neven when LLM libraries (``anthropic``, ``openai``, ``google-generativeai``)\nare not installed.\n\nAgent catalogue\n---------------\n:class:`ContextInputAgent`\n    Translate a natural-language request into a structured workflow config.\n:class:`MTLoaderAgent`\n    Load EDI / AVG / J files into a :class:`~pycsamt.site.Sites` object\n    with a per-station QC report.\n:class:`AgentCoordinator`\n    Chain agents into named workflows with checkpointing and cost tracking.\n:class:`DataQCAgent`\n    SNR sect \u2026\n\n[6] Inv2DAgent\n    (source: docs/source/user_guide/agents/ai_model_zoo_agents.rst)\n``Inv2DAgent`` performs 2-D profile inversion using a U-Net style model. It\nuses the whole station-frequency panel rather than treating stations as\nindependent columns, so it is useful when lateral continuity along a survey\nline is part of the modelling question. The input tensor has shape similar to\n:math:`(C,F,S)`, where :math:`C` is the feature channel count, :math:`F` the\nfrequency count, and :math:`S` the number of stations used by the profile\nwindow. The predicted section is\n:math:`\\hat M\\in\\mathbb{R}^{D\\times S}`, with :math:`D` depth cells.\n\nThe U-Net smoothness is learned from synthetic profile examples and from the\narchitecture. It should not be confused with the roughness penalty \u2026\n\nRequest: what does the QC agent check before inversion",
+ "context_chunk_ids": [
+  "docs/source/user_guide/agents/foundation_agents.rst:sec4",
+  "pycsamt/agents/router.py:282:371",
+  "pycsamt/agents/ai_inversion.py:179:515",
+  "pycsamt/agents/inversion_backend.py:119:355",
+  "pycsamt/agents/__init__.py:module",
+  "docs/source/user_guide/agents/ai_model_zoo_agents.rst:sec2"
+ ],
+ "context_index": null,
+ "context_chars": 4767,
+ "started": "2026-11-04T21:44:43",
+ "response": {
+  "text": "```python\nimport os\nfrom pycsamt.agents import DataQCAgent, MTLoaderAgent\n\n# Define path to survey line containing EDI files\ndata_line_dir = \"data/AMT/WILLY_DATA/LINE1\"\n\n# Step 1: Load survey data into a Sites object using MTLoaderAgent\nloader = MTLoaderAgent()\nload_result = loader.execute({\"path\": data_line_dir})\n\nif load_result.success:\n    sites = load_result.data.get(\"sites\")\n    print(\n        f\"Successfully loaded {len(sites)} stations for pre-inversion quality control.\"\n    )\n\n    # Step 2: Run DataQCAgent to perform pre-inversion checks (SNR, static shifts, bad values, out-of-range phase)\n    qc_agent = DataQCAgent()\n    qc_result = qc_agent.execute({\"sites\": sites})\n\n    if qc_result.success:\n        print(\"\\n--- Data Quality Control Report ---\")\n        for key, summary in qc_result.data.items():\n            print(f\"{key}: {summary}\")\n    else:\n        print(f\"QC Agent execution failed: {qc_result.error}\")\nelse:\n    print(f\"Failed to load survey data: {load_result.error}\")\n```",
+  "usage": {
+   "promptTokenCount": 1393,
+   "candidatesTokenCount": 296,
+   "totalTokenCount": 2696,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1393
+    }
+   ],
+   "thoughtsTokenCount": 1007,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "STOP",
+  "latency_s": 8.58887004852295
+ }
+}

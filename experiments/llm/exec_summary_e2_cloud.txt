@@ -1,0 +1,11 @@
+1198 executed scripts
+model             cond  n    uses_pycsamt  runs(any)  functional [95% CI]    failing pycsamt: API / signature / other
+gemma-4-31b-it    B0   599        0.00       0.00    0.00 [0.00,0.00]      2 / 0 / 0
+gemma-4-31b-it    B5   599        1.00       0.23    0.19 [0.14,0.26]      268 / 122 / 69
+
+outcome mix (pyCSAMT scripts): [('ImportError', 140), ('ok', 138), ('TypeError', 122), ('AttributeError', 105), ('ModuleNotFoundError', 25), ('ValueError', 21), ('FileNotFoundError', 13), ('NotADirectoryError', 7), ('NameError', 6), ('KeyError', 6)]
+
+Paired B5 - B0 functional (e2_exec_paired.py)
+model             n_req  B0     B5     B5-B0  [95% CI]        p_signflip
+gemma-4-31b-it      120  0.000  0.193  +0.193 [+0.135,+0.255]  5.0e-05
+

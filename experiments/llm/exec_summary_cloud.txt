@@ -1,0 +1,9 @@
+607 executed scripts
+model             cond  n    uses_pycsamt  runs(any)  functional [95% CI]    failing pycsamt: API / signature / other
+gemini-3.5-flash  B1     6        0.83       0.00    0.00 [0.00,0.00]      5 / 0 / 0
+gemini-3.5-flash  B5     1        1.00       0.00    0.00 [0.00,0.00]      0 / 1 / 0
+gemma-4-31b-it    B0   200        0.00       0.00    0.00 [0.00,0.00]      0 / 0 / 0
+gemma-4-31b-it    B1   200        0.42       0.00    0.00 [0.00,0.00]      64 / 9 / 12
+gemma-4-31b-it    B5   200        0.99       0.25    0.20 [0.10,0.32]      100 / 27 / 23
+
+outcome mix (pyCSAMT scripts): [('AttributeError', 122), ('ok', 49), ('ImportError', 44), ('TypeError', 37), ('ValueError', 16), ('RuntimeError', 6), ('KeyError', 5), ('NameError', 3), ('ModuleNotFoundError', 3), ('NotReadError', 3)]

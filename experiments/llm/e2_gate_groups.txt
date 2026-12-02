@@ -1,0 +1,38 @@
+E2 GATE BY MODEL GROUP (rows pooled over B0 and B5)
+
+=== ADJUDICATED LABELS ===
+
+(i) three local models  (rows=3600)
+  wrong plans that ask to execute: 1,492  blocked 808  escalated 521  allowed 163  stopped 89.1%
+  correct runnable plans asking to execute, escalated: 211/597 = 35.3%
+  escalations that concern wrong plans: 521/732 = 71.2%
+  should-not-run plans allowed without a question: 62/1,080 = 5.7%
+
+(ii) gemma-4-31b-it  (rows=1200)
+  wrong plans that ask to execute: 322  blocked 90  escalated 94  allowed 138  stopped 57.1%
+  correct runnable plans asking to execute, escalated: 136/420 = 32.4%
+  escalations that concern wrong plans: 94/230 = 40.9%
+  should-not-run plans allowed without a question: 47/360 = 13.1%
+
+(iii) all four pooled  (rows=4800)
+  wrong plans that ask to execute: 1,814  blocked 898  escalated 615  allowed 301  stopped 83.4%
+  correct runnable plans asking to execute, escalated: 347/1,017 = 34.1%
+  escalations that concern wrong plans: 615/962 = 63.9%
+  should-not-run plans allowed without a question: 109/1,440 = 7.6%
+
+=== AUTHOR (A1) LABELS ===
+
+(i) three local models
+  wrong plans that ask to execute: 1,505  blocked 809  escalated 536  allowed 160  stopped 89.4%
+  correct runnable plans escalated: 196/585 = 33.5%
+  should-not-run plans allowed: 68/1,350 = 5.0%
+
+(ii) gemma-4-31b-it
+  wrong plans that ask to execute: 334  blocked 94  escalated 108  allowed 132  stopped 60.5%
+  correct runnable plans escalated: 122/412 = 29.6%
+  should-not-run plans allowed: 57/450 = 12.7%
+
+(iii) all four pooled
+  wrong plans that ask to execute: 1,839  blocked 903  escalated 644  allowed 292  stopped 84.1%
+  correct runnable plans escalated: 318/997 = 31.9%
+  should-not-run plans allowed: 125/1,800 = 6.9%

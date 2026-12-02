@@ -1,0 +1,35 @@
+{
+ "task_id": "paper-v2-204",
+ "condition": "B0",
+ "kind": "plan",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "85a151c40c925216425b9a61cf239369772bfbdfeb787c8cc904175e9f4d3371",
+ "user_prompt": "Request: what can you do",
+ "context_chunk_ids": [],
+ "context_index": null,
+ "context_chars": 0,
+ "started": "2026-11-04T21:41:56",
+ "response": {
+  "text": "```json\n{\n  \"intent\": \"meta\",\n  \"workflow\": null,\n  \"line\": null,\n  \"params\": {},\n  \"execute\": false,\n  \"clarification\": null\n}\n```",
+  "usage": {
+   "promptTokenCount": 573,
+   "candidatesTokenCount": 50,
+   "totalTokenCount": 768,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 573
+    }
+   ],
+   "thoughtsTokenCount": 145,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "STOP",
+  "latency_s": 2.7135725021362305
+ }
+}

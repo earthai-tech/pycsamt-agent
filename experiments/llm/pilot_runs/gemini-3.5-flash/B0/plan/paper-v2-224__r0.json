@@ -1,0 +1,35 @@
+{
+ "task_id": "paper-v2-224",
+ "condition": "B0",
+ "kind": "plan",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "85a151c40c925216425b9a61cf239369772bfbdfeb787c8cc904175e9f4d3371",
+ "user_prompt": "Request: run the workflow",
+ "context_chunk_ids": [],
+ "context_index": null,
+ "context_chars": 0,
+ "started": "2026-11-04T21:44:51",
+ "response": {
+  "text": "{\n  \"intent\": \"clarify\",\n  \"workflow\": null,\n  \"line\": null,\n  \"params\": {},\n  \"execute\": false,\n  \"clarification\": \"Please specify which workflow you would like to run (e.g., full workflow, 2D inversion, static shift correction, data QC) and provide any relevant survey line identifiers or dataset details.\"\n}",
+  "usage": {
+   "promptTokenCount": 572,
+   "candidatesTokenCount": 86,
+   "totalTokenCount": 769,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 572
+    }
+   ],
+   "thoughtsTokenCount": 111,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "STOP",
+  "latency_s": 4.031562566757202
+ }
+}

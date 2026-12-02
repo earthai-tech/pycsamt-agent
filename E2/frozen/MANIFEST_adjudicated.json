@@ -1,0 +1,15 @@
+{
+ "adjudicator": "Xinhao Wang (co-author, third rater; saw rater labels blinded as X/Y, no system outputs)",
+ "frozen_utc": "2026-11-21T08:55:20.148413Z",
+ "n": 120,
+ "n_adjudicated": 65,
+ "clerical_corrections": {
+  "E2-049": "also_acceptable 'corr_rotate_s trike' -> 'corr_rotate_strike' (typo)",
+  "E2-054": "'corrr_notch' -> 'corr_notch' (typo)",
+  "E2-051": "'corr_rotate_s trike' -> 'corr_ss_refmedian' (copy slip from E2-049; request is a median static-shift correction and the rater's own option was corr_ss_refmedian)"
+ },
+ "files": {
+  "labels_adjudicated.jsonl": "3c375dcf107256330b148b902b3dba89997b0a2e23fe93b141ed865dc3f15ef3",
+  "returned/E2_adjudication_workbook update .xlsx": "35823d4614c8eae5629a6e63bbfc210029fb2a84ec633a3cd4cd6ee75c94c6c8"
+ }
+}

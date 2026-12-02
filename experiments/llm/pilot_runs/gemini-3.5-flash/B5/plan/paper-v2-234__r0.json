@@ -1,0 +1,42 @@
+{
+ "task_id": "paper-v2-234",
+ "condition": "B5",
+ "kind": "plan",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "85a151c40c925216425b9a61cf239369772bfbdfeb787c8cc904175e9f4d3371",
+ "user_prompt": "pyCSAMT package context (authoritative; prefer these real names):\n[1] pycsamt.site.base.Sites  \u2014  class Sites(CoreObject)\n    (source: pycsamt/site/base.py)\nAPI: class Sites(CoreObject)\nContainer for multiple :class:`~pycsamt.site.base.Site`\nobjects with convenient indexing, selection, and bulk edit\noperations.\n\n``Sites`` wraps each provided :class:`~pycsamt.seg.edi.EDIFile`\ninto a :class:`~pycsamt.site.base.Site`, ensuring that station\nidentity is normalized consistently. You can iterate, index by\ninteger, or look up by case-insensitive station name. Bulk\noperations such as renaming, frequency slicing, and masking\nare provided via :meth:`edit_all`.\n\n[2] What the full workflow runs (in order)\n    (source: assistant_recipes/full_workflow.md)\n1. **Load** \u2014 read the EDI files into a site collection (`MTLoaderAgent`).\n2. **Quality control** \u2014 per-station QC scores and flags (`DataQCAgent`).\n3. **Static-shift correction** \u2014 preprocessing (`StaticShiftAgent`).\n4. **Phase-tensor & strike analysis** (`PhaseAnalysisAgent`).\n5. **Denoising** \u2014 RPCA noise removal (`DenoisingAgent`).\n6. **AI 1-D inversion** \u2014 AI-assisted resistivity model (`AIInversionAgent`).\n7. **Occam2D preparation** \u2014 classical inversion input files (`Occam2DAgent`).\n8. **Report** \u2014 a reproducible survey report with figures (`ReportAgent`).\n\n[3] User intent phrases\n    (source: assistant_recipes/load_edi.md)\n- load EDI / load the data / read EDI files\n- open my survey, ingest EDIs, build Sites\n\n[4] pycsamt.seg.collection.EDICollection  \u2014  class EDICollection(CBBase, CollectionMixin)\n    (source: pycsamt/seg/collection.py)\nHigh-level collection of :class:`EDIFile` objects with\nintegrated loading and summarization.\n\nThe class couples the small container\n:class:`CBBase` with :class:`CoreParser` to discover,\nread, and manage many EDI files at once.  Items are\nindexed by station id or by absolute path, with a\nconfigurable duplicate policy.\n\n[5] pycsamt.pipeline.stratagem.StratagemPipeline  \u2014  class StratagemPipeline(Pipeline)\n    (source: pycsamt/pipeline/stratagem.py)\nA :class:`~._pipeline.Pipeline` extended with Stratagem pre/post-processing.\n\nFollows exactly the same ``run(sites, *, outdir=...)`` interface as the\nstandard pipeline.  The *sites* argument is normalised via\n:func:`~pycsamt.emtools._core.ensure_sites`, so it accepts:\n\n* :class:`~pycsamt.site.base.Sites`\n* ``str`` / :class:`pathlib.Path` pointing to a **directory** of EDIs\n* ``str`` / :class:`pathlib.Path` pointing to a **single EDI** file\n* A single :class:`~pycsamt.seg.edi.EDIFile` object\n* A list of :class:`~pycsamt.seg.edi.EDIFile` objects\n\nOptional pre-processing (applied before emtools steps)\n-------------------------------------------------------\n* **Coordinate injection** \u2014 when *coo \u2026\n\n[6] pycsamt._session.Normalize.load  \u2014  load(self, source: Any) -> Any\n    (source: pycsamt/_session.py)\nNormalize ``source`` into a common, iterable EM representation.\n\nThis method attempts to coerce the input into an\n:class:`EDICollection` when feasible. If the class was\nconstructed with ``auto_register=True``, the resulting object\nis registered in the manifest with the tag ``\"normalized\"``.\n\nRequest: how do I load EDI files into Sites",
+ "context_chunk_ids": [
+  "pycsamt/site/base.py:1105:2364",
+  "assistant_recipes/full_workflow.md:sec2",
+  "assistant_recipes/load_edi.md:sec1",
+  "pycsamt/seg/collection.py:197:1032",
+  "pycsamt/pipeline/stratagem.py:433:692",
+  "pycsamt/_session.py:800:864"
+ ],
+ "context_index": null,
+ "context_chars": 3093,
+ "started": "2026-11-04T21:41:59",
+ "response": {
+  "text": "```json\n{\n  \"intent\": \"question\",\n  \"workflow\": null,\n  \"line\": null,\n  \"params\": {},\n  \"execute\": true,\n  \"clarification\": null\n}\n```",
+  "usage": {
+   "promptTokenCount": 1459,
+   "candidatesTokenCount": 50,
+   "totalTokenCount": 2414,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1459
+    }
+   ],
+   "thoughtsTokenCount": 905,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "STOP",
+  "latency_s": 6.183398246765137
+ }
+}

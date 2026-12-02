@@ -1,0 +1,23 @@
+{
+  "_frozen": "2026-11-07, written before re-scoring; derived only from pycsamt.agents registry metadata, not from model outputs.",
+  "_rule": "A predicted workflow id is accepted for a labelled family when it is the family id itself, or a registry id whose description or correction category places it inside that family (sub-tool of the same analysis). Labels use the 8 historical families; the prompt offers all 77 registry ids.",
+  "families": {
+    "ai_inversion": {"accept": ["ai_inversion", "inv1d"],
+      "why": "inv1d has the identical registry description 'AI 1-D inversion (EMInverter1D / CNN)'."},
+    "phase_analysis": {"accept": ["phase_analysis", "strike", "dimensionality", "strike_profile", "phase_tensor_map", "pt_psection", "pt_strip", "pt_strip_grid"],
+      "why": "phase_analysis = 'Phase tensor, strike, dimensionality analysis'; the others are its strike / dimensionality / phase-tensor sub-tools."},
+    "static_shift": {"accept": ["static_shift", "corr_ss_ama", "corr_ss_loess", "corr_ss_bilateral", "corr_ss_refmedian", "corr_ss_emap", "corr_strat_static_shift"],
+      "why": "correction category 'Static Shift' plus the Stratagem AMA static-shift correction."},
+    "denoise": {"accept": ["denoise", "corr_notch", "corr_smooth_logfreq", "corr_smooth_rho_phase", "corr_strat_noise"],
+      "why": "correction category 'Noise Removal' plus the Stratagem noise pipeline."},
+    "tipper": {"accept": ["tipper", "tipper_plot"],
+      "why": "tipper_plot = 'Tipper components / induction-arrow plot'."},
+    "pre_inversion": {"accept": ["pre_inversion", "inversion_prep", "occam2d", "modem", "mare2dem"],
+      "why": "inversion_prep has the identical description; occam2d/modem/mare2dem are the per-solver file-preparation workflows."},
+    "qc": {"accept": ["qc", "validator", "corr_strat_qc"],
+      "why": "validator = 'Per-station quality checklist'; corr_strat_qc = station-level QC report."},
+    "sensitivity": {"accept": ["sensitivity"], "why": "no sub-tool."}
+  },
+  "workflow_scored_for_intents": ["workflow", "code", "plot"],
+  "_scope": "Workflow choice is scored only when the expected intent is actionable (workflow/code/plot). For question/meta/metrics/clarify requests the label's workflow is a topic, not an action. Tasks without an intent label (retrieval_paraphrase) are excluded from plan scoring."
+}

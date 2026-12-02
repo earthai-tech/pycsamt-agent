@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "created": "2026-11-05T06:08:08",
+  "root": "D:\\projects\\pycsamt",
+  "n_chunks": 14250,
+  "stats": {
+    "total": 14250,
+    "kind:doc_section": 6146,
+    "wf:qc": 226,
+    "wf:rotation": 85,
+    "kind:module_doc": 916,
+    "kind:python_symbol": 3397,
+    "kind:python_method": 3756,
+    "wf:inv2d": 76,
+    "wf:pre_inversion": 1213,
+    "wf:ai_inversion": 255,
+    "wf:tipper": 382,
+    "wf:code_gen": 10,
+    "wf:static_shift": 348,
+    "wf:denoise": 139,
+    "wf:forward": 388,
+    "wf:phase_analysis": 592,
+    "wf:inv3d": 62,
+    "wf:mare2dem": 219,
+    "wf:modem": 311,
+    "wf:report": 11,
+    "wf:sensitivity": 117,
+    "kind:recipe": 35
+  },
+  "source_fingerprint": "c4c5ea8919d3d61843f6d57dd7f8c06d08dfa1251bca03f04cc03dee2f8f91ca",
+  "embedded": false,
+  "out_dir": "D:\\projects\\pycsamt\\.pycsamt_rag"
+}

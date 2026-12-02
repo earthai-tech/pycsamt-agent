@@ -1,0 +1,70 @@
+{
+  "request": "Run the Occam2D inversion of line L26PLT (Baohuashan AMT): AMA static-shift correction in the 10-1100 Hz band, rotation to the 52.5 degree strike, joint TE+TM with 10% resistivity and 2.86 degree phase error floors, 25 iterations.",
+  "workflow_type": "field_inversion",
+  "data_path": "/data/WILLY_DATA/L26PLT",
+  "output_dir": "/out/e5_replay_docker_20261107T094642/workflow",
+  "parameters": {
+    "step_params": {
+      "static_shift": {
+        "method": "ama",
+        "half_window": 3,
+        "pband": [
+          0.0009090909090909091,
+          0.1
+        ]
+      },
+      "rotate": {
+        "strike_deg": 52.5,
+        "overwrite": true
+      },
+      "inversion": {
+        "backend": "occam2d",
+        "method": "mt",
+        "dimension": "2d",
+        "run_external": true,
+        "max_iter": 25,
+        "error_floor": 0.1,
+        "phase_error": 2.86,
+        "backend_options": {
+          "modes": [
+            "TE",
+            "TM"
+          ],
+          "freq_min": 10.0,
+          "freq_max": 1100.0,
+          "n_layers": 45,
+          "max_depth": 15000.0,
+          "cell_size_horizontal": 50.0,
+          "depth_scale": 1.12,
+          "cell_size_vertical_top": 10.0,
+          "phase_quadrant": [
+            0.0,
+            90.0
+          ],
+          "binary_path": "/usr/local/bin/Occam2D",
+          "runner": {
+            "timeout": 21600
+          }
+        }
+      }
+    }
+  },
+  "risk_flags": [],
+  "requires_human_review": true,
+  "expected_outputs": [
+    "workflow_plan.json",
+    "agent_trace.json",
+    "environment.json",
+    "output_manifest.json",
+    "static_shift_report.md",
+    "report.md"
+  ],
+  "provider": "offline",
+  "grounding_citations": [
+    "pycsamt/agents/orchestrator.py",
+    "pycsamt/agents/static_shift.py",
+    "pycsamt/agents/__init__.py",
+    "pycsamt/pipeline/_presets.py",
+    "pycsamt/emtools/ss.py"
+  ]
+}

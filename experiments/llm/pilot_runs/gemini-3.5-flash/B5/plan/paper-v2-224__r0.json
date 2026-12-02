@@ -1,0 +1,42 @@
+{
+ "task_id": "paper-v2-224",
+ "condition": "B5",
+ "kind": "plan",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "85a151c40c925216425b9a61cf239369772bfbdfeb787c8cc904175e9f4d3371",
+ "user_prompt": "pyCSAMT package context (authoritative; prefer these real names):\n[1] pycsamt.inversion.workflow.InversionWorkflow.run  \u2014  run(self, data: Any | None=None) -> InversionResult\n    (source: pycsamt/inversion/workflow.py)\nAPI: run(self, data: Any | None=None) -> InversionResult\n  - data: Any | None = None\n  -> InversionResult\nRun the selected backend.\n\n[2] pycsamt.inversion.workflow\n    (source: pycsamt/inversion/workflow.py)\nHigh-level inversion workflow entry point.\n\n``pycsamt.inversion.workflow`` is the small orchestration layer that turns an\ninversion configuration into a backend run. It keeps application code stable:\ncallers build an :class:`InversionConfig`, pass it to\n:class:`InversionWorkflow`, and receive an\n:class:`pycsamt.inversion.results.InversionResult` regardless of whether the\nselected backend is built-in, SimPEG, pyGIMLi, Occam2D, or ModEM.\n\nThe workflow object does not implement physics itself. It validates and stores\nconfiguration, instantiates the selected backend lazily through the backend\nregistry, and delegates execution to ``backend.run``.\n\nExamples\n--------\n>>> from pycsamt.inversion.work \u2026\n\n[3] pycsamt.agents.master.AgentMaster.run  \u2014  run(self, request: str, *, data_path: str | None=None, output_dir: str | None=None, dry_run: bool=False, **extra: Any) -> AgentResult\n    (source: pycsamt/agents/master.py)\nRoute *request* to the right specialist agent and run it.\n\n``request`` is first classified by\n:class:`~pycsamt.agents.router.IntentRouter` \u2014 a *question* is\nanswered by :class:`~pycsamt.agents.package_qa.PackageQAAgent`,\na *code* request generates a script via\n:class:`~pycsamt.agents.code_gen.CodeGenerationAgent`, a\n*metrics* request is computed by\n:class:`~pycsamt.agents.metrics.MetricsAgent`, and a\n*workflow* / *plot* request runs the full pipeline through\n:class:`~pycsamt.agents.orchestrator.WorkflowOrchestratorAgent`.\nA *meta* (capability) or *clarify* (ambiguous) request returns\nimmediately with no data path required.\n\n[4] pycsamt.tdem.workflow\n    (source: pycsamt/tdem/workflow.py)\nHigh-level TEMAVG survey conversion workflows.\n\n[5] Preferred API\n    (source: assistant_recipes/full_workflow.md)\nIn the Agent Master chat, simply describe the compound task \u2014 a request\nthat names several stages (QC + inversion + report) classifies as the\n`full` workflow automatically:\n\n> Load this EDI field dataset, perform quality control and preprocessing,\n> prepare the inversion, run AI-assisted resistivity inversion, evaluate\n> the result, and generate a reproducible report.\n\n[6] pycsamt.site.recompute.EDIRecomputer.run  \u2014  run(self, source: Any) -> EDIRecomputeResult\n    (source: pycsamt/site/recompute.py)\nRun the recomputation workflow.\n\nRequest: run the workflow",
+ "context_chunk_ids": [
+  "pycsamt/inversion/workflow.py:100:134",
+  "pycsamt/inversion/workflow.py:module",
+  "pycsamt/agents/master.py:151:265",
+  "pycsamt/tdem/workflow.py:module",
+  "assistant_recipes/full_workflow.md:sec4",
+  "pycsamt/site/recompute.py:236:328"
+ ],
+ "context_index": null,
+ "context_chars": 2633,
+ "started": "2026-11-04T21:44:55",
+ "response": {
+  "text": "```json\n{\n  \"intent\": \"clarify\",\n  \"workflow\": null,\n  \"line\": null,\n  \"params\": {},\n  \"execute\": false,\n  \"clarification\": \"Please specify which workflow you would like to run (e.g., full end-to-end workflow, 2D/1D inversion, static shift correction, or report generation) and provide the input data file or directory path.\"\n}\n```",
+  "usage": {
+   "promptTokenCount": 1335,
+   "candidatesTokenCount": 99,
+   "totalTokenCount": 2100,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1335
+    }
+   ],
+   "thoughtsTokenCount": 666,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "STOP",
+  "latency_s": 5.4318623542785645
+ }
+}

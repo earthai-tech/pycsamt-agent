@@ -1,0 +1,82 @@
+Built index: 14250 chunks -> D:\projects\pycsamt\.pycsamt_rag
+  kind:doc_section: 6146
+  kind:module_doc: 916
+  kind:python_method: 3756
+  kind:python_symbol: 3397
+  kind:recipe: 35
+  total: 14250
+256/14250 chunks  172s
+512/14250 chunks  367s
+768/14250 chunks  645s
+1024/14250 chunks  911s
+1280/14250 chunks  1204s
+1536/14250 chunks  1403s
+1792/14250 chunks  1596s
+2048/14250 chunks  1744s
+2304/14250 chunks  1965s
+2560/14250 chunks  2148s
+2816/14250 chunks  2454s
+3072/14250 chunks  2831s
+3328/14250 chunks  3054s
+3584/14250 chunks  3308s
+3840/14250 chunks  3560s
+4096/14250 chunks  3878s
+4352/14250 chunks  4107s
+4608/14250 chunks  4302s
+4864/14250 chunks  4444s
+5120/14250 chunks  4601s
+5376/14250 chunks  4793s
+5632/14250 chunks  5031s
+5888/14250 chunks  5187s
+6144/14250 chunks  5406s
+6400/14250 chunks  5578s
+6656/14250 chunks  5766s
+6912/14250 chunks  6034s
+7168/14250 chunks  6245s
+7424/14250 chunks  6566s
+7680/14250 chunks  6757s
+7936/14250 chunks  6934s
+8192/14250 chunks  7068s
+8448/14250 chunks  7137s
+8704/14250 chunks  7240s
+8960/14250 chunks  7390s
+9216/14250 chunks  7549s
+9472/14250 chunks  7737s
+9728/14250 chunks  7937s
+9984/14250 chunks  8206s
+10240/14250 chunks  8491s
+10496/14250 chunks  8702s
+10752/14250 chunks  8994s
+11008/14250 chunks  9214s
+11264/14250 chunks  9458s
+11520/14250 chunks  9753s
+11776/14250 chunks  9995s
+12032/14250 chunks  10212s
+12288/14250 chunks  10406s
+12544/14250 chunks  10663s
+12800/14250 chunks  10908s
+13056/14250 chunks  11162s
+13312/14250 chunks  11384s
+13568/14250 chunks  11648s
+13824/14250 chunks  11862s
+14080/14250 chunks  12084s
+14250/14250 chunks  12191s
+B1 static context                        Hit@1 0.000 Hit@5 0.260 MRR 0.124 nDCG@10 0.187  0.0 ms
+B2 BM25                                  Hit@1 0.615 Hit@5 0.808 MRR 0.696 nDCG@10 0.735  13.0 ms
+B3 hashed token vectors (lexical)        Hit@1 0.332 Hit@5 0.582 MRR 0.445 nDCG@10 0.502  61.8 ms
+B4 BM25+hashed RRF                       Hit@1 0.543 Hit@5 0.683 MRR 0.606 nDCG@10 0.625  76.6 ms
+B5 full                                  Hit@1 0.697 Hit@5 0.856 MRR 0.763 nDCG@10 0.792  13.7 ms
+B6 full+token-overlap rerank             Hit@1 0.596 Hit@5 0.851 MRR 0.699 nDCG@10 0.753  81.0 ms
+D1 dense (nomic-embed-text)              Hit@1 0.548 Hit@5 0.851 MRR 0.686 nDCG@10 0.737  55.4 ms
+D2 BM25+dense RRF                        Hit@1 0.668 Hit@5 0.880 MRR 0.757 nDCG@10 0.799  75.1 ms
+D3 full+dense fused                      Hit@1 0.716 Hit@5 0.889 MRR 0.791 nDCG@10 0.824  78.4 ms
+A _PRIORITY_STEP off                     Hit@1 0.702 Hit@5 0.827 MRR 0.753 nDCG@10 0.776  17.2 ms
+A _WORKFLOW_BOOST off                    Hit@1 0.428 Hit@5 0.793 MRR 0.574 nDCG@10 0.640  15.3 ms
+A _RECIPE_BOOST off                      Hit@1 0.697 Hit@5 0.856 MRR 0.763 nDCG@10 0.791  13.4 ms
+A _SYMBOL_BOOST off                      Hit@1 0.702 Hit@5 0.827 MRR 0.755 nDCG@10 0.782  13.1 ms
+A expansion off                          Hit@1 0.615 Hit@5 0.808 MRR 0.696 nDCG@10 0.735  11.9 ms
+B2 BM25 vs B5 full {'hit1': {'b_only': 18, 'a_only': 1, 'p': 7.62939453125e-05}, 'hit5': {'b_only': 11, 'a_only': 1, 'p': 0.00634765625}}
+B5 full vs B6 full+token-overlap rerank {'hit1': {'b_only': 13, 'a_only': 34, 'p': 0.0030876764615186403}, 'hit5': {'b_only': 13, 'a_only': 14, 'p': 1.0}}
+B2 BM25 vs D1 dense (nomic-embed-text) {'hit1': {'b_only': 28, 'a_only': 42, 'p': 0.11960933562988493}, 'hit5': {'b_only': 28, 'a_only': 19, 'p': 0.24296021728332562}}
+B2 BM25 vs D2 BM25+dense RRF {'hit1': {'b_only': 26, 'a_only': 15, 'p': 0.11727520595741225}, 'hit5': {'b_only': 25, 'a_only': 10, 'p': 0.01667384780012071}}
+B5 full vs D3 full+dense fused {'hit1': {'b_only': 20, 'a_only': 16, 'p': 0.617719317029696}, 'hit5': {'b_only': 16, 'a_only': 9, 'p': 0.2295229434967041}}

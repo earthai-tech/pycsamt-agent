@@ -1,0 +1,733 @@
+{
+  "user_request": "Run the Occam2D inversion of line L26PLT (Baohuashan AMT): AMA static-shift correction in the 10-1100 Hz band, rotation to the 52.5 degree strike, joint TE+TM with 10% resistivity and 2.86 degree phase error floors, 25 iterations.",
+  "parsed_workflow": "field_inversion",
+  "provider": "offline",
+  "validation_status": "passed",
+  "executed_agents": [
+    "MTLoaderAgent",
+    "DataQCAgent",
+    "StaticShiftAgent",
+    "TensorRotationAgent",
+    "InversionBackendAgent"
+  ],
+  "resumed_agents": [],
+  "planned_steps": [
+    {
+      "name": "load",
+      "agent": "MTLoaderAgent",
+      "description": "Load EDI files"
+    },
+    {
+      "name": "qc",
+      "agent": "DataQCAgent",
+      "description": "Data quality flags (sites unchanged)"
+    },
+    {
+      "name": "static_shift",
+      "agent": "StaticShiftAgent",
+      "description": "Static-shift correction in the declared period band"
+    },
+    {
+      "name": "rotate",
+      "agent": "TensorRotationAgent",
+      "description": "Rotate impedances to the declared geoelectric strike"
+    },
+    {
+      "name": "inversion",
+      "agent": "InversionBackendAgent",
+      "description": "Run the conventional inversion and validate numerical outputs"
+    },
+    {
+      "name": "report",
+      "agent": "ReportAgent",
+      "description": "Generate inversion report"
+    }
+  ],
+  "steps": [
+    {
+      "sequence": 9,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:22.367900+00:00",
+      "call_id": "ef7d8c74eddc4f638fa65fae2e441ab5",
+      "step": "load",
+      "agent": "MTLoaderAgent",
+      "status": "success",
+      "elapsed_seconds": 2.6973887429999195,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "station_names": [
+          "26-001A",
+          "26-002A",
+          "26-003U",
+          "26-004A",
+          "26-005U",
+          "26-006A",
+          "26-007U",
+          "26-008A",
+          "26-009A",
+          "26-010U",
+          "26-011A",
+          "26-012A",
+          "26-013U",
+          "26-014A",
+          "26-015A",
+          "26-016A",
+          "26-017U",
+          "26-018A",
+          "26-019U",
+          "26-020A",
+          "26-021U",
+          "26-022U",
+          "26-023A",
+          "26-024A",
+          "26-025U"
+        ],
+        "n_stations": 25,
+        "quality_table": {
+          "python_type": "pandas.DataFrame",
+          "serialized": false
+        },
+        "summary_stats": {
+          "n_stations": 25,
+          "n_with_z": 25,
+          "n_with_coords": 25,
+          "n_with_tipper": 0,
+          "mean_qc_score": 83.0,
+          "min_qc_score": 82.0,
+          "median_n_freq": 53.0,
+          "global_t_min_s": 9.615384615384615e-05,
+          "global_t_max_s": 0.9920634920634921
+        },
+        "path": "/data/WILLY_DATA/L26PLT"
+      },
+      "artifact_changes": {}
+    },
+    {
+      "sequence": 11,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:28.042926+00:00",
+      "call_id": "e4276e7b8843427eb45d134646ccaf36",
+      "step": "qc",
+      "agent": "DataQCAgent",
+      "status": "success",
+      "elapsed_seconds": 5.506441479000159,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "qc_table": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "flags": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "confidence_table": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "freq_conf_table": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "n_flagged": 0,
+        "flagged_stations": [],
+        "figures": {
+          "confidence_section": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          },
+          "confidence_profile": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          }
+        },
+        "figure_paths": {
+          "confidence_section": "/out/e5_replay_docker_20261107T094642/workflow/qc_confidence_section.png",
+          "confidence_profile": "/out/e5_replay_docker_20261107T094642/workflow/qc_confidence_profile.png"
+        },
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        }
+      },
+      "artifact_changes": {
+        "qc_confidence_profile.png": {
+          "sha256": "db77cb87054701e823daf2dcac1d06677b2adefd80f7d36f6229066fe5008aae",
+          "size_bytes": 110509
+        },
+        "qc_confidence_section.png": {
+          "sha256": "de09b0c239a3480f1a0a82aeed77d5d092699981948a53fef2b9bffe7b2385f9",
+          "size_bytes": 62701
+        }
+      }
+    },
+    {
+      "sequence": 13,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:37.126999+00:00",
+      "call_id": "b71ddbe1e4e047e7b10408cab8b4f19a",
+      "step": "static_shift",
+      "agent": "StaticShiftAgent",
+      "status": "success",
+      "elapsed_seconds": 8.837197419999939,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "corrected_sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "shift_factors": {},
+        "rho_before": {
+          "python_type": "numpy.ndarray",
+          "serialized": false
+        },
+        "rho_after": {
+          "python_type": "numpy.ndarray",
+          "serialized": false
+        },
+        "delta_stats": {
+          "mean": 0.1978014798539415,
+          "max": 1.1293930113089052,
+          "min": 0.0,
+          "n_shifted": 18
+        },
+        "figures": {
+          "ss_summary": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          },
+          "ss_curves": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          },
+          "ss_comparison": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          }
+        },
+        "figure_paths": {
+          "ss_summary": "/out/e5_replay_docker_20261107T094642/workflow/ss_summary.png",
+          "ss_curves": "/out/e5_replay_docker_20261107T094642/workflow/ss_1d_curves.png",
+          "ss_comparison": "/out/e5_replay_docker_20261107T094642/workflow/ss_comparison.png"
+        }
+      },
+      "artifact_changes": {
+        "ss_1d_curves.png": {
+          "sha256": "809e6d4a8907ee51761794e32c1fd9fe72b32afab653217f08095c1416a45347",
+          "size_bytes": 490528
+        },
+        "ss_comparison.png": {
+          "sha256": "8788101915b906dc47b255deb22971fa9dd89bb3facb3d4b4b33e3defb3c8ca6",
+          "size_bytes": 110744
+        },
+        "ss_summary.png": {
+          "sha256": "8fd68b332bd4f984618a6c68de246d79827aaaeb00cf1688d72385aff1864ab9",
+          "size_bytes": 232428
+        }
+      }
+    },
+    {
+      "sequence": 15,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:40.476569+00:00",
+      "call_id": "0c6c40d0581d46798169ef88c1ae69c2",
+      "step": "rotate",
+      "agent": "TensorRotationAgent",
+      "status": "success",
+      "elapsed_seconds": 3.1273342909998973,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "strike_deg": 52.5,
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "written_paths": [
+          "/out/e5_replay_docker_20261107T094642/workflow/26-001A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-002A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-003U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-004A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-005U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-006A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-007U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-008A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-009A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-010U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-011A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-012A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-013U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-014A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-015A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-016A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-017U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-018A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-019U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-020A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-021U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-022U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-023A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-024A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-025U_rot.edi"
+        ],
+        "failed_stations": [],
+        "n_written": 25,
+        "z_diag_reduction": -0.054302976765264965,
+        "figures": {
+          "rotation_summary": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          }
+        },
+        "figure_paths": {
+          "rotation_summary": "/out/e5_replay_docker_20261107T094642/workflow/tensor_rotation_summary.png"
+        }
+      },
+      "artifact_changes": {
+        "26-001A_rot.edi": {
+          "sha256": "64198cec8b6fb1f6e26f77f23acdc46f8a1a8631a74875401c996692e782c947",
+          "size_bytes": 25493
+        },
+        "26-002A_rot.edi": {
+          "sha256": "c2622cd4a36cabac44e541b7e7e7be78181839f9b08768eb091b18cc9d3cc273",
+          "size_bytes": 25493
+        },
+        "26-003U_rot.edi": {
+          "sha256": "a1ced6ab35b1a968d940cf790c68c02ef3987393370060f6a03b61ff65a36ed9",
+          "size_bytes": 25491
+        },
+        "26-004A_rot.edi": {
+          "sha256": "11096118c0a19f7de8ce2868c3d88a79bc09a1814bc07180a0a90013b8579070",
+          "size_bytes": 25491
+        },
+        "26-005U_rot.edi": {
+          "sha256": "4cb5b9e66b01e203b884811caa1c6ac7210f774074db1cf7e94b46e564229a53",
+          "size_bytes": 25491
+        },
+        "26-006A_rot.edi": {
+          "sha256": "3c9bc3e123044032502c6caedbe540f5e89809db71f10b0fe577c56e08fe98f7",
+          "size_bytes": 25493
+        },
+        "26-007U_rot.edi": {
+          "sha256": "7d27eebc3d209c38b8d5a0c4910d8ee0b6faf8e504b295ec0c22c1327bd41638",
+          "size_bytes": 25493
+        },
+        "26-008A_rot.edi": {
+          "sha256": "819483c7a002eb9f347a09340a8faf10ab79b03d54639e1ba7245cceb05c69d1",
+          "size_bytes": 25493
+        },
+        "26-009A_rot.edi": {
+          "sha256": "2f306cd16ac23b777cf907222dbbdd92c5018e6ecf6d937a75f76ab29897f692",
+          "size_bytes": 25493
+        },
+        "26-010U_rot.edi": {
+          "sha256": "7cbb1c421ab7bd96734d634d03d81606740e9fad88e804634b18ad7f2838562c",
+          "size_bytes": 25493
+        },
+        "26-011A_rot.edi": {
+          "sha256": "35693bb91172293afaa2d819c85526bb3ea7560ba3a7e284477a56590e9d6153",
+          "size_bytes": 25489
+        },
+        "26-012A_rot.edi": {
+          "sha256": "728ecab60848a28f7cdb004a1504d50ff2efd831a63d7a6dc4b43353eb8237af",
+          "size_bytes": 25493
+        },
+        "26-013U_rot.edi": {
+          "sha256": "1b0415a07200159f1ac70ce8a4c7adabc72bea89f345b30475ca0b7986af6453",
+          "size_bytes": 25491
+        },
+        "26-014A_rot.edi": {
+          "sha256": "17516e6015fe01ef53d51a8cf2e0863947689ad5220134dfea25dc60a39c2042",
+          "size_bytes": 25493
+        },
+        "26-015A_rot.edi": {
+          "sha256": "900fc8957e4bde5f0b3203190fbf317032f76c23bc203334cfea23d5c73e4aa4",
+          "size_bytes": 25493
+        },
+        "26-016A_rot.edi": {
+          "sha256": "8581be6dd968f241faf69e24ea05a96aeb7de40a374a70770391854fba19af1b",
+          "size_bytes": 25493
+        },
+        "26-017U_rot.edi": {
+          "sha256": "c83d6beb6cff061077eab4f9c756fbdcec34dcb40d8784486d22a90311051da1",
+          "size_bytes": 25507
+        },
+        "26-018A_rot.edi": {
+          "sha256": "ba3df4d6db85092bf23a6fd1ffe32c9e34e0011c1e55a656be403650b2d066df",
+          "size_bytes": 25507
+        },
+        "26-019U_rot.edi": {
+          "sha256": "e16bbaa9a5af6a274fe3ea350e3040fc2c015bb27fa6b371eb5b91e6634d47a5",
+          "size_bytes": 25505
+        },
+        "26-020A_rot.edi": {
+          "sha256": "ee92a9720fb5cd220a483b854b4883bfcef1f63947d3bd6ba3117528b44997a2",
+          "size_bytes": 25491
+        },
+        "26-021U_rot.edi": {
+          "sha256": "8ab722a3a8e0741461c0e7a02c29dc3a85c073691ab7fafade8664dd72fdf188",
+          "size_bytes": 25489
+        },
+        "26-022U_rot.edi": {
+          "sha256": "be5928ca24b8695e4f36fbecc670bd922311c93f1732fbc7be67fb3be966618d",
+          "size_bytes": 25491
+        },
+        "26-023A_rot.edi": {
+          "sha256": "f08642d69d0a7666143bf601f7327dd3516c07cf0bbef3ed9405845963a00171",
+          "size_bytes": 25491
+        },
+        "26-024A_rot.edi": {
+          "sha256": "cb9834fe5df69161c5e68a46d5b1a6a1907a29d355f0de3ddab589b93fb74091",
+          "size_bytes": 25489
+        },
+        "26-025U_rot.edi": {
+          "sha256": "eccaa2bca30359454a660e130e48836758e9d7fcba3279e738226315aaf20c61",
+          "size_bytes": 25491
+        },
+        "tensor_rotation_summary.png": {
+          "sha256": "88e4cd38798e9287c6e1a02e7c02548a601c21a60752c4785fa7a1e28a32169c",
+          "size_bytes": 66863
+        }
+      }
+    },
+    {
+      "sequence": 17,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T10:06:51.540782+00:00",
+      "call_id": "fabe62ea936846ca9c80272d17f8c70f",
+      "step": "inversion",
+      "agent": "InversionBackendAgent",
+      "status": "needs_review",
+      "elapsed_seconds": 1150.398570709,
+      "warnings": [
+        "Backend status 'loaded' does not confirm convergence."
+      ],
+      "error": null,
+      "output_summary": {
+        "inversion_result": {
+          "python_type": "pycsamt.inversion.results.InversionResult",
+          "serialized": false
+        },
+        "backend_status": "loaded",
+        "convergence_confirmed": false,
+        "scientific_acceptance": null,
+        "rms": 4.683867,
+        "n_iter": 25,
+        "log_rho_section": null,
+        "station_names": [],
+        "backend": "occam2d",
+        "dimension": "2d",
+        "method": "mt",
+        "figures": {},
+        "figure_paths": {}
+      },
+      "artifact_changes": {
+        "ITER00.iter": {
+          "sha256": "e514204302eb125687bb7d12e7fee5c0a7017ef513e0a62d31383239092df27c",
+          "size_bytes": 20804
+        },
+        "ITER01.iter": {
+          "sha256": "ff9bb91b06f3c02d23604eeca9cb8c17490272129c889c9285c5ab002f9616f1",
+          "size_bytes": 20804
+        },
+        "ITER02.iter": {
+          "sha256": "dcd49021ef231e7a4d22446b0561017ee8dac9f406e40e31853af27f36325b89",
+          "size_bytes": 20804
+        },
+        "ITER03.iter": {
+          "sha256": "4fa5a03279bdb6b1bfb564266d3f32ebc8cdd474f6a0bee09d3bd466344d446b",
+          "size_bytes": 20804
+        },
+        "ITER04.iter": {
+          "sha256": "d483ba09d1b44a93c45e612624b2cde7b83141d0cfc745a16ae4e19bf061f479",
+          "size_bytes": 20804
+        },
+        "ITER05.iter": {
+          "sha256": "d3acd0a10588acfecb467373433dbaeb82c2af55d8a5406cddb3d03018074bd9",
+          "size_bytes": 20804
+        },
+        "ITER06.iter": {
+          "sha256": "802fccabd03bbd6fa55c18b1187a68ca2bc3030482da053af1b87e29062abb84",
+          "size_bytes": 20804
+        },
+        "ITER07.iter": {
+          "sha256": "24886de0b5f231f1d60e5595a07d5bffe54c8fef78da4ae444929e61d98025bc",
+          "size_bytes": 20804
+        },
+        "ITER08.iter": {
+          "sha256": "0eef6d9d2fef250990e12803022afbb4ccfc410e5eddf1d700b7086e43dad702",
+          "size_bytes": 20804
+        },
+        "ITER09.iter": {
+          "sha256": "19cc873572f1fe91c549a33d55ac5f488cde649fb8085b3c9136b1878b508806",
+          "size_bytes": 20804
+        },
+        "ITER10.iter": {
+          "sha256": "0ed66e21b6cc6afd2874e179fc6cb3d69b3ead146311504cb2fdec67463cfd2b",
+          "size_bytes": 20804
+        },
+        "ITER11.iter": {
+          "sha256": "1b00152e368f0190bdb30908e80f9dbec7a475a2646e3796ca0e14dbda908054",
+          "size_bytes": 20804
+        },
+        "ITER12.iter": {
+          "sha256": "dff97bc6fb619ac2299442bd602e96eb07309d935bb409343a8f1d2388b27afe",
+          "size_bytes": 20804
+        },
+        "ITER13.iter": {
+          "sha256": "31107739a16ab87084ac5568feee2e37b342925bbb768e0945870ad232816ab7",
+          "size_bytes": 20804
+        },
+        "ITER14.iter": {
+          "sha256": "761b444436aa7de57003ec68ece5c59f33a959490be9f155ecc85c99cd03883a",
+          "size_bytes": 20804
+        },
+        "ITER15.iter": {
+          "sha256": "7d0eec7554e0a329ff425f41de2608404675a17cee25f49543b29b3d7924b37a",
+          "size_bytes": 20804
+        },
+        "ITER16.iter": {
+          "sha256": "0dd7c3ba2a6e7937d9a5dff878cc6e780dfc736a483c095a83a5f5270be27396",
+          "size_bytes": 20804
+        },
+        "ITER17.iter": {
+          "sha256": "2c6c5c58044952c688e91c73f5a8ff94518079c1532f6afb3e0c627d3267ebf0",
+          "size_bytes": 20804
+        },
+        "ITER18.iter": {
+          "sha256": "d13bdd370cd501aed3acf25b9e8d8d17cee9d6eace2ea01b5e88eb29680ea91e",
+          "size_bytes": 20804
+        },
+        "ITER19.iter": {
+          "sha256": "7469987433ff9ada99b80c2ca1340aa875e0f5360e6a4602d3d5401933351e60",
+          "size_bytes": 20804
+        },
+        "ITER20.iter": {
+          "sha256": "1d9e67ad4b435d67407f7c65294b9611a6dbc197cd37be520080cb4fd73f07a6",
+          "size_bytes": 20804
+        },
+        "ITER21.iter": {
+          "sha256": "87eeb8bfbdf4feb94eb032e398ab6b0ab15cc0ff57cc692c925c728ae4c4efad",
+          "size_bytes": 20804
+        },
+        "ITER22.iter": {
+          "sha256": "f3355372fe6c7fca5623d8a7739aa625c6a28fd260bf48efa4327ace75251964",
+          "size_bytes": 20804
+        },
+        "ITER23.iter": {
+          "sha256": "8e3340d16dcba2755f909387d68fb0724ed2d5ed36c65cd40a5c66a67e62a4d0",
+          "size_bytes": 20804
+        },
+        "ITER24.iter": {
+          "sha256": "f9dbc35b0d20663b65f02b7fe3abf5ecf70f0256b098336c84c94d573bcd8d7b",
+          "size_bytes": 20804
+        },
+        "ITER25.iter": {
+          "sha256": "e66022f3c37329a64a32acae23fb63d4064e90b3a14cdda6c64897fb2ec00283",
+          "size_bytes": 20804
+        },
+        "LogFile.logfile": {
+          "sha256": "c3daa8831fa05c03e5300b7c102dd7d8437093f2501f32bc98280c12bb2c9182",
+          "size_bytes": 32331
+        },
+        "Occam2DMesh": {
+          "sha256": "01e061c924616ebf8f25da597f03c57ad01aac5c61118bd17d8214ee342913f7",
+          "size_bytes": 12711
+        },
+        "Occam2DModel": {
+          "sha256": "5dae233d29a198998f3a8f805a6ab76a1aa08df98b4eb903087bdfba12cc5ec4",
+          "size_bytes": 6706
+        },
+        "OccamDataFile.dat": {
+          "sha256": "d54657233c826dcc7bc433452a37fcbce907b0ae4d46219740e9b070d70ba45c",
+          "size_bytes": 105877
+        },
+        "RESP00.resp": {
+          "sha256": "b4e60a40c27260de9db90d429d7a3802a35c9479e99a309c0c3d456b6da89297",
+          "size_bytes": 252280
+        },
+        "RESP01.resp": {
+          "sha256": "5a672d7a638b2109c7d1f6eb9a4ba0625937b9719bcb4d2fbaa70d1b2c4c9d2d",
+          "size_bytes": 252280
+        },
+        "RESP02.resp": {
+          "sha256": "7cede0161b787d36b0080de9a05547fc64b8a647eba33b075a0ac55e1c4e0d8f",
+          "size_bytes": 252280
+        },
+        "RESP03.resp": {
+          "sha256": "6349f75a20ec547d16d5f085843fc7a64e7bfda768019c5fb5599716c376a5af",
+          "size_bytes": 252280
+        },
+        "RESP04.resp": {
+          "sha256": "881d50cea171c46ad09dcd05ca191e4f1764ecc7b8f7ae466d225e088a3f5fe0",
+          "size_bytes": 252280
+        },
+        "RESP05.resp": {
+          "sha256": "07017809b6106d1b16d521781177f648411fbfc652cc0f91445a4e21e3b76d32",
+          "size_bytes": 252280
+        },
+        "RESP06.resp": {
+          "sha256": "3c77f071c943f7ec16246cb34fc179010a5ac6dd586287f9f2513bdf46a44def",
+          "size_bytes": 252280
+        },
+        "RESP07.resp": {
+          "sha256": "671ba65bd8b4eae160b909ec5f1e2437a383bbfedcdc9e941aa2400ec1d083b5",
+          "size_bytes": 252280
+        },
+        "RESP08.resp": {
+          "sha256": "0d2f2d5ffdfed3b7b494b5fd36bddec1d3f44dc0b76d092d9ad8054b35942371",
+          "size_bytes": 252280
+        },
+        "RESP09.resp": {
+          "sha256": "b9d65a8121e6805430a8372e72325769bec06afc2619f2df43d22fe96fdc2b0d",
+          "size_bytes": 252280
+        },
+        "RESP10.resp": {
+          "sha256": "09c1444c0f0b423ade1e935c04e77382fdebb57def6e8bbb81cd38fff466da0b",
+          "size_bytes": 252280
+        },
+        "RESP11.resp": {
+          "sha256": "36620bc054de17859b5f2b0319b49846b9314cd32f1b5a887f89a7f6fdbfb38c",
+          "size_bytes": 252280
+        },
+        "RESP12.resp": {
+          "sha256": "bfe3e9d2badfa8e7ec212165ac76d369f603402d57ea7ad04a4cf4da29e10695",
+          "size_bytes": 252280
+        },
+        "RESP13.resp": {
+          "sha256": "2a7fbd77d38009658fbcf96b94b230f6ef45c51a9f25d075e4f75a518abaa6d0",
+          "size_bytes": 252280
+        },
+        "RESP14.resp": {
+          "sha256": "d5f7acf04bfcc011f532fd720fe44f70f6b4b7a3598e0893166917b2e7d056d3",
+          "size_bytes": 252280
+        },
+        "RESP15.resp": {
+          "sha256": "0f5ce660ecb218ab6b5bb30722c30a462ec655f6ecd9cef343627e00b186f603",
+          "size_bytes": 252280
+        },
+        "RESP16.resp": {
+          "sha256": "e0e72d19282ee0d19e6db8d41c9b9a32fe0d36b81c94489f6cafed0f3ad41701",
+          "size_bytes": 252280
+        },
+        "RESP17.resp": {
+          "sha256": "5ba2f32eca0def8ed188d5d2a20c9362995c47c76f7aa978fbab75d27e6758e3",
+          "size_bytes": 252280
+        },
+        "RESP18.resp": {
+          "sha256": "1fb11f8e295c179c331dee59c004e7758224151f941bf36108c1690192bd3fcd",
+          "size_bytes": 252280
+        },
+        "RESP19.resp": {
+          "sha256": "8d3450e4be594ade500929ec21d8fa2d1d9dabd65c07ac1947e6ed74c22ae431",
+          "size_bytes": 252280
+        },
+        "RESP20.resp": {
+          "sha256": "42e86525047e513fc113c169bf24c943de3063e4226392a7e0069b68fc32efc1",
+          "size_bytes": 252280
+        },
+        "RESP21.resp": {
+          "sha256": "be668d833898e98c3d64cecfcda9486cab1c4f9b912481792b08e311af32dd8d",
+          "size_bytes": 252280
+        },
+        "RESP22.resp": {
+          "sha256": "61001d5cf45acac048bd8cd3e38c12f0f25b6213ea962b7830a6d339d7337203",
+          "size_bytes": 252280
+        },
+        "RESP23.resp": {
+          "sha256": "5d409358aeb2381ba50bb4182bcc419b1e534246b951ad1efbe1831924548df5",
+          "size_bytes": 252280
+        },
+        "RESP24.resp": {
+          "sha256": "1a07c7d376127da77ca162bed2ee9f27bce82cfa1305268957c269d2611c1fb8",
+          "size_bytes": 252280
+        },
+        "RESP25.resp": {
+          "sha256": "14c34ff48355186bb4f69dab9bff0d51d1e67aa3571202fe617df3edc27adcb8",
+          "size_bytes": 252280
+        },
+        "Startup": {
+          "sha256": "be44ba19e0753375cd1bc55f0dade5a584b70510295a413486fee10085e3b1e9",
+          "size_bytes": 11946
+        },
+        "occam_stderr.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        "occam_stdout.log": {
+          "sha256": "658bbba849b266cfb024a80c4cc555f277414305beba2805fea9b0ee78b0e5e2",
+          "size_bytes": 71344341
+        }
+      }
+    }
+  ],
+  "event_observation_available": true,
+  "run_record": "run_record.json",
+  "parameters": {
+    "step_params": {
+      "static_shift": {
+        "method": "ama",
+        "half_window": 3,
+        "pband": [
+          0.0009090909090909091,
+          0.1
+        ]
+      },
+      "rotate": {
+        "strike_deg": 52.5,
+        "overwrite": true
+      },
+      "inversion": {
+        "backend": "occam2d",
+        "method": "mt",
+        "dimension": "2d",
+        "run_external": true,
+        "max_iter": 25,
+        "error_floor": 0.1,
+        "phase_error": 2.86,
+        "backend_options": {
+          "modes": [
+            "TE",
+            "TM"
+          ],
+          "freq_min": 10.0,
+          "freq_max": 1100.0,
+          "n_layers": 45,
+          "max_depth": 15000.0,
+          "cell_size_horizontal": 50.0,
+          "depth_scale": 1.12,
+          "cell_size_vertical_top": 10.0,
+          "phase_quadrant": [
+            0.0,
+            90.0
+          ],
+          "binary_path": "/usr/local/bin/Occam2D",
+          "runner": {
+            "timeout": 21600
+          }
+        }
+      }
+    }
+  },
+  "warnings": [
+    "Backend status 'loaded' does not confirm convergence."
+  ],
+  "human_review_required": true,
+  "expected_outputs": [
+    "workflow_plan.json",
+    "agent_trace.json",
+    "environment.json",
+    "output_manifest.json",
+    "static_shift_report.md",
+    "report.md"
+  ],
+  "elapsed_seconds": 1174.328,
+  "exec_status": "needs_review"
+}

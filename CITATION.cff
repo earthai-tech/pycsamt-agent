@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code, please cite it as below, together with the
+  pyCSAMT 2.6.5 release and the evaluation data.
+title: >-
+  pyCSAMT-Agent: experiment and figure code for the Computers &
+  Geosciences paper
+type: software
+authors:
+  - family-names: Kouadio
+    given-names: Kouao Laurent
+    orcid: "https://orcid.org/0000-0001-7259-7254"
+    affiliation: >-
+      Institut National Polytechnique Félix Houphouët-Boigny (INP-HB),
+      Yamoussoukro, Côte d'Ivoire
+    email: kouadio.laurent@inphb.ci
+  - family-names: Xiang
+    given-names: Yuan
+    affiliation: Central South University, Changsha, China
+  - family-names: Shao
+    given-names: Kui
+    affiliation: >-
+      Guangdong Provincial Institute of Geophysical Exploration,
+      Guangzhou, China
+  - family-names: Liu
+    given-names: Wenxiang
+    orcid: "https://orcid.org/0009-0000-5420-9924"
+    affiliation: Central South University, Changsha, China
+  - family-names: Liu
+    given-names: Rong
+    orcid: "https://orcid.org/0000-0003-2937-4658"
+    affiliation: Central South University, Changsha, China
+repository-code: "https://github.com/earthai-tech/pycsamt-agent"
+license: LGPL-3.0-or-later
+version: "1.0.0"
+date-released: "2026-12-02"
+keywords:
+  - magnetotellurics
+  - audio-magnetotellurics
+  - large language models
+  - retrieval-augmented generation
+  - reproducibility
+  - provenance
+  - geophysical inversion
+  - pyCSAMT
+references:
+  - type: software
+    title: "pyCSAMT 2.6.5"
+    doi: 10.5281/zenodo.24493348
+    repository-code: "https://github.com/earthai-tech/pycsamt"
+  - type: data
+    title: "pyCSAMT-Agent evaluation data"
+    doi: 10.5281/zenodo.24577789

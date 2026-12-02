@@ -1,0 +1,322 @@
+== attempt 1, 0 files, 2026-11-17T23:21:13+0100
+10 calls written
+20 calls written
+30 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 2, 39 files, 2026-11-18T01:27:10+0100
+10 calls written
+20 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 3, 67 files, 2026-11-18T03:06:48+0100
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 4, 109 files, 2026-11-18T05:05:18+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 5, 117 files, 2026-11-18T05:58:07+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 6, 121 files, 2026-11-18T06:30:31+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 7, 125 files, 2026-11-18T07:03:57+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 8, 128 files, 2026-11-18T07:35:52+0100
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+60 calls written
+70 calls written
+80 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 9, 208 files, 2026-11-18T10:44:49+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 10, 211 files, 2026-11-18T11:15:09+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 11, 223 files, 2026-11-18T12:02:41+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 12, 225 files, 2026-11-18T12:30:02+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 13, 226 files, 2026-11-18T12:52:55+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 14, 226 files, 2026-11-18T13:14:49+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 15, 238 files, 2026-11-18T14:03:46+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 16, 249 files, 2026-11-18T14:57:48+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 17, 256 files, 2026-11-18T15:36:07+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 18, 270 files, 2026-11-18T16:33:40+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 19, 273 files, 2026-11-18T17:03:49+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 20, 281 files, 2026-11-18T17:39:45+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 21, 285 files, 2026-11-18T18:06:48+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 22, 291 files, 2026-11-18T18:47:19+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 23, 303 files, 2026-11-18T19:42:37+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 24, 319 files, 2026-11-18T20:27:28+0100
+10 calls written
+20 calls written
+30 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 25, 351 files, 2026-11-18T22:08:01+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 26, 365 files, 2026-11-18T22:55:30+0100
+10 calls written
+20 calls written
+30 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 27, 404 files, 2026-11-19T00:37:45+0100
+10 calls written
+20 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 28, 424 files, 2026-11-19T01:51:52+0100
+10 calls written
+20 calls written
+30 calls written
+40 calls written
+50 calls written
+60 calls written
+70 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 29, 495 files, 2026-11-19T05:08:52+0100
+10 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 30, 508 files, 2026-11-19T06:01:57+0100
+10 calls written
+20 calls written
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 31, 529 files, 2026-11-19T07:24:00+0100
+provider quota/overload, stopping (resumable): HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+== attempt 32, 534 files, 2026-11-19T07:55:10+0100

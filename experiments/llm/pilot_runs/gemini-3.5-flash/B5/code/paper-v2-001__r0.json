@@ -1,0 +1,42 @@
+{
+ "task_id": "paper-v2-001",
+ "condition": "B5",
+ "kind": "code",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "aa3da08d6a7414532d232c6b8e6fe60e84449b2d2a86229246cc95008ac60b64",
+ "user_prompt": "pyCSAMT package context (authoritative; prefer these real names):\nProject context:\n  line: L18PLT\n  edi_dir: D:\\projects\\pycsamt\\data\\AMT\\WILLY_DATA\\L18PLT (exists=True, n_edi=28)\n  sort_by: lon, output_root: results/willy/L18PLT\n  default_workflows: ['load', 'qc', 'static_shift', 'phase_analysis']\n  static_shift_defaults: {'method': 'ama', 'half_window': 3, 'weights': 'tri', 'max_skew': 6.0, 'pband': None}\n\n[1] Quality-Control Confidence Scoring\n    (source: docs/source/user_guide/emtools/qc.rst)\n``pycsamt.emtools.qc`` turns transfer-function :term:`quality control`\ninto tables and figures. It does two related jobs:\n\n* summarize station-level data quality, coverage, :term:`SNR`, tipper\n  presence, and phase-tensor :term:`skew`;\n* compute confidence ratios from several finite, bounded scores so that\n  stations and individual station-frequency samples can be ranked,\n  plotted, masked, or down-weighted before inversion.\n\nFull callable signatures live in the :doc:`API reference <../../api/emtools>`.\nThis page explains the confidence-ratio formulation, the table\nworkflow, the plotting workflow, and how confidence values should be\nread in practice. Every example below uses pyCSAMT's bundle \u2026\n\n[2] docs.source.examples.iot.plot_iot_edi_survey_reoccupation\n    (source: docs/source/examples/iot/plot_iot_edi_survey_reoccupation.py)\nPlanning a re-occupation from an archived EDI survey\n====================================================\n\nAn IoT-enabled field campaign rarely starts from a blank map. More often a\ncrew is asked to *re-occupy* a survey recorded a season -- or a decade --\nearlier, keeping the same station geometry so the new soundings are\ndirectly comparable. This example uses the reverse direction of the\n:mod:`pycsamt.iot` data-model bridge to turn an existing EDI survey back\ninto a ready-to-deploy IoT field plan, on the **real** WILLY AMT line\n(``data/AMT/WILLY_DATA/L18PLT``, 28 stations).\n\nThe workflow is:\n\n1. **read** the archived survey into a station table (geometry + the\n   frequency band each station \u2026\n\n[3] docs.source.examples.emtools.plot_qc\n    (source: docs/source/examples/emtools/plot_qc.py)\nQuality-control confidence scoring (:mod:`pycsamt.emtools.qc`)\n==============================================================================\n\n:mod:`pycsamt.emtools.qc` turns \"does this transfer function look\ntrustworthy?\" into numbers: per-station and per-frequency composite\nconfidence scores built from data coverage, tensor uncertainty,\noff-diagonal consistency, diagonal leakage, phase smoothness, and\nspatial coherence with neighboring stations, plus a family of plots\n(a Kouadio et al. (2024)-style along-line profile, a period-vs-station\npseudo-section, single-station spectra/dashboards, a survey-wide\nperiod-band summary, coverage/SNR quicklooks, an uncertainty-propagated\napparent-resistiv \u2026\n\n[4] A Complete Request, Start To Finish\n    (source: docs/source/applications/agent_master/overview.rst)\nThe bullets above describe capabilities in the abstract; a single real\nrequest shows how they fit together. With one survey line loaded (28 EDI\nfiles from ``L18PLT``, badged ``28 EDI \u00b7 1 line(s)`` on the :term:`command bar`)\nand no LLM provider configured, typing *Run quality control and clean\nthe data* and pressing enter produces this, unedited:\n\n.. figure:: ../../_static/applications/agent_master/qc-workflow-walkthrough.png\n   :alt: A completed qc workflow in Agent Master with the expanded steps trace and filled Figures panel\n   :class: pycsamt-screenshot\n\n   A finished ``qc`` run: the reply, the expanded **steps trace**, the\n   generated-figures note, and the **Figures** panel filled with \u2026\n\n[5] Move to QC\n    (source: docs/source/tutorials/read_edi_survey.rst)\nAfter reading the survey, the next step is normally a quality-control table.\nThe ``survey.collection`` object can be passed directly to the QC helpers:\n\n.. code-block:: pycon\n\n   >>> from pycsamt.emtools.qc import build_qc_table\n   >>> qc = build_qc_table(\n   ...     survey.collection,\n   ...     include_skew=True,\n   ...     recursive=False,\n   ...     api=True,\n   ... )\n   >>> qc_df = qc.to_pandas(copy=True)\n   >>> qc_df.to_csv(\"survey_qc.csv\", index=False)\n\nThe QC tutorial (:doc:`inspect_and_qc_survey`) explains how to interpret this\ntable and decide which stations need review.\n\nIf you want one more visual check before QC, a survey fingerprint compresses\nphase-tensor behavior across stati \u2026\n\n[6] Provenance and Reproducibility\n    (source: docs/source/user_guide/iot/provenance.rst)\nProvenance records explain what happened during acquisition and make a\n:term:`field session` reproducible after the instruments have left the\nsite. In an IoT workflow, that :term:`provenance manifest` should\ninclude station occupation metadata, devices, :term:`quality control`\ndecisions, raw-file integrity hashes, processing steps, and the\nenvironment used to create the manifest itself.\n\nThis page uses one real file from the repository demo data,\n``data/AMT/WILLY_DATA/L18PLT/18-001A.edi``, for the raw-file hash. The\nIoT :term:`telemetry packet`\\ s are synthetic because provenance is\ndocumenting acquisition events around the data, not reprocessing the\n:term:`EDI` file itself.\n\nRequest: run quality control on line L18PLT",
+ "context_chunk_ids": [
+  "docs/source/user_guide/emtools/qc.rst:sec1",
+  "docs/source/examples/iot/plot_iot_edi_survey_reoccupation.py:module",
+  "docs/source/examples/emtools/plot_qc.py:module",
+  "docs/source/applications/agent_master/overview.rst:sec3",
+  "docs/source/tutorials/read_edi_survey.rst:sec13",
+  "docs/source/user_guide/iot/provenance.rst:sec1"
+ ],
+ "context_index": null,
+ "context_chars": 5139,
+ "started": "2026-11-04T21:45:20",
+ "response": {
+  "text": "```python\nfrom pathlib import Path\nimport pandas as pd\nfrom pycsamt.emtools.qc import build_qc_table\n\n# Define paths\nedi_dir = Path(\"data/AMT/WILLY_DATA/L18PLT\")\noutput_dir",
+  "usage": {
+   "promptTokenCount": 1475,
+   "candidatesTokenCount": 58,
+   "totalTokenCount": 2977,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1475
+    }
+   ],
+   "thoughtsTokenCount": 1444,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "MAX_TOKENS",
+  "latency_s": 12.72308087348938
+ }
+}

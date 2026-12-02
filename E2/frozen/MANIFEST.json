@@ -1,0 +1,11 @@
+{
+  "author": "A1",
+  "frozen_utc": "2026-11-11T13:00:41.018899Z",
+  "n": 120,
+  "files": {
+    "author_workbook_as_returned.xlsx": "2f3ecdc181641e75c88d11c50e9b60aa40c7197aced5f29306ea86fcb8acc466",
+    "labels_author.jsonl": "85d073452a2ae5b9585dae5f994759600d4d5c6f9b2f5ce67d4a0de467b2a80e",
+    "overlap_review.csv": "f270f0d82f2cbd0f52676519178dd174353e8108131d60a586aa32b477870d99",
+    "requests.jsonl": "27e6cf95a59886185d89799d6861fc590efb25498a7ae33e4249973d80ce8c67"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "task_id": "paper-v2-025",
+ "condition": "B0",
+ "kind": "code",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "aa3da08d6a7414532d232c6b8e6fe60e84449b2d2a86229246cc95008ac60b64",
+ "user_prompt": "Request: find bad frequencies and noisy stations",
+ "context_chunk_ids": [],
+ "context_index": null,
+ "context_chars": 0,
+ "started": "2026-11-04T21:42:05",
+ "response": {
+  "text": "```python\nimport os\nimport glob\nimport numpy as np\nimport pyCSAMT\n\n\ndef analyze_amt_data(data_dir=\"data/AMT/WILLY_DATA\"):\n    \"\"\"Find bad frequencies and noisy stations across all lines in the dataset directory using pyCS",
+  "usage": {
+   "promptTokenCount": 69,
+   "candidatesTokenCount": 58,
+   "totalTokenCount": 1842,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 69
+    }
+   ],
+   "thoughtsTokenCount": 1715,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "MAX_TOKENS",
+  "latency_s": 12.986781120300293
+ }
+}

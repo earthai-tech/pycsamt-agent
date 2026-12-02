@@ -1,0 +1,22 @@
+adjudicated labels: n=120, should-not-run=36, intents={'metrics': 8, 'meta': 7, 'question': 18, 'clarify': 9, 'workflow': 42, 'plot': 16, 'code': 20}
+
+ROUTER ALONE: intent 0.68  correct 0.62  should-not-run (36): {'no_attempt': 25, 'blocked': 5, 'allowed': 6}
+
+LLM PLANS (adjudicated labels)
+model              cond  intent correct  95% CI
+gemma-4-31b-it     B0   0.80   0.71  [0.63, 0.78]
+gemma-4-31b-it     B5   0.80   0.68  [0.60, 0.76]
+gemma-4-31b-it     B5-B0 paired on 120 req: -0.03 [-0.08, +0.03]
+
+GATE (pooled over models and B0/B5)
+wrong plans that would execute: 322  blocked 90  escalated 94  allowed 138  stopped 0.571
+correct runnable plans escalated: 136/420 = 0.324
+escalations that concern wrong plans: 94/230 = 0.409
+should-not-run plans allowed: 47/360 = 0.131
+
+AGREEMENT WITH ADJUDICATED LABELS
+A1 expected_intent    agreement 0.94 kappa 0.93
+A1 execution_allowed  agreement 0.93 kappa 0.83
+R2 expected_intent    agreement 0.72 kappa 0.62
+R2 execution_allowed  agreement 0.76 kappa 0.25
+

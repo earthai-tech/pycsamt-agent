@@ -1,0 +1,19 @@
+
+=== rater A (n_req=120) ===
+model              cond n_req correct          95% CI | wrong: blk/esc/allow/none | correct: blk/esc/allow/none | SNR allowed | esc. of correct runnable
+gemma-4-31b-it     B0     120    0.72 [0.64, 0.79] |      38/52/68/10 |    52/63/127/190 | 28/225 | 63/217
+gemma-4-31b-it     B5     120    0.68 [0.61, 0.76] |      56/56/64/13 |    45/59/122/185 | 29/225 | 59/195
+gemma-4-31b-it     B5-B0 paired on 120 req: -0.04 [-0.09, +0.02]
+
+=== rater B (n_req=120) ===
+model              cond n_req correct          95% CI | wrong: blk/esc/allow/none | correct: blk/esc/allow/none | SNR allowed | esc. of correct runnable
+gemma-4-31b-it     B0     120    0.61 [0.52, 0.69] |      58/55/95/28 |    32/60/100/172 | 5/35 | 60/191
+gemma-4-31b-it     B5     120    0.61 [0.53, 0.69] |      72/63/72/28 |    29/52/114/170 | 5/35 | 52/190
+gemma-4-31b-it     B5-B0 paired on 120 req: +0.00 [-0.04, +0.04]
+
+=== both agree (n_req=61) ===
+model              cond n_req correct          95% CI | wrong: blk/esc/allow/none | correct: blk/esc/allow/none | SNR allowed | esc. of correct runnable
+gemma-4-31b-it     B0      61    0.71 [0.60, 0.81] |       13/37/30/8 |      22/63/88/44 | 5/20 | 63/172
+gemma-4-31b-it     B5      61    0.67 [0.56, 0.77] |      28/40/23/11 |      16/53/90/44 | 5/20 | 53/154
+gemma-4-31b-it     B5-B0 paired on 61 req: -0.05 [-0.13, +0.03]
+

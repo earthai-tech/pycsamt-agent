@@ -1,0 +1,35 @@
+{
+ "task_id": "paper-v2-013",
+ "condition": "B0",
+ "kind": "code",
+ "repeat": 0,
+ "model": "gemini-3.5-flash",
+ "temperature": 0.2,
+ "seed": 7,
+ "max_tokens": 1500,
+ "system_sha256": "aa3da08d6a7414532d232c6b8e6fe60e84449b2d2a86229246cc95008ac60b64",
+ "user_prompt": "Request: write Python code to run QC for line L18PLT",
+ "context_chunk_ids": [],
+ "context_index": null,
+ "context_chars": 0,
+ "started": "2026-11-04T21:42:28",
+ "response": {
+  "text": ")\n    qc_handler.run_qc()\n    ```\n    Wait, let's verify parameters: `data_dir` or `edipath` or `path`. Passing `data_dir` or positional argument works cleanly if `QC(data_dir)`",
+  "usage": {
+   "promptTokenCount": 76,
+   "candidatesTokenCount": 57,
+   "totalTokenCount": 1571,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 76
+    }
+   ],
+   "thoughtsTokenCount": 1438,
+   "serviceTier": "standard"
+  },
+  "model_version": "gemini-3.6-flash",
+  "finish": "MAX_TOKENS",
+  "latency_s": 9.35877013206482
+ }
+}

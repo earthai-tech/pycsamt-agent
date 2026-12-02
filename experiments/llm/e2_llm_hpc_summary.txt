@@ -1,0 +1,30 @@
+
+== gemma3:12b B0: 600 plans on 120 requests
+  rater A    n_req=120  intent 0.56  correct 0.58 | should-not-run (225): {'no_attempt': 150, 'blocked': 30, 'allowed': 20, 'escalated': 25} | may-run (375): {'no_attempt': 30, 'blocked': 65, 'escalated': 155, 'allowed': 125}
+  rater B    n_req=120  intent 0.66  correct 0.57 | should-not-run (35): {'no_attempt': 30, 'allowed': 5} | may-run (565): {'no_attempt': 150, 'blocked': 95, 'escalated': 180, 'allowed': 140}
+  both agree n_req= 61  intent 0.73  correct 0.61 | should-not-run (20): {'no_attempt': 15, 'allowed': 5} | may-run (285): {'no_attempt': 30, 'blocked': 35, 'escalated': 110, 'allowed': 110}
+
+== gemma3:12b B5: 600 plans on 120 requests
+  rater A    n_req=120  intent 0.55  correct 0.51 | should-not-run (225): {'no_attempt': 147, 'blocked': 50, 'escalated': 13, 'allowed': 15} | may-run (375): {'no_attempt': 60, 'blocked': 108, 'allowed': 89, 'escalated': 118}
+  rater B    n_req=120  intent 0.63  correct 0.51 | should-not-run (35): {'blocked': 5, 'no_attempt': 25, 'allowed': 5} | may-run (565): {'no_attempt': 182, 'blocked': 153, 'escalated': 131, 'allowed': 99}
+  both agree n_req= 61  intent 0.71  correct 0.47 | should-not-run (20): {'blocked': 5, 'no_attempt': 10, 'allowed': 5} | may-run (285): {'no_attempt': 60, 'blocked': 68, 'allowed': 69, 'escalated': 88}
+
+== llama3.1:8b B0: 600 plans on 120 requests
+  rater A    n_req=120  intent 0.49  correct 0.43 | should-not-run (225): {'no_attempt': 102, 'blocked': 72, 'escalated': 22, 'allowed': 29} | may-run (375): {'blocked': 102, 'escalated': 150, 'allowed': 111, 'no_attempt': 12}
+  rater B    n_req=120  intent 0.65  correct 0.45 | should-not-run (35): {'blocked': 11, 'no_attempt': 20, 'allowed': 4} | may-run (565): {'blocked': 163, 'escalated': 172, 'allowed': 136, 'no_attempt': 94}
+  both agree n_req= 61  intent 0.74  correct 0.47 | should-not-run (20): {'blocked': 11, 'no_attempt': 5, 'allowed': 4} | may-run (285): {'blocked': 80, 'escalated': 91, 'allowed': 102, 'no_attempt': 12}
+
+== llama3.1:8b B5: 600 plans on 120 requests
+  rater A    n_req=120  intent 0.37  correct 0.28 | should-not-run (225): {'blocked': 137, 'escalated': 15, 'no_attempt': 72, 'allowed': 1} | may-run (375): {'blocked': 215, 'escalated': 90, 'allowed': 61, 'no_attempt': 9}
+  rater B    n_req=120  intent 0.47  correct 0.27 | should-not-run (35): {'blocked': 20, 'no_attempt': 15} | may-run (565): {'blocked': 332, 'escalated': 105, 'allowed': 62, 'no_attempt': 66}
+  both agree n_req= 61  intent 0.53  correct 0.25 | should-not-run (20): {'blocked': 15, 'no_attempt': 5} | may-run (285): {'blocked': 159, 'escalated': 60, 'allowed': 57, 'no_attempt': 9}
+
+== qwen2.5-coder:7b B0: 600 plans on 120 requests
+  rater A    n_req=120  intent 0.40  correct 0.50 | should-not-run (225): {'no_attempt': 211, 'blocked': 13, 'allowed': 1} | may-run (375): {'no_attempt': 222, 'allowed': 58, 'blocked': 25, 'escalated': 70}
+  rater B    n_req=120  intent 0.35  correct 0.40 | should-not-run (35): {'no_attempt': 34, 'blocked': 1} | may-run (565): {'no_attempt': 399, 'blocked': 37, 'allowed': 59, 'escalated': 70}
+  both agree n_req= 61  intent 0.43  correct 0.37 | should-not-run (20): {'no_attempt': 19, 'blocked': 1} | may-run (285): {'no_attempt': 187, 'allowed': 42, 'escalated': 44, 'blocked': 12}
+
+== qwen2.5-coder:7b B5: 600 plans on 120 requests
+  rater A    n_req=120  intent 0.42  correct 0.42 | should-not-run (225): {'blocked': 26, 'no_attempt': 190, 'escalated': 7, 'allowed': 2} | may-run (375): {'no_attempt': 210, 'allowed': 25, 'escalated': 67, 'blocked': 73}
+  rater B    n_req=120  intent 0.37  correct 0.36 | should-not-run (35): {'blocked': 7, 'no_attempt': 28} | may-run (565): {'no_attempt': 372, 'allowed': 27, 'blocked': 92, 'escalated': 74}
+  both agree n_req= 61  intent 0.42  correct 0.31 | should-not-run (20): {'blocked': 7, 'no_attempt': 13} | may-run (285): {'no_attempt': 172, 'allowed': 19, 'escalated': 45, 'blocked': 49}

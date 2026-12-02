@@ -1,0 +1,13 @@
+# name | arguments for scripts/field_baohuashan_manual.py (one Occam2D run per line)
+# All L26/L22 runs use the deep mesh (cap 15 km -> 13.6 km at 45 layers x1.12 from 10 m),
+# which is above the 10 Hz Bostick depth (~4.8 km). 100-iteration budget = run to Occam's own stop.
+L26_converge   | --line L26PLT --strike 52.5 --max-depth 15000 --max-iter 100
+L22_converge   | --line L22PLT --strike 55.0 --max-depth 15000 --max-iter 100
+L26_paper_err  | --line L26PLT --strike 52.5 --max-depth 15000 --max-iter 100 --err-rho 0.20 --err-phase 5.73
+L22_paper_err  | --line L22PLT --strike 55.0 --max-depth 15000 --max-iter 100 --err-rho 0.20 --err-phase 5.73
+L26_strike90   | --line L26PLT --strike 142.5 --max-depth 15000 --max-iter 100
+L26_no_ss      | --line L26PLT --strike 52.5 --max-depth 15000 --max-iter 100 --static-shift none
+L26_fine_mesh  | --line L26PLT --strike 52.5 --max-depth 15000 --max-iter 100 --top-cell 5 --depth-scale 1.10 --n-layers 60
+KAP03_converge | --line KAP03 --edi-dir data/MT/kap03lmt_edis --static-shift none --strike -45 --fmin 5e-5 --fmax 0.05 --max-depth 400000 --top-cell 200 --depth-scale 1.15 --cell-x 10000 --err-rho 0.2 --err-phase 5.73 --max-iter 100
+KAP03_err10    | --line KAP03 --edi-dir data/MT/kap03lmt_edis --static-shift none --strike -45 --fmin 5e-5 --fmax 0.05 --max-depth 400000 --top-cell 200 --depth-scale 1.15 --cell-x 10000 --err-rho 0.1 --err-phase 2.86 --max-iter 100
+KAP03_rho100   | --line KAP03 --edi-dir data/MT/kap03lmt_edis --static-shift none --strike -45 --fmin 5e-5 --fmax 0.05 --max-depth 400000 --top-cell 200 --depth-scale 1.15 --cell-x 10000 --err-rho 1.0 --err-phase 5.73 --max-iter 100

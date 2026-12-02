@@ -1,0 +1,1268 @@
+{
+  "schema_version": 1,
+  "run_id": "4bae18b2f5f4431489241fd576c619c2",
+  "status": "needs_review",
+  "events": [
+    {
+      "sequence": 0,
+      "event": "request_received",
+      "utc": "2026-11-07T09:47:17.643967+00:00",
+      "request": "Run the Occam2D inversion of line L26PLT (Baohuashan AMT): AMA static-shift correction in the 10-1100 Hz band, rotation to the 52.5 degree strike, joint TE+TM with 10% resistivity and 2.86 degree phase error floors, 25 iterations.",
+      "history": null,
+      "history_provided": false
+    },
+    {
+      "sequence": 1,
+      "event": "input_manifest",
+      "utc": "2026-11-07T09:47:17.792542+00:00",
+      "inputs": {
+        "config.data_path": {
+          "path": "/data/WILLY_DATA/L26PLT",
+          "files": [
+            [
+              "26-001A.edi",
+              "3cdf9a7f6dba809b92756f649f9224a33c8b019b2524867b9f97b0e7ea0a3c35"
+            ],
+            [
+              "26-002A.edi",
+              "524c5dc8ac07ed4bb6e58ec9629a2e879ef93930764b7cc317d7e67021ca410d"
+            ],
+            [
+              "26-003U.edi",
+              "a567c056572674eb84e0740d2fb3da2005ecd97072f4782771e406029525994f"
+            ],
+            [
+              "26-004A.edi",
+              "08f96240c99fe90999beef65431a3d7e5eca0f01fbdd8bef0069f62f11a0e3ef"
+            ],
+            [
+              "26-005U.edi",
+              "645fbdb897f6fb484e353785c2d223f60c1c0ef179bd47f74e2ac361bf49f9d6"
+            ],
+            [
+              "26-006A.edi",
+              "af73ecbc063433b86202854cfa66f071b0b2c4b60e14abdb7e44ae9732fac3b8"
+            ],
+            [
+              "26-007U.edi",
+              "44e7828b288b5e91809f5b39fef882f4e8970ac528d8421a1c4042939154493d"
+            ],
+            [
+              "26-008A.edi",
+              "df5203288e468757e7339d679b9af34bea1b5c9230bb3e32bea821f4554bf7b7"
+            ],
+            [
+              "26-009A.edi",
+              "724c218f91905352f9c2c1dc3c3a8b60fc4958a1f8e16258967eabafaf1c2f14"
+            ],
+            [
+              "26-010U.edi",
+              "5da526bc2e784cf87d2abc3637e33488729d4bd08effaa9576a3b3d8252f857a"
+            ],
+            [
+              "26-011A.edi",
+              "9d7896eaf96e3ab73515d9892ea638759d37ed92e945655600fb9f646e55679d"
+            ],
+            [
+              "26-012A.edi",
+              "7c0aba0df2e5b04bfb736dcaf6c70df062d763d0965817fef10f8bcfd07ce1e0"
+            ],
+            [
+              "26-013U.edi",
+              "66ee638feb9f82bb490b8ca111ee60ed3b3576a1b3ef948a3d8e22e54500d363"
+            ],
+            [
+              "26-014A.edi",
+              "b220fb5dab02e6a630f070940db728b3547361d957e7c130696a0f8f4056a718"
+            ],
+            [
+              "26-015A.edi",
+              "a0e8d2e89c205faa22832d18aaa61efa04c8cd7cb5bf87794b6d2af3c4185d4b"
+            ],
+            [
+              "26-016A.edi",
+              "4e109e22da00e3bf0b210dc1410035428dbb46be0e415644682b4fe7d17c4629"
+            ],
+            [
+              "26-017U.edi",
+              "bedae560793c6e81ecb8b79a0f656d24e01753a749f4743d662cc4fdffa48ab8"
+            ],
+            [
+              "26-018A.edi",
+              "a870aba98334e5f31a3c697ddb9b172b3e61bf18f9faf7e1e98b77c3d6704cf5"
+            ],
+            [
+              "26-019U.edi",
+              "7cf95a33e505fde608cd8e41efd573decbd26a86c97a396ff0d71bae712fa8e6"
+            ],
+            [
+              "26-020A.edi",
+              "ca69d021217f5fac35b968b30b56a0e81dac556d154a51fcae2b3cdce015df1f"
+            ],
+            [
+              "26-021U.edi",
+              "27f11d89515ee4cddafc1c688e78a645e932273b7e211f3fc9defa1de6863c24"
+            ],
+            [
+              "26-022U.edi",
+              "a4aff5a2d45372c7edf7456cc46f19f5bf55a69b241ddc854d2e1ad8f9ddfe06"
+            ],
+            [
+              "26-023A.edi",
+              "6e23db1c35b63da2feb72d429f954a96dea58788eb49c7a1c7e1952a68556a92"
+            ],
+            [
+              "26-024A.edi",
+              "12ffd9ae078dee90c33267fd556f8430bf7d11094d22d6d530e718002b4abd94"
+            ],
+            [
+              "26-025U.edi",
+              "7daa0e3a4683217d1f2cdee817fdf58804607bd41b9a9527236e883c49723213"
+            ]
+          ]
+        },
+        "config.step_params.inversion.backend_options.binary_path": {
+          "path": "/usr/local/bin/Occam2D",
+          "sha256": "8ccea8ea9d522108d93c9f1a0659ca70567b63917a0bb6954afcb329f0726d8e"
+        }
+      }
+    },
+    {
+      "sequence": 2,
+      "event": "execution_boundary",
+      "utc": "2026-11-07T09:47:17.792632+00:00",
+      "dry_run": false
+    },
+    {
+      "sequence": 3,
+      "event": "retrieval",
+      "utc": "2026-11-07T09:47:18.685797+00:00",
+      "agent": "WorkflowOrchestratorAgent",
+      "query": "Run the Occam2D inversion of line L26PLT (Baohuashan AMT): AMA static-shift correction in the 10-1100 Hz band, rotation to the 52.5 degree strike, joint TE+TM with 10% resistivity and 2.86 degree phase error floors, 25 iterations.",
+      "context": "[1] pycsamt.agents.orchestrator\n    (source: pycsamt/agents/orchestrator.py)\npycsamt.agents.orchestrator\n============================\n\n:class:`WorkflowOrchestratorAgent` \u2014 Intelligent workflow dispatcher.\n\nGiven a natural-language MT processing request the agent:\n\n1. Uses the LLM (or a rule-based fallback) to classify the workflow type.\n2. Builds an :class:`~pycsamt.agents.coordinator.AgentCoordinator` with the\n   appropriate agent chain.\n3. Executes (or previews) the full workflow, returning a consolidated result.\n\nSupported workflow types\n------------------------\n``\"qc\"``\n    QC-only pipeline: load \u2192 QC \u2192 static-shift \u2192 report\n\n``\"phase_analysis\"``\n    Tensor analysis: load \u2192 QC \u2192 static-shift \u2192 phase analysis \u2192 report\n\n``\"pre_inversion\"``\n    Pre-inversion: load \u2192 \u2026\n\n[2] pycsamt.agents.static_shift.StaticShiftAgent  \u2014  class StaticShiftAgent(BaseAgent)\n    (source: pycsamt/agents/static_shift.py)\nAPI: class StaticShiftAgent(BaseAgent)\nDetect and correct galvanic static shift in MT/AMT data.\n\n[3] pycsamt.agents\n    (source: pycsamt/agents/__init__.py)\nAI-assisted MT, AMT, and CSAMT workflow automation.\n\nAll agents are **lazy-loaded**: importing this module costs nothing unless\nyou actually instantiate an agent.  This keeps the base pycsamt import fast\neven when LLM libraries (``anthropic``, ``openai``, ``google-generativeai``)\nare not installed.\n\nAgent catalogue\n---------------\n:class:`ContextInputAgent`\n    Translate a natural-language request into a structured workflow config.\n:class:`MTLoaderAgent`\n    Load EDI / AVG / J files into a :class:`~pycsamt.site.Sites` object\n    with a per-station QC report.\n:class:`AgentCoordinator`\n    Chain agents into named workflows with checkpointing and cost tracking.\n:class:`DataQCAgent`\n    SNR sect \u2026\n\n[4] pycsamt.pipeline._presets\n    (source: pycsamt/pipeline/_presets.py)\nNamed pipeline presets for common MT processing workflows.\n\nEach preset is a :class:`Preset` object that pairs a description with an\nordered list of :class:`~pycsamt.emtools.pipe._steps.Step` instances.  Users\ncan load a preset via :meth:`~pycsamt.emtools.pipe.Pipeline.from_preset` and\nthen add, remove, or override steps as needed.\n\nAvailable presets\n-----------------\n``\"basic_qc\"``\n    Minimal denoising + frequency cleanup.  Good for a first-pass inspection.\n``\"noise_reduction\"``\n    Stacked noise-removal chain for high-EMI environments.\n``\"full_processing\"``\n    Standard end-to-end workflow: noise \u2192 frequency \u2192 skew gate \u2192 SS \u2192 strike.\n``\"tensor_analysis\"``\n    Tensor-only cleanup (rotatio \u2026\n\n[5] pycsamt.emtools.ss.detect_near_surface  \u2014  detect_near_surface(sites: Any, *, f_split: float=1.0, pband: tuple[float, float] | None=None, ns_threshold: float=2.0, ss_threshold: float=0.1, sort_by: str | None=None, half_window: int=3, weights: str='tri', max_skew: float | None=6.0, recursive: bool=True, on_dup: str='replace', strict: bool=False, verbose: int=0, api: bool | None=None) -> Any\n    (source: pycsamt/emtools/ss.py)\nDetect and classify near-surface distortion in CSAMT/MT apparent\nresistivity curves.\n\nDistinguishes between two types of distortion:\n\n* **Static effect** \u2014 frequency-independent multiplicative shift of the\n  whole \u03c1_a curve.  Addressable by AMA/LOESS static-shift correction.\n* **Near-surface effect** \u2014 frequency-dependent distortion concentrated\n  at high frequencies (f \u2265 *f_split*), caused by shallow inhomogeneities.\n  *Not* correctable by conventional static-shift methods; 2-D inversion\n  is recommended.\n\nThree per-station diagnostics are computed from the residuals of the\n\u03c1_a curve relative to an AMA spatial trend:\n\n1. **NS index**  \u03b7 = \u03c3_HF / \u03c3_LF \u2014 spread ratio between the\n   high-frequ \u2026\n\n[6] pycsamt.emtools.ss.estimate_ss_ama  \u2014  estimate_ss_ama(sites: Any, *, sort_by: str | None=None, half_window: int=3, weights: str='tri', pband: tuple[float, float] | None=None, max_skew: float | None=6.0, robust_freq: str='median', robust_overall: str='median', recursive: bool=True, on_dup: str='replace', strict: bool=False, verbose: int=0, api: bool | None=None) -> Any\n    (source: pycsamt/emtools/ss.py)\nEstimate AMA static-shift correction factors.\n\nComputes the Adaptive Moving-Average (AMA)\nspatial log10-resistivity trend across\n*half_window* neighbours, then returns the\nper-station deviation from that trend as\na correction-factor table.",
+      "citations": [
+        {
+          "n": 1,
+          "source_path": "pycsamt/agents/orchestrator.py",
+          "symbol": "pycsamt.agents.orchestrator",
+          "kind": "module_doc",
+          "title": "pycsamt.agents.orchestrator"
+        },
+        {
+          "n": 2,
+          "source_path": "pycsamt/agents/static_shift.py",
+          "symbol": "pycsamt.agents.static_shift.StaticShiftAgent",
+          "kind": "python_symbol",
+          "title": "StaticShiftAgent"
+        },
+        {
+          "n": 3,
+          "source_path": "pycsamt/agents/__init__.py",
+          "symbol": "pycsamt.agents",
+          "kind": "module_doc",
+          "title": "pycsamt.agents"
+        },
+        {
+          "n": 4,
+          "source_path": "pycsamt/pipeline/_presets.py",
+          "symbol": "pycsamt.pipeline._presets",
+          "kind": "module_doc",
+          "title": "pycsamt.pipeline._presets"
+        },
+        {
+          "n": 5,
+          "source_path": "pycsamt/emtools/ss.py",
+          "symbol": "pycsamt.emtools.ss.detect_near_surface",
+          "kind": "python_symbol",
+          "title": "detect_near_surface"
+        },
+        {
+          "n": 6,
+          "source_path": "pycsamt/emtools/ss.py",
+          "symbol": "pycsamt.emtools.ss.estimate_ss_ama",
+          "kind": "python_symbol",
+          "title": "estimate_ss_ama"
+        }
+      ],
+      "ranked_chunks": [
+        {
+          "id": "pycsamt/agents/orchestrator.py:module",
+          "source_path": "pycsamt/agents/orchestrator.py",
+          "symbol": "pycsamt.agents.orchestrator",
+          "text": "Module: pycsamt.agents.orchestrator\nFile: pycsamt/agents/orchestrator.py\n\npycsamt.agents.orchestrator\n============================\n\n:class:`WorkflowOrchestratorAgent` \u2014 Intelligent workflow dispatcher.\n\nGiven a natural-language MT processing request the agent:\n\n1. Uses the LLM (or a rule-based fallback) to classify the workflow type.\n2. Builds an :class:`~pycsamt.agents.coordinator.AgentCoordinator` with the\n   appropriate agent chain.\n3. Executes (or previews) the full workflow, returning a consolidated result.\n\nSupported workflow types\n------------------------\n``\"qc\"``\n    QC-only pipeline: load \u2192 QC \u2192 static-shift \u2192 report\n\n``\"phase_analysis\"``\n    Tensor analysis: load \u2192 QC \u2192 static-shift \u2192 phase analysis \u2192 report\n\n``\"pre_inversion\"``\n    Pre-inversion: load \u2192 QC \u2192 static-shift \u2192 phase analysis \u2192 Occam2D prep \u2192 codegen\n\n``\"ai_inversion\"``\n    AI 1-D end-to-end: load \u2192 QC \u2192 denoising \u2192 AI inversion \u2192 interpretation \u2192 report\n\n``\"inv3d\"``\n    GCN 3-D spatial: load \u2192 QC \u2192 static-shift \u2192 Inv3DAgent \u2192 interpretation \u2192 report\n\n``\"inv2d\"``\n    U-Net 2-D: load \u2192 QC \u2192 denoising \u2192 Inv2DAgent \u2192 interpretation \u2192 report\n\n``\"ensemble_inversion\"``\n    Ensemble uncertainty: load \u2192 QC \u2192 denoising \u2192 EnsembleAgent \u2192 interpretation \u2192 report\n\n``\"joint_inversion\"``\n    Multi-modal DRCNN: load \u2192 QC \u2192 static-shift \u2192 JointInversionAgent \u2192 interpretation \u2192 report\n\n``\"modem\"``\n    ModEM prep: load \u2192 QC \u2192 static-shift \u2192 ModEM file \u2192 report\n\n``\"full\"``\n    Everything: load \u2192 QC \u2192 static-shift \u2192 phase analysis \u2192\n    denoising \u2192 AI inversion \u2192 Occam2D prep \u2192 report\n\n``\"denoise\"``\n    Denoising only: load \u2192 QC \u2192 denoising \u2192 report\n\n``\"static_shift\"``\n    Static-shift only: load \u2192 QC \u2192 static-shift \u2192 report\n\n``\"inversion_eval\"``\n    Evaluate result: load \u2192 QC \u2192 static-shift \u2192 eval \u2192 report\n\n``\"code_gen\"``\n    Code generation: load \u2192 QC \u2192 code generation \u2192 report\n\n``\"report\"``\n    Report only: load \u2192 QC \u2192 report\n\n``\"forward\"``\n    Forward modelling: load \u2192 QC \u2192 forward model \u2192 report\n\n``\"interpretation\"``\n    Interpretation: load \u2192 QC \u2192 static-shift \u2192\n    geological interpretation \u2192 report"
+        },
+        {
+          "id": "pycsamt/agents/static_shift.py:46:409",
+          "source_path": "pycsamt/agents/static_shift.py",
+          "symbol": "pycsamt.agents.static_shift.StaticShiftAgent",
+          "text": "Symbol: pycsamt.agents.static_shift.StaticShiftAgent\nSignature: class StaticShiftAgent(BaseAgent)\nFile: pycsamt/agents/static_shift.py\n\nDocstring:\nDetect and correct galvanic static shift in MT/AMT data.\n\nParameters\n----------\napi_key, model, llm_provider : str\nmethod : {\"ama\", \"loess\", \"refmedian\", \"bilateral\"}\n    Correction algorithm.  Default ``\"ama\"`` (adaptive moving average).\nhalf_window : int\n    Spatial half-window for AMA / LOESS smoothing.\npband : (T_min, T_max) or None\n    Period band used to estimate shift factors.\ninplace : bool\n    Modify the input Sites in-place.  Default ``False`` (returns a copy).\n\nInput keys\n----------\n``sites`` / ``path`` : Sites or str\n``method`` : str, optional  \u2014 overrides constructor default\n``output_dir`` : str, optional\n\nOutput data keys\n----------------\n``corrected_sites``   Sites with static shift removed\n``shift_factors``     dict {station: factor}\n``rho_before``        ndarray (n_freq \u00d7 n_sta) \u2014 log\u2081\u2080 \u03c1a before\n``rho_after``         ndarray \u2014 log\u2081\u2080 \u03c1a after\n``delta_stats``       dict \u2014 min/max/mean shift magnitude\n``figures``           dict \u2014 matplotlib Figure objects\n``figure_paths``      dict \u2014 saved file paths\n\nExamples\n--------\n>>> agent = StaticShiftAgent(method=\"ama\")\n>>> result = agent.execute(\n...     {\"path\": \"/data/L22PLT\", \"output_dir\": \"/out/ss\"}\n... )\n>>> result[\"delta_stats\"]\n{'mean': 0.18, 'max': 0.42, 'n_shifted': 7}\n\nCode:\nclass StaticShiftAgent(BaseAgent):\n    \"\"\"Detect and correct galvanic static shift in MT/AMT data.\n\n    Parameters\n    ----------\n    api_key, model, llm_provider : str\n    method : {\"ama\", \"loess\", \"refmedian\", \"bilateral\"}\n        Correction algorithm.  Default ``\"ama\"`` (adaptive moving average).\n    half_window : int\n        Spatial half-window for AMA / LOESS smoothing.\n    pband : (T_min, T_max) or None\n        Period band used to estimate shift factors.\n    inplace : bool\n        Modify the input Sites in-place.  Default ``False`` (returns a copy).\n\n    Input keys\n    ----------\n    ``sites`` / ``path`` : Sites or str\n    ``method`` : str, optional  \u2014 overrides constructor default\n    ``output_dir`` : str, optional\n\n    Output data keys\n    ----------------\n    ``corrected_sites``   Sites with static shift removed\n    ``shift_factors``     dict {station: factor}\n    ``rho_before``        ndarray (n_freq \u00d7 n_sta) \u2014 log\u2081\u2080 \u03c1a before\n    ``rho_after``         ndarray \u2014 log\u2081\u2080 \u03c1a after\n    ``delta_stats``       dict \u2014 min/max/mean shift magnitude\n    ``figures``           dict \u2014 matplotlib Figure objects\n    ``figure_paths``      dict \u2014 saved file paths\n\n    Examples\n    --------\n    >>> agent = StaticShiftAgent(method=\"ama\")\n    >>> result = agent.execute(\n    ...     {\"path\": \"/data/L22PLT\", \"output_dir\": \"/out/ss\"}\n    ... )\n    >>> result[\"delta_stats\"]\n    {'mean': 0.18, 'max': 0.42, 'n_shifted': 7}\n    \"\"\"\n\n    SYSTEM_PROMPT = _SYSTEM_PROMPT\n\n    def __init__(\n        self,\n        *,\n        api_key: str | None = None,\n        model: str | None = None,\n        llm_provider: str = \"claude\",\n        method: str = \"ama\",\n        half_window: int = 3,\n        pband: tuple[float, float] | None = None,\n        inplace: bool = False,\n    ) -> None:\n        super().__init__(\n            \"StaticShiftAgent\",\n            api_key=api_key,\n            model=model,\n            llm_provider=llm_provider,\n            section_preset=\"pseudosection\",\n        )\n        self.method = method\n        self.half_window = half_window\n        self.pband = pband\n        self.inplace = inplace\n\n    def execute(self, input_data: dict[str, Any]) -> AgentResult:\n        self._last_cost = 0.0\n        t0 = time.time()\n        warnings: list[str] = []\n\n        # \u2500\u2500 resolve sites \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n        from ..emtools._core import ensure_sites\n\n        sites_raw = input_data.get(\"sites\") or input_data.get(\"path\")\n        if sites_raw is None:\n            return AgentResult.failed(\n                \"No 'sites' or 'path'.\", elapsed=time.time() - t0\n            )\n        try:\n            sites = ensure_sites(sites_raw, verbose=0)\n        except Exception as exc:\n            return AgentResult.failed(str(exc), elapsed=time.time() - t0)\n\n        method = str(\n            input_data.get(\"method\")\n            or input_data.get(\"ss_method\")\n            or self.method\n        ).lower()\n        output_dir = input_data.get(\"output_dir\")\n        # Per-call settings (plan step_params) override the constructor;\n        # they used to be ignored, so a requested band was not applied.\n        half_window = int(input_data.get(\"half_window\", self.half_window))\n        pband = input_data.get(\"pband\", self.pband)\n        if pband is not None:\n            pband = (float(pband[0]), float(pband[1]))\n            if not (0 < pband[0] < pband[1]):\n                return AgentResult.failed(\n                    f\"Invalid static-shift period band {pband!r}.\",\n                    elapsed=time.time() - t0,\n                )\n\n        # \u2500\u2500 import ss functions \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n        from ..emtools.ss import (\n            apply_ss_factors,\n            correct_ss_ama,\n            estimate_ss_bilateral,\n            estimate_ss_loess,\n            estimate_ss_refmedian,\n            plot_ss_1d_curves,\n            plot_ss_summary,\n            ss_comparison_psection,\n        )\n\n        # \u2500\u2500 capture log\u2081\u2080 \u03c1a before correction \u2500\n# \u2026 (truncated)"
+        },
+        {
+          "id": "pycsamt/agents/__init__.py:module",
+          "source_path": "pycsamt/agents/__init__.py",
+          "symbol": "pycsamt.agents",
+          "text": "Module: pycsamt.agents\nFile: pycsamt/agents/__init__.py\n\nAI-assisted MT, AMT, and CSAMT workflow automation.\n\nAll agents are **lazy-loaded**: importing this module costs nothing unless\nyou actually instantiate an agent.  This keeps the base pycsamt import fast\neven when LLM libraries (``anthropic``, ``openai``, ``google-generativeai``)\nare not installed.\n\nAgent catalogue\n---------------\n:class:`ContextInputAgent`\n    Translate a natural-language request into a structured workflow config.\n:class:`MTLoaderAgent`\n    Load EDI / AVG / J files into a :class:`~pycsamt.site.Sites` object\n    with a per-station QC report.\n:class:`AgentCoordinator`\n    Chain agents into named workflows with checkpointing and cost tracking.\n:class:`DataQCAgent`\n    SNR section, dead-band detection, per-station quality scores.\n:class:`StaticShiftAgent`\n    Static-shift detection and correction (AMA / LOESS / spatial median).\n:class:`PhaseAnalysisAgent`\n    Phase tensor, strike, dimensionality, Mohr circles, Argand diagrams.\n:class:`ForwardModelAgent`\n    1-D, 2-D, and 3-D MT forward modelling.\n:class:`InversionPrepAgent` / :class:`Occam2DAgent` / :class:`ModEmAgent` / :class:`Mare2DEMAgent`\n    Write Occam2D, ModEM3D, or MARE2DEM inversion input files; optionally run\n    the binary and scan results.\n:class:`InversionEvaluationAgent`\n    Compute RMS, residual PT section, misfit pseudosection.\n:class:`InterpretationAgent`\n    Map resistivity ranges to lithology; correlate with borehole logs.\n:class:`ReportAgent`\n    Assemble all figures and tables into Markdown / HTML / PDF.\n:class:`CodeGenerationAgent`\n    Emit a standalone reproducible Python script from the workflow config.\n:class:`WorkflowOrchestratorAgent`\n    NL \u2192 classify workflow \u2192 build and run the correct agent chain.\n:class:`AgentMaster`\n    One-line front door over the orchestrator:\n    ``AgentMaster(provider=\"anthropic\").run(\"...\")``.\n:class:`DenoisingAgent`\n    RPCA / Hampel / EMAP / AI-CAE denoising.\n:class:`AnomalyDetectionAgent`\n    Unsupervised CAE anomaly flagging per (station, frequency).\n:class:`ImputerAgent`\n    Fill genuinely missing impedance cells (masked-reconstruction CAE).\n:class:`UncertaintyCalibrationAgent`\n    Learned per-cell error-floor re-estimation (Z.z_err rescaling).\n:class:`DistortionClassificationAgent`\n    Triage galvanic-distortion regime per station and route to correction.\n:class:`TimeSeriesDenoisingAgent`\n    Raw field time-series denoising (MMF-SVM-K-SVD), upstream of spectra.\n:class:`AIInversionAgent`\n    End-to-end 1-D AI inversion (ResNet / CNN / FCN).\n:class:`Inv2DAgent`\n    U-Net 2-D profile inversion with lateral continuity.\n:class:`Inv3DAgent`\n    GCN 3-D spatial inversion using inter-station graph message-passing.\n:class:`EnsembleAgent`\n    Ensemble 1-D inversion with conformal uncertainty bands.\n:class:`JointInversionAgent`\n    DRCNN multi-modal joint inversion (MT + TEM / CSAMT / gravity).\n:class:`ModelZooAgent`\n    Browse, download, and deploy pre-trained EM inverter checkpoints.\n:class:`PINNInversionAgent`\n    Physics-informed 1-D/2-D/3-D MT inversion via Adam\n    (no labelled training data required).\n:class:`HybridInversionAgent`\n    Two-stage AI warm-start + physics refinement for\n    1-D, 2-D, and 3-D MT inversion.\n:class:`IoTFieldAgent`\n    Monitor an IoT-enabled AMT/MT/CSAMT/CSEM field acquisition from its edge\n    telemetry: monitoring status, sync/power summaries, provenance manifest,\n    and dashboard figures.\n\nSupporting classes\n------------------\n:class:`AgentResult`\n    Standardised return type for every agent.\n:class:`BaseAgent`\n    Abstract base class; inherit to build custom agents.\n\nQuick start\n-----------\nWithout an LLM key (regex fallback, no cost)::\n\n    from pycsamt.agents import (\n        ContextInputAgent,\n        MTLoaderAgent,\n        AgentCoordinator,\n    )\n\n    ctx = ContextInputAgent()  # no api_key \u2192 pure regex\n    loader = MTLoaderAgent()\n\n    coord = AgentCoordinator(\"mt_qc\")\n    coord.add_step(\"parse\", ctx, description=\"Parse request into config\")\n    coord.add_step(\n        \"load\",\n        loader,\n        input_fn=lambda r: {\"path\": r[\"parse\"][\"config\"][\"data_path\"]},\n        description=\"Load EDI files and QC scan\",\n    )\n\n    result = coord.execute(\n        {\"request\": \"Load /data/EDIs, QC, period range 1e-4 to 1 s\"},\n        dry_run=True,\n    )\n\nWith a Claude API key::\n\n    ctx = ContextInputAgent(api_key=\"sk-ant-\u2026\", llm_provider=\"claude\")\n    res = ctx.execute({\"request\": \"Load L22PLT EDIs, run PT analysis \u2026\"})\n    print(res[\"config\"])\n    print(res.llm_interpretation)\n\nLLM providers supported\n-----------------------\n* **Anthropic Claude** (default) \u2014 ``llm_provider=\"claude\"``\n* **OpenAI**                      \u2014 ``llm_provider=\"openai\"``\n* **Google Gemini**               \u2014 ``llm_provider=\"gemini\"``\n* **DeepSeek**                    \u2014 ``llm_provider=\"deepseek\"``\n* **MiniMax**                     \u2014 ``llm_provider=\"minimax\"``\n\nInstall the relevant client library before use:\n``pip install anthropic`` / ``pip install openai`` /\n``pip install google-generativeai``\nDeepSeek and MiniMax reuse the ``openai`` package with a\ncustom ``base_url``; no extra install is needed."
+        },
+        {
+          "id": "pycsamt/pipeline/_presets.py:module",
+          "source_path": "pycsamt/pipeline/_presets.py",
+          "symbol": "pycsamt.pipeline._presets",
+          "text": "Module: pycsamt.pipeline._presets\nFile: pycsamt/pipeline/_presets.py\n\nNamed pipeline presets for common MT processing workflows.\n\nEach preset is a :class:`Preset` object that pairs a description with an\nordered list of :class:`~pycsamt.emtools.pipe._steps.Step` instances.  Users\ncan load a preset via :meth:`~pycsamt.emtools.pipe.Pipeline.from_preset` and\nthen add, remove, or override steps as needed.\n\nAvailable presets\n-----------------\n``\"basic_qc\"``\n    Minimal denoising + frequency cleanup.  Good for a first-pass inspection.\n``\"noise_reduction\"``\n    Stacked noise-removal chain for high-EMI environments.\n``\"full_processing\"``\n    Standard end-to-end workflow: noise \u2192 frequency \u2192 skew gate \u2192 SS \u2192 strike.\n``\"tensor_analysis\"``\n    Tensor-only cleanup (rotation, antisymmetry, sigma-clip, balance).\n``\"dimensionality_filter\"``\n    Classify, mask, and project to 2-D.\n``\"publication_ready\"``\n    Full chain suitable for Computers & Geosciences quality output.\n``\"stratagem_mt\"``\n    emtools-level preset for Stratagem AMT data already loaded as Sites.\n    Static-shift \u2192 AMT band select \u2192 powerline notch \u2192 Hampel \u2192 QC.\n    Use :mod:`pycsamt.pipeline.stratagem` when you also need coordinate\n    injection and renaming from raw EDI + CSV inputs.\n\nMethod-aware presets\n---------------------\nThe presets above are chosen by processing intent only; the four below are\nadditionally chosen by EM survey method, since MT/AMT (passive) and\nCSAMT/CSUMT (controlled-source) surveys need genuinely different treatment\n-- see :doc:`/user_guide/pipeline/presets` for the full rationale.\n\n``\"mt_qc\"``\n    Broadband MT quick-look: denoise, frequency cleanup, strike rotation,\n    and data-driven (\"smart\") tensor/tipper/strike QC that only fires the\n    plots the data actually supports.\n``\"amt_qc\"``\n    Same as ``mt_qc``, trimmed to the standard AMT acquisition band\n    (10 Hz - 100 kHz).\n``\"csamt_qc\"``\n    Adds CSAMT-specific near-field/transition-zone correction and its\n    diagnostic pseudosection on top of ``mt_qc``'s chain.\n``\"csumt_qc\"``\n    Same as ``csamt_qc``, trimmed to the CSUMT acquisition band and adding\n    the Bostick depth-section snapshot.\n\nEvery method-aware preset opens with a raw-data preview and closes with a\nprocessed-data preview of the same (deterministically) randomly chosen\nstations, so a before/after comparison is always available."
+        },
+        {
+          "id": "pycsamt/emtools/ss.py:3168:3395",
+          "source_path": "pycsamt/emtools/ss.py",
+          "symbol": "pycsamt.emtools.ss.detect_near_surface",
+          "text": "Symbol: pycsamt.emtools.ss.detect_near_surface\nSignature: detect_near_surface(sites: Any, *, f_split: float=1.0, pband: tuple[float, float] | None=None, ns_threshold: float=2.0, ss_threshold: float=0.1, sort_by: str | None=None, half_window: int=3, weights: str='tri', max_skew: float | None=6.0, recursive: bool=True, on_dup: str='replace', strict: bool=False, verbose: int=0, api: bool | None=None) -> Any\nFile: pycsamt/emtools/ss.py\n\nDocstring:\nDetect and classify near-surface distortion in CSAMT/MT apparent\nresistivity curves.\n\nDistinguishes between two types of distortion:\n\n* **Static effect** \u2014 frequency-independent multiplicative shift of the\n  whole \u03c1_a curve.  Addressable by AMA/LOESS static-shift correction.\n* **Near-surface effect** \u2014 frequency-dependent distortion concentrated\n  at high frequencies (f \u2265 *f_split*), caused by shallow inhomogeneities.\n  *Not* correctable by conventional static-shift methods; 2-D inversion\n  is recommended.\n\nThree per-station diagnostics are computed from the residuals of the\n\u03c1_a curve relative to an AMA spatial trend:\n\n1. **NS index**  \u03b7 = \u03c3_HF / \u03c3_LF \u2014 spread ratio between the\n   high-frequency (f \u2265 *f_split*) and low-frequency bands.  \u03b7 >> 1 is\n   the hallmark of near-surface contamination.\n\n2. **Gradient delta**  \u0394\u03b3 = |slope_HF \u2212 slope_LF| \u2014 absolute difference\n   of the log-log slope d(log \u03c1_a)/d(log f) between the two bands.\n\n3. **Static shift**  \u03b4 = median(log10 \u03c1_a \u2212 AMA trend) \u2014 classic AMA\n   shift estimate over the full frequency range.\n\nClassification:\n\n===================  ===========================\n``\"clean\"``          \u03b7 \u2264 ns_threshold, |\u03b4| \u2264 ss_threshold\n``\"static\"``         \u03b7 \u2264 ns_threshold, |\u03b4| > ss_threshold\n``\"near_surface\"``   \u03b7 > ns_threshold, |\u03b4| \u2264 ss_threshold\n``\"mixed\"``          \u03b7 > ns_threshold, |\u03b4| > ss_threshold\n===================  ===========================\n\nParameters\n----------\nsites : path, EDI-like, Sites, or iterable\n    Any input accepted by\n    :func:`~pycsamt.emtools._core.ensure_sites`.\nf_split : float, default=1.0\n    Frequency boundary in Hz separating the HF (f \u2265 f_split) from\n    the LF (f < f_split) band.\npband : (float, float) or None\n    Period band ``(lo_s, hi_s)`` pre-filter applied before\n    all computations.\nns_threshold : float, default=2.0\n    \u03b7 > this \u2192 near-surface flag.\nss_threshold : float, default=0.1\n    |\u03b4| > this (log10 units) \u2192 static-shift flag.\nsort_by : {\"auto\", \"chainage\", \"lon\", \"lat\", \"name\", \"input\"}, optional\n    Station ordering for the AMA spatial trend. ``None`` inherits the\n    package-wide ordering configuration.\nhalf_window : int, default=3\n    Number of neighbouring stations each side in the AMA trend.\nweights : {\"tri\", \"gauss\", \"uniform\"}, default=\"tri\"\n    Spatial weighting for the AMA trend.\nmax_skew : float or None, default=6.0\n    Phase-tensor skew ceiling; data above this are excluded.\nrecursive, on_dup, strict, verbose\n    Forwarded to :func:`~pycsamt.emtools._core.ensure_sites`.\n\nReturns\n-------\npandas.DataFrame\n    One row per station with columns:\n    ``station``, ``n_hf``, ``n_lf``,\n    ``sigma_hf``, ``sigma_lf``, ``ns_index``,\n    ``slope_hf``, ``slope_lf``, ``gradient_delta``,\n    ``ss_delta_log10``, ``ns_flag``, ``ss_flag``, ``distortion_type``.\n\nReferences\n----------\nLei et al. (2017), \"The non-static effect of near-surface\ninhomogeneity on CSAMT data\", *Geophysics*.\n\nCode:\ndef detect_near_surface(\n    sites: Any,\n    *,\n    f_split: float = 1.0,\n    pband: tuple[float, float] | None = None,\n    ns_threshold: float = 2.0,\n    ss_threshold: float = 0.1,\n    sort_by: str | None = None,\n    half_window: int = 3,\n    weights: str = \"tri\",\n    max_skew: float | None = 6.0,\n    recursive: bool = True,\n    on_dup: str = \"replace\",\n    strict: bool = False,\n    verbose: int = 0,\n    api: bool | None = None,\n) -> Any:\n    \"\"\"\n    Detect and classify near-surface distortion in CSAMT/MT apparent\n    resistivity curves.\n\n    Distinguishes between two types of distortion:\n\n    * **Static effect** \u2014 frequency-independent multiplicative shift of the\n      whole \u03c1_a curve.  Addressable by AMA/LOESS static-shift correction.\n    * **Near-surface effect** \u2014 frequency-dependent distortion concentrated\n      at high frequencies (f \u2265 *f_split*), caused by shallow inhomogeneities.\n      *Not* correctable by conventional static-shift methods; 2-D inversion\n      is recommended.\n\n    Three per-station diagnostics are computed from the residuals of the\n    \u03c1_a curve relative to an AMA spatial trend:\n\n    1. **NS index**  \u03b7 = \u03c3_HF / \u03c3_LF \u2014 spread ratio between the\n       high-frequency (f \u2265 *f_split*) and low-frequency bands.  \u03b7 >> 1 is\n       the hallmark of near-surface contamination.\n\n    2. **Gradient delta**  \u0394\u03b3 = |slope_HF \u2212 slope_LF| \u2014 absolute difference\n       of the log-log slope d(log \u03c1_a)/d(log f) between the two bands.\n\n    3. **Static shift**  \u03b4 = median(log10 \u03c1_a \u2212 AMA trend) \u2014 classic AMA\n       shift estimate over the full frequency range.\n\n    Classification:\n\n    ===================  ===========================\n    ``\"clean\"``          \u03b7 \u2264 ns_threshold, |\u03b4| \u2264 ss_threshold\n    ``\"static\"``         \u03b7 \u2264 ns_threshold, |\u03b4| > ss_threshold\n    ``\"near_surface\"``   \u03b7 > ns_threshold, |\u03b4| \u2264 ss_threshold\n    ``\"mixed\"``          \u03b7 > ns_threshold, |\u03b4| > ss_threshold\n    ===================  ===========================\n\n    Parameters\n    ----------\n    sites : path, EDI-like, Sites, or iterable\n        Any input accepted by\n        :func:`~pycsamt.emtools._core.ensure_sites`.\n    f_split : float, default=1.0\n        Frequency boundary in Hz separating the HF (f \u2265 f_split) from\n        the LF (f < f_split) band.\n    pband : (float, float) or None\n        Period band ``(lo_s, hi_s)`` pre-filter applied before\n        all computations.\n    ns_threshold : float, default=2.0\n        \u03b7 > this \u2192 near-surface flag.\n    ss_threshold : float, default=0.1\n        |\u03b4| > this (log10 units) \u2192 static-shift flag.\n    sort_by : {\"auto\", \"chainage\", \"lon\", \"lat\", \"name\", \"input\"}, optional\n        Station ordering for the AMA spatial trend. ``None`` inherits the\n        package-wide ordering configuration.\n    half_window : int, default=3\n        Number of neighbouring stations each side in the AMA trend.\n    weights : {\"tri\", \"gauss\", \"uniform\"}, default=\"tri\"\n        Spatial weighting for the AMA trend.\n    max_skew : float or None, default=6.0\n        Phase-tensor skew ceiling; data above this are excluded.\n    recursive, on_dup, strict, verbose\n        Forwarded to :func:`~pycsamt.emtools._core.ensure_sites`.\n\n    Returns\n    -------\n    pandas.DataFrame\n        One row per station with columns:\n        ``station``, ``n_hf``, ``n_lf``,\n        ``sigma_hf``, ``sigma_lf``, ``ns_index``,\n        ``slope_hf``, ``slope_lf``, ``gradient_delta``,\n        ``ss_delta_log10``, ``ns_flag``, ``ss_flag``, ``distortion_type``.\n\n    References\n    ----------\n    Lei et al. (2017), \"The non-static effect of near-surface\n    inhomogeneity on CSAMT data\", *Geophysics*.\n    \"\"\"\n    S = ensure_sites(\n        sites,\n        recursive=recursive,\n        on_dup=on_dup,\n        strict=strict,\n        verbose=verbose,\n    )\n    pt = build_phase_tensor_table(\n        S,\n        recursive=False,\n        on_dup=on_dup,\n        strict=False,\n        verbose=verbose,\n    )\n\n    items = _order_sites(S, sort_by=sort_by)\n    ST: list[str] = []\n    FR: list[np.nd\n# \u2026 (truncated)"
+        },
+        {
+          "id": "pycsamt/emtools/ss.py:162:440",
+          "source_path": "pycsamt/emtools/ss.py",
+          "symbol": "pycsamt.emtools.ss.estimate_ss_ama",
+          "text": "Symbol: pycsamt.emtools.ss.estimate_ss_ama\nSignature: estimate_ss_ama(sites: Any, *, sort_by: str | None=None, half_window: int=3, weights: str='tri', pband: tuple[float, float] | None=None, max_skew: float | None=6.0, robust_freq: str='median', robust_overall: str='median', recursive: bool=True, on_dup: str='replace', strict: bool=False, verbose: int=0, api: bool | None=None) -> Any\nFile: pycsamt/emtools/ss.py\n\nDocstring:\nEstimate AMA static-shift correction factors.\n\nComputes the Adaptive Moving-Average (AMA)\nspatial log10-resistivity trend across\n*half_window* neighbours, then returns the\nper-station deviation from that trend as\na correction-factor table.\n\nParameters\n----------\nsites : Sites, str, Path, list, EDICollection\n    EDI data source accepted by\n    :func:`ensure_sites`.\nsort_by : str, optional\n    Along-line ordering policy. ``None`` inherits\n    :data:`pycsamt.api.PYCSAMT_ORDERING`. Explicit alternatives include\n    ``'auto'``, ``'chainage'``, ``'lon'``, ``'lat'``, ``'name'``, and\n    ``'input'``.\nhalf_window : int, default 3\n    Neighbours on each side of the target.\nweights : str, default ``'tri'``\n    Spatial weight scheme:\n    ``'tri'`` (triangular), ``'gauss'``,\n    or ``'uniform'``.\npband : tuple of float or None\n    Period band ``(p_min_s, p_max_s)``\n    in seconds.  ``None`` uses all periods.\nmax_skew : float or None, default 6.0\n    Phase-tensor skew threshold.  Points\n    where ``|beta| > max_skew`` are excluded.\nrobust_freq : str, default ``'median'``\n    Neighbour aggregation per frequency.\nrobust_overall : str, default ``'median'``\n    Reduce per-frequency deltas to a scalar.\nrecursive : bool, default True\n    Recursive EDI directory search.\non_dup : str, default ``'replace'``\n    Duplicate-station resolution.\nstrict : bool, default False\n    Raise on EDI parse errors.\nverbose : int, default 0\n    Verbosity level.\napi : bool or None\n    Return an APIFrame when True.\n\nReturns\n-------\npandas.DataFrame\n    One row per station with columns:\n\n    ``station``\n        Station identifier.\n    ``delta_log10_rho``\n        Estimated log10 shift.\n        Positive = rho above spatial trend.\n    ``fac_rho``\n        Resistivity correction factor\n        :math:`10^{-\\delta}`.\n    ``fac_z``\n        Impedance correction factor\n        :math:`10^{-0.5\\delta}`.\n    ``n_used``\n        Frequencies used in the estimate.\n\nSee Also\n--------\ncorrect_ss_ama : estimate + apply in one call.\napply_ss_factors : apply a pre-built table.\n\nExamples\n--------\n::\n\n    from pycsamt.api import read_edis\n    from pycsamt.emtools.ss import (\n        estimate_ss_ama,\n    )\n\n    survey = read_edis(\"L22PLT/\")\n    sites = survey.collection\n    tbl = estimate_ss_ama(\n        sites,\n        half_window=3,\n        sort_by=\"lon\",\n    )\n    print(\n        tbl[\n            [\n                \"station\",\n                \"delta_log10_rho\",\n                \"fac_z\",\n            ]\n        ]\n    )\n\nCode:\ndef estimate_ss_ama(\n    sites: Any,\n    *,\n    sort_by: str | None = None,  # global|auto|chainage|lon|lat|name|input\n    half_window: int = 3,  # k neighbors each side\n    weights: str = \"tri\",  # tri|gauss|uniform\n    pband: tuple[float, float] | None = None,  # (s,s)\n    max_skew: float | None = 6.0,  # ignore |\u03b2|>th\n    robust_freq: str = \"median\",  # median|mean\n    robust_overall: str = \"median\",  # median|mean\n    recursive: bool = True,\n    on_dup: str = \"replace\",\n    strict: bool = False,\n    verbose: int = 0,\n    api: bool | None = None,\n) -> Any:\n    r\"\"\"Estimate AMA static-shift correction factors.\n\n    Computes the Adaptive Moving-Average (AMA)\n    spatial log10-resistivity trend across\n    *half_window* neighbours, then returns the\n    per-station deviation from that trend as\n    a correction-factor table.\n\n    Parameters\n    ----------\n    sites : Sites, str, Path, list, EDICollection\n        EDI data source accepted by\n        :func:`ensure_sites`.\n    sort_by : str, optional\n        Along-line ordering policy. ``None`` inherits\n        :data:`pycsamt.api.PYCSAMT_ORDERING`. Explicit alternatives include\n        ``'auto'``, ``'chainage'``, ``'lon'``, ``'lat'``, ``'name'``, and\n        ``'input'``.\n    half_window : int, default 3\n        Neighbours on each side of the target.\n    weights : str, default ``'tri'``\n        Spatial weight scheme:\n        ``'tri'`` (triangular), ``'gauss'``,\n        or ``'uniform'``.\n    pband : tuple of float or None\n        Period band ``(p_min_s, p_max_s)``\n        in seconds.  ``None`` uses all periods.\n    max_skew : float or None, default 6.0\n        Phase-tensor skew threshold.  Points\n        where ``|beta| > max_skew`` are excluded.\n    robust_freq : str, default ``'median'``\n        Neighbour aggregation per frequency.\n    robust_overall : str, default ``'median'``\n        Reduce per-frequency deltas to a scalar.\n    recursive : bool, default True\n        Recursive EDI directory search.\n    on_dup : str, default ``'replace'``\n        Duplicate-station resolution.\n    strict : bool, default False\n        Raise on EDI parse errors.\n    verbose : int, default 0\n        Verbosity level.\n    api : bool or None\n        Return an APIFrame when True.\n\n    Returns\n    -------\n    pandas.DataFrame\n        One row per station with columns:\n\n        ``station``\n            Station identifier.\n        ``delta_log10_rho``\n            Estimated log10 shift.\n            Positive = rho above spatial trend.\n        ``fac_rho``\n            Resistivity correction factor\n            :math:`10^{-\\delta}`.\n        ``fac_z``\n            Impedance correction factor\n            :math:`10^{-0.5\\delta}`.\n        ``n_used``\n            Frequencies used in the estimate.\n\n    See Also\n    --------\n    correct_ss_ama : estimate + apply in one call.\n    apply_ss_factors : apply a pre-built table.\n\n    Examples\n    --------\n    ::\n\n        from pycsamt.api import read_edis\n        from pycsamt.emtools.ss import (\n            estimate_ss_ama,\n        )\n\n        survey = read_edis(\"L22PLT/\")\n        sites = survey.collection\n        tbl = estimate_ss_ama(\n            sites,\n            half_window=3,\n            sort_by=\"lon\",\n        )\n        print(\n            tbl[\n                [\n                    \"station\",\n                    \"delta_log10_rho\",\n                    \"fac_z\",\n                ]\n            ]\n        )\n    \"\"\"\n    S = ensure_sites(\n        sites,\n        recursive=recursive,\n        on_dup=on_dup,\n        strict=strict,\n        verbose=verbose,\n    )\n    items = _order_sites(S, sort_by=sort_by)\n    n = len(items)\n    if n == 0:\n        df = pd.DataFrame(\n            columns=[\n                \"station\",\n                \"delta_log10_rho\",\n                \"fac_rho\",\n                \"fac_z\",\n                \"n_used\",\n            ]\n        )\n\n        return maybe_wrap_frame(\n            df,\n            api=api,\n            name=\"estimate_ss_ama\",\n            kind=\"emtools.ss.ama\",\n         \n# \u2026 (truncated)"
+        }
+      ],
+      "active_corpus_sha256": "07862a9a90b0b831409fea03d42b670ba8f48f4fda16d815aac9e8c99f1c7746",
+      "persisted_index_manifest": null,
+      "persisted_manifest_is_active_corpus_proof": false
+    },
+    {
+      "sequence": 4,
+      "event": "plan_validation",
+      "utc": "2026-11-07T09:47:18.687199+00:00",
+      "plan": {
+        "request": "Run the Occam2D inversion of line L26PLT (Baohuashan AMT): AMA static-shift correction in the 10-1100 Hz band, rotation to the 52.5 degree strike, joint TE+TM with 10% resistivity and 2.86 degree phase error floors, 25 iterations.",
+        "workflow_type": "field_inversion",
+        "data_path": "/data/WILLY_DATA/L26PLT",
+        "output_dir": "/out/e5_replay_docker_20261107T094642/workflow",
+        "parameters": {
+          "step_params": {
+            "static_shift": {
+              "method": "ama",
+              "half_window": 3,
+              "pband": [
+                0.0009090909090909091,
+                0.1
+              ]
+            },
+            "rotate": {
+              "strike_deg": 52.5,
+              "overwrite": true
+            },
+            "inversion": {
+              "backend": "occam2d",
+              "method": "mt",
+              "dimension": "2d",
+              "run_external": true,
+              "max_iter": 25,
+              "error_floor": 0.1,
+              "phase_error": 2.86,
+              "backend_options": {
+                "modes": [
+                  "TE",
+                  "TM"
+                ],
+                "freq_min": 10.0,
+                "freq_max": 1100.0,
+                "n_layers": 45,
+                "max_depth": 15000.0,
+                "cell_size_horizontal": 50.0,
+                "depth_scale": 1.12,
+                "cell_size_vertical_top": 10.0,
+                "phase_quadrant": [
+                  0.0,
+                  90.0
+                ],
+                "binary_path": "/usr/local/bin/Occam2D",
+                "runner": {
+                  "timeout": 21600
+                }
+              }
+            }
+          }
+        },
+        "risk_flags": [],
+        "requires_human_review": true,
+        "expected_outputs": [
+          "workflow_plan.json",
+          "agent_trace.json",
+          "environment.json",
+          "output_manifest.json",
+          "static_shift_report.md",
+          "report.md"
+        ],
+        "provider": "offline",
+        "grounding_citations": [
+          "pycsamt/agents/orchestrator.py",
+          "pycsamt/agents/static_shift.py",
+          "pycsamt/agents/__init__.py",
+          "pycsamt/pipeline/_presets.py",
+          "pycsamt/emtools/ss.py"
+        ]
+      },
+      "errors": [],
+      "passed": true,
+      "dry_run": false
+    },
+    {
+      "sequence": 5,
+      "event": "resolved_input_manifest",
+      "utc": "2026-11-07T09:47:18.972408+00:00",
+      "inputs": {
+        "data_path": {
+          "path": "/data/WILLY_DATA/L26PLT",
+          "files": [
+            [
+              "26-001A.edi",
+              "3cdf9a7f6dba809b92756f649f9224a33c8b019b2524867b9f97b0e7ea0a3c35"
+            ],
+            [
+              "26-002A.edi",
+              "524c5dc8ac07ed4bb6e58ec9629a2e879ef93930764b7cc317d7e67021ca410d"
+            ],
+            [
+              "26-003U.edi",
+              "a567c056572674eb84e0740d2fb3da2005ecd97072f4782771e406029525994f"
+            ],
+            [
+              "26-004A.edi",
+              "08f96240c99fe90999beef65431a3d7e5eca0f01fbdd8bef0069f62f11a0e3ef"
+            ],
+            [
+              "26-005U.edi",
+              "645fbdb897f6fb484e353785c2d223f60c1c0ef179bd47f74e2ac361bf49f9d6"
+            ],
+            [
+              "26-006A.edi",
+              "af73ecbc063433b86202854cfa66f071b0b2c4b60e14abdb7e44ae9732fac3b8"
+            ],
+            [
+              "26-007U.edi",
+              "44e7828b288b5e91809f5b39fef882f4e8970ac528d8421a1c4042939154493d"
+            ],
+            [
+              "26-008A.edi",
+              "df5203288e468757e7339d679b9af34bea1b5c9230bb3e32bea821f4554bf7b7"
+            ],
+            [
+              "26-009A.edi",
+              "724c218f91905352f9c2c1dc3c3a8b60fc4958a1f8e16258967eabafaf1c2f14"
+            ],
+            [
+              "26-010U.edi",
+              "5da526bc2e784cf87d2abc3637e33488729d4bd08effaa9576a3b3d8252f857a"
+            ],
+            [
+              "26-011A.edi",
+              "9d7896eaf96e3ab73515d9892ea638759d37ed92e945655600fb9f646e55679d"
+            ],
+            [
+              "26-012A.edi",
+              "7c0aba0df2e5b04bfb736dcaf6c70df062d763d0965817fef10f8bcfd07ce1e0"
+            ],
+            [
+              "26-013U.edi",
+              "66ee638feb9f82bb490b8ca111ee60ed3b3576a1b3ef948a3d8e22e54500d363"
+            ],
+            [
+              "26-014A.edi",
+              "b220fb5dab02e6a630f070940db728b3547361d957e7c130696a0f8f4056a718"
+            ],
+            [
+              "26-015A.edi",
+              "a0e8d2e89c205faa22832d18aaa61efa04c8cd7cb5bf87794b6d2af3c4185d4b"
+            ],
+            [
+              "26-016A.edi",
+              "4e109e22da00e3bf0b210dc1410035428dbb46be0e415644682b4fe7d17c4629"
+            ],
+            [
+              "26-017U.edi",
+              "bedae560793c6e81ecb8b79a0f656d24e01753a749f4743d662cc4fdffa48ab8"
+            ],
+            [
+              "26-018A.edi",
+              "a870aba98334e5f31a3c697ddb9b172b3e61bf18f9faf7e1e98b77c3d6704cf5"
+            ],
+            [
+              "26-019U.edi",
+              "7cf95a33e505fde608cd8e41efd573decbd26a86c97a396ff0d71bae712fa8e6"
+            ],
+            [
+              "26-020A.edi",
+              "ca69d021217f5fac35b968b30b56a0e81dac556d154a51fcae2b3cdce015df1f"
+            ],
+            [
+              "26-021U.edi",
+              "27f11d89515ee4cddafc1c688e78a645e932273b7e211f3fc9defa1de6863c24"
+            ],
+            [
+              "26-022U.edi",
+              "a4aff5a2d45372c7edf7456cc46f19f5bf55a69b241ddc854d2e1ad8f9ddfe06"
+            ],
+            [
+              "26-023A.edi",
+              "6e23db1c35b63da2feb72d429f954a96dea58788eb49c7a1c7e1952a68556a92"
+            ],
+            [
+              "26-024A.edi",
+              "12ffd9ae078dee90c33267fd556f8430bf7d11094d22d6d530e718002b4abd94"
+            ],
+            [
+              "26-025U.edi",
+              "7daa0e3a4683217d1f2cdee817fdf58804607bd41b9a9527236e883c49723213"
+            ]
+          ]
+        },
+        "parameters.step_params.inversion.backend_options.binary_path": {
+          "path": "/usr/local/bin/Occam2D",
+          "sha256": "8ccea8ea9d522108d93c9f1a0659ca70567b63917a0bb6954afcb329f0726d8e"
+        }
+      }
+    },
+    {
+      "sequence": 6,
+      "event": "review_gate",
+      "utc": "2026-11-07T09:47:19.225265+00:00",
+      "stage": "plan",
+      "decision": "approved",
+      "plan_hash": "c970ac7f72caee606b18a213f1d725e67b7796db71f4a014d09a26f05520ca83"
+    },
+    {
+      "sequence": 7,
+      "event": "coordinator_boundary",
+      "utc": "2026-11-07T09:47:19.225570+00:00",
+      "workflow": "orchestrated_field_inversion",
+      "resume": false
+    },
+    {
+      "sequence": 8,
+      "event": "dispatch_started",
+      "utc": "2026-11-07T09:47:19.670318+00:00",
+      "call_id": "ef7d8c74eddc4f638fa65fae2e441ab5",
+      "step": "load",
+      "agent": "MTLoaderAgent",
+      "required": true,
+      "inputs": {
+        "path": "/data/WILLY_DATA/L26PLT",
+        "output_dir": "/out/e5_replay_docker_20261107T094642/workflow",
+        "request": "Run the Occam2D inversion of line L26PLT (Baohuashan AMT): AMA static-shift correction in the 10-1100 Hz band, rotation to the 52.5 degree strike, joint TE+TM with 10% resistivity and 2.86 degree phase error floors, 25 iterations.",
+        "workflow_plan": {
+          "request": "Run the Occam2D inversion of line L26PLT (Baohuashan AMT): AMA static-shift correction in the 10-1100 Hz band, rotation to the 52.5 degree strike, joint TE+TM with 10% resistivity and 2.86 degree phase error floors, 25 iterations.",
+          "workflow_type": "field_inversion",
+          "data_path": "/data/WILLY_DATA/L26PLT",
+          "output_dir": "/out/e5_replay_docker_20261107T094642/workflow",
+          "parameters": {
+            "step_params": {
+              "static_shift": {
+                "method": "ama",
+                "half_window": 3,
+                "pband": [
+                  0.0009090909090909091,
+                  0.1
+                ]
+              },
+              "rotate": {
+                "strike_deg": 52.5,
+                "overwrite": true
+              },
+              "inversion": {
+                "backend": "occam2d",
+                "method": "mt",
+                "dimension": "2d",
+                "run_external": true,
+                "max_iter": 25,
+                "error_floor": 0.1,
+                "phase_error": 2.86,
+                "backend_options": {
+                  "modes": [
+                    "TE",
+                    "TM"
+                  ],
+                  "freq_min": 10.0,
+                  "freq_max": 1100.0,
+                  "n_layers": 45,
+                  "max_depth": 15000.0,
+                  "cell_size_horizontal": 50.0,
+                  "depth_scale": 1.12,
+                  "cell_size_vertical_top": 10.0,
+                  "phase_quadrant": [
+                    0.0,
+                    90.0
+                  ],
+                  "binary_path": "/usr/local/bin/Occam2D",
+                  "runner": {
+                    "timeout": 21600
+                  }
+                }
+              }
+            }
+          },
+          "risk_flags": [],
+          "requires_human_review": true,
+          "expected_outputs": [
+            "workflow_plan.json",
+            "agent_trace.json",
+            "environment.json",
+            "output_manifest.json",
+            "static_shift_report.md",
+            "report.md"
+          ],
+          "provider": "offline",
+          "grounding_citations": [
+            "pycsamt/agents/orchestrator.py",
+            "pycsamt/agents/static_shift.py",
+            "pycsamt/agents/__init__.py",
+            "pycsamt/pipeline/_presets.py",
+            "pycsamt/emtools/ss.py"
+          ]
+        }
+      }
+    },
+    {
+      "sequence": 9,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:22.367900+00:00",
+      "call_id": "ef7d8c74eddc4f638fa65fae2e441ab5",
+      "step": "load",
+      "agent": "MTLoaderAgent",
+      "status": "success",
+      "elapsed_seconds": 2.6973887429999195,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "station_names": [
+          "26-001A",
+          "26-002A",
+          "26-003U",
+          "26-004A",
+          "26-005U",
+          "26-006A",
+          "26-007U",
+          "26-008A",
+          "26-009A",
+          "26-010U",
+          "26-011A",
+          "26-012A",
+          "26-013U",
+          "26-014A",
+          "26-015A",
+          "26-016A",
+          "26-017U",
+          "26-018A",
+          "26-019U",
+          "26-020A",
+          "26-021U",
+          "26-022U",
+          "26-023A",
+          "26-024A",
+          "26-025U"
+        ],
+        "n_stations": 25,
+        "quality_table": {
+          "python_type": "pandas.DataFrame",
+          "serialized": false
+        },
+        "summary_stats": {
+          "n_stations": 25,
+          "n_with_z": 25,
+          "n_with_coords": 25,
+          "n_with_tipper": 0,
+          "mean_qc_score": 83.0,
+          "min_qc_score": 82.0,
+          "median_n_freq": 53.0,
+          "global_t_min_s": 9.615384615384615e-05,
+          "global_t_max_s": 0.9920634920634921
+        },
+        "path": "/data/WILLY_DATA/L26PLT"
+      },
+      "artifact_changes": {}
+    },
+    {
+      "sequence": 10,
+      "event": "dispatch_started",
+      "utc": "2026-11-07T09:47:22.536386+00:00",
+      "call_id": "e4276e7b8843427eb45d134646ccaf36",
+      "step": "qc",
+      "agent": "DataQCAgent",
+      "required": true,
+      "inputs": {
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "output_dir": "/out/e5_replay_docker_20261107T094642/workflow"
+      }
+    },
+    {
+      "sequence": 11,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:28.042926+00:00",
+      "call_id": "e4276e7b8843427eb45d134646ccaf36",
+      "step": "qc",
+      "agent": "DataQCAgent",
+      "status": "success",
+      "elapsed_seconds": 5.506441479000159,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "qc_table": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "flags": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "confidence_table": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "freq_conf_table": {
+          "python_type": "pycsamt.api.view.frame.APIFrame",
+          "serialized": false
+        },
+        "n_flagged": 0,
+        "flagged_stations": [],
+        "figures": {
+          "confidence_section": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          },
+          "confidence_profile": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          }
+        },
+        "figure_paths": {
+          "confidence_section": "/out/e5_replay_docker_20261107T094642/workflow/qc_confidence_section.png",
+          "confidence_profile": "/out/e5_replay_docker_20261107T094642/workflow/qc_confidence_profile.png"
+        },
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        }
+      },
+      "artifact_changes": {
+        "qc_confidence_profile.png": {
+          "sha256": "db77cb87054701e823daf2dcac1d06677b2adefd80f7d36f6229066fe5008aae",
+          "size_bytes": 110509
+        },
+        "qc_confidence_section.png": {
+          "sha256": "de09b0c239a3480f1a0a82aeed77d5d092699981948a53fef2b9bffe7b2385f9",
+          "size_bytes": 62701
+        }
+      }
+    },
+    {
+      "sequence": 12,
+      "event": "dispatch_started",
+      "utc": "2026-11-07T09:47:28.289705+00:00",
+      "call_id": "b71ddbe1e4e047e7b10408cab8b4f19a",
+      "step": "static_shift",
+      "agent": "StaticShiftAgent",
+      "required": true,
+      "inputs": {
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "method": "ama",
+        "half_window": 3,
+        "pband": [
+          0.0009090909090909091,
+          0.1
+        ],
+        "output_dir": "/out/e5_replay_docker_20261107T094642/workflow"
+      }
+    },
+    {
+      "sequence": 13,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:37.126999+00:00",
+      "call_id": "b71ddbe1e4e047e7b10408cab8b4f19a",
+      "step": "static_shift",
+      "agent": "StaticShiftAgent",
+      "status": "success",
+      "elapsed_seconds": 8.837197419999939,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "corrected_sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "shift_factors": {},
+        "rho_before": {
+          "python_type": "numpy.ndarray",
+          "serialized": false
+        },
+        "rho_after": {
+          "python_type": "numpy.ndarray",
+          "serialized": false
+        },
+        "delta_stats": {
+          "mean": 0.1978014798539415,
+          "max": 1.1293930113089052,
+          "min": 0.0,
+          "n_shifted": 18
+        },
+        "figures": {
+          "ss_summary": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          },
+          "ss_curves": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          },
+          "ss_comparison": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          }
+        },
+        "figure_paths": {
+          "ss_summary": "/out/e5_replay_docker_20261107T094642/workflow/ss_summary.png",
+          "ss_curves": "/out/e5_replay_docker_20261107T094642/workflow/ss_1d_curves.png",
+          "ss_comparison": "/out/e5_replay_docker_20261107T094642/workflow/ss_comparison.png"
+        }
+      },
+      "artifact_changes": {
+        "ss_1d_curves.png": {
+          "sha256": "809e6d4a8907ee51761794e32c1fd9fe72b32afab653217f08095c1416a45347",
+          "size_bytes": 490528
+        },
+        "ss_comparison.png": {
+          "sha256": "8788101915b906dc47b255deb22971fa9dd89bb3facb3d4b4b33e3defb3c8ca6",
+          "size_bytes": 110744
+        },
+        "ss_summary.png": {
+          "sha256": "8fd68b332bd4f984618a6c68de246d79827aaaeb00cf1688d72385aff1864ab9",
+          "size_bytes": 232428
+        }
+      }
+    },
+    {
+      "sequence": 14,
+      "event": "dispatch_started",
+      "utc": "2026-11-07T09:47:37.349135+00:00",
+      "call_id": "0c6c40d0581d46798169ef88c1ae69c2",
+      "step": "rotate",
+      "agent": "TensorRotationAgent",
+      "required": true,
+      "inputs": {
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "strike_deg": 52.5,
+        "overwrite": true,
+        "output_dir": "/out/e5_replay_docker_20261107T094642/workflow"
+      }
+    },
+    {
+      "sequence": 15,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T09:47:40.476569+00:00",
+      "call_id": "0c6c40d0581d46798169ef88c1ae69c2",
+      "step": "rotate",
+      "agent": "TensorRotationAgent",
+      "status": "success",
+      "elapsed_seconds": 3.1273342909998973,
+      "warnings": [],
+      "error": null,
+      "output_summary": {
+        "strike_deg": 52.5,
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "written_paths": [
+          "/out/e5_replay_docker_20261107T094642/workflow/26-001A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-002A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-003U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-004A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-005U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-006A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-007U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-008A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-009A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-010U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-011A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-012A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-013U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-014A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-015A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-016A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-017U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-018A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-019U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-020A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-021U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-022U_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-023A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-024A_rot.edi",
+          "/out/e5_replay_docker_20261107T094642/workflow/26-025U_rot.edi"
+        ],
+        "failed_stations": [],
+        "n_written": 25,
+        "z_diag_reduction": -0.054302976765264965,
+        "figures": {
+          "rotation_summary": {
+            "python_type": "matplotlib.figure.Figure",
+            "serialized": false
+          }
+        },
+        "figure_paths": {
+          "rotation_summary": "/out/e5_replay_docker_20261107T094642/workflow/tensor_rotation_summary.png"
+        }
+      },
+      "artifact_changes": {
+        "26-001A_rot.edi": {
+          "sha256": "64198cec8b6fb1f6e26f77f23acdc46f8a1a8631a74875401c996692e782c947",
+          "size_bytes": 25493
+        },
+        "26-002A_rot.edi": {
+          "sha256": "c2622cd4a36cabac44e541b7e7e7be78181839f9b08768eb091b18cc9d3cc273",
+          "size_bytes": 25493
+        },
+        "26-003U_rot.edi": {
+          "sha256": "a1ced6ab35b1a968d940cf790c68c02ef3987393370060f6a03b61ff65a36ed9",
+          "size_bytes": 25491
+        },
+        "26-004A_rot.edi": {
+          "sha256": "11096118c0a19f7de8ce2868c3d88a79bc09a1814bc07180a0a90013b8579070",
+          "size_bytes": 25491
+        },
+        "26-005U_rot.edi": {
+          "sha256": "4cb5b9e66b01e203b884811caa1c6ac7210f774074db1cf7e94b46e564229a53",
+          "size_bytes": 25491
+        },
+        "26-006A_rot.edi": {
+          "sha256": "3c9bc3e123044032502c6caedbe540f5e89809db71f10b0fe577c56e08fe98f7",
+          "size_bytes": 25493
+        },
+        "26-007U_rot.edi": {
+          "sha256": "7d27eebc3d209c38b8d5a0c4910d8ee0b6faf8e504b295ec0c22c1327bd41638",
+          "size_bytes": 25493
+        },
+        "26-008A_rot.edi": {
+          "sha256": "819483c7a002eb9f347a09340a8faf10ab79b03d54639e1ba7245cceb05c69d1",
+          "size_bytes": 25493
+        },
+        "26-009A_rot.edi": {
+          "sha256": "2f306cd16ac23b777cf907222dbbdd92c5018e6ecf6d937a75f76ab29897f692",
+          "size_bytes": 25493
+        },
+        "26-010U_rot.edi": {
+          "sha256": "7cbb1c421ab7bd96734d634d03d81606740e9fad88e804634b18ad7f2838562c",
+          "size_bytes": 25493
+        },
+        "26-011A_rot.edi": {
+          "sha256": "35693bb91172293afaa2d819c85526bb3ea7560ba3a7e284477a56590e9d6153",
+          "size_bytes": 25489
+        },
+        "26-012A_rot.edi": {
+          "sha256": "728ecab60848a28f7cdb004a1504d50ff2efd831a63d7a6dc4b43353eb8237af",
+          "size_bytes": 25493
+        },
+        "26-013U_rot.edi": {
+          "sha256": "1b0415a07200159f1ac70ce8a4c7adabc72bea89f345b30475ca0b7986af6453",
+          "size_bytes": 25491
+        },
+        "26-014A_rot.edi": {
+          "sha256": "17516e6015fe01ef53d51a8cf2e0863947689ad5220134dfea25dc60a39c2042",
+          "size_bytes": 25493
+        },
+        "26-015A_rot.edi": {
+          "sha256": "900fc8957e4bde5f0b3203190fbf317032f76c23bc203334cfea23d5c73e4aa4",
+          "size_bytes": 25493
+        },
+        "26-016A_rot.edi": {
+          "sha256": "8581be6dd968f241faf69e24ea05a96aeb7de40a374a70770391854fba19af1b",
+          "size_bytes": 25493
+        },
+        "26-017U_rot.edi": {
+          "sha256": "c83d6beb6cff061077eab4f9c756fbdcec34dcb40d8784486d22a90311051da1",
+          "size_bytes": 25507
+        },
+        "26-018A_rot.edi": {
+          "sha256": "ba3df4d6db85092bf23a6fd1ffe32c9e34e0011c1e55a656be403650b2d066df",
+          "size_bytes": 25507
+        },
+        "26-019U_rot.edi": {
+          "sha256": "e16bbaa9a5af6a274fe3ea350e3040fc2c015bb27fa6b371eb5b91e6634d47a5",
+          "size_bytes": 25505
+        },
+        "26-020A_rot.edi": {
+          "sha256": "ee92a9720fb5cd220a483b854b4883bfcef1f63947d3bd6ba3117528b44997a2",
+          "size_bytes": 25491
+        },
+        "26-021U_rot.edi": {
+          "sha256": "8ab722a3a8e0741461c0e7a02c29dc3a85c073691ab7fafade8664dd72fdf188",
+          "size_bytes": 25489
+        },
+        "26-022U_rot.edi": {
+          "sha256": "be5928ca24b8695e4f36fbecc670bd922311c93f1732fbc7be67fb3be966618d",
+          "size_bytes": 25491
+        },
+        "26-023A_rot.edi": {
+          "sha256": "f08642d69d0a7666143bf601f7327dd3516c07cf0bbef3ed9405845963a00171",
+          "size_bytes": 25491
+        },
+        "26-024A_rot.edi": {
+          "sha256": "cb9834fe5df69161c5e68a46d5b1a6a1907a29d355f0de3ddab589b93fb74091",
+          "size_bytes": 25489
+        },
+        "26-025U_rot.edi": {
+          "sha256": "eccaa2bca30359454a660e130e48836758e9d7fcba3279e738226315aaf20c61",
+          "size_bytes": 25491
+        },
+        "tensor_rotation_summary.png": {
+          "sha256": "88e4cd38798e9287c6e1a02e7c02548a601c21a60752c4785fa7a1e28a32169c",
+          "size_bytes": 66863
+        }
+      }
+    },
+    {
+      "sequence": 16,
+      "event": "dispatch_started",
+      "utc": "2026-11-07T09:47:41.131980+00:00",
+      "call_id": "fabe62ea936846ca9c80272d17f8c70f",
+      "step": "inversion",
+      "agent": "InversionBackendAgent",
+      "required": true,
+      "inputs": {
+        "sites": {
+          "python_type": "pycsamt.site.base.Sites",
+          "serialized": false
+        },
+        "backend": "occam2d",
+        "method": "mt",
+        "dimension": "2d",
+        "run_external": true,
+        "max_iter": 25,
+        "error_floor": 0.1,
+        "phase_error": 2.86,
+        "backend_options": {
+          "modes": [
+            "TE",
+            "TM"
+          ],
+          "freq_min": 10.0,
+          "freq_max": 1100.0,
+          "n_layers": 45,
+          "max_depth": 15000.0,
+          "cell_size_horizontal": 50.0,
+          "depth_scale": 1.12,
+          "cell_size_vertical_top": 10.0,
+          "phase_quadrant": [
+            0.0,
+            90.0
+          ],
+          "binary_path": "/usr/local/bin/Occam2D",
+          "runner": {
+            "timeout": 21600
+          }
+        },
+        "output_dir": "/out/e5_replay_docker_20261107T094642/workflow"
+      }
+    },
+    {
+      "sequence": 17,
+      "event": "dispatch_finished",
+      "utc": "2026-11-07T10:06:51.540782+00:00",
+      "call_id": "fabe62ea936846ca9c80272d17f8c70f",
+      "step": "inversion",
+      "agent": "InversionBackendAgent",
+      "status": "needs_review",
+      "elapsed_seconds": 1150.398570709,
+      "warnings": [
+        "Backend status 'loaded' does not confirm convergence."
+      ],
+      "error": null,
+      "output_summary": {
+        "inversion_result": {
+          "python_type": "pycsamt.inversion.results.InversionResult",
+          "serialized": false
+        },
+        "backend_status": "loaded",
+        "convergence_confirmed": false,
+        "scientific_acceptance": null,
+        "rms": 4.683867,
+        "n_iter": 25,
+        "log_rho_section": null,
+        "station_names": [],
+        "backend": "occam2d",
+        "dimension": "2d",
+        "method": "mt",
+        "figures": {},
+        "figure_paths": {}
+      },
+      "artifact_changes": {
+        "ITER00.iter": {
+          "sha256": "e514204302eb125687bb7d12e7fee5c0a7017ef513e0a62d31383239092df27c",
+          "size_bytes": 20804
+        },
+        "ITER01.iter": {
+          "sha256": "ff9bb91b06f3c02d23604eeca9cb8c17490272129c889c9285c5ab002f9616f1",
+          "size_bytes": 20804
+        },
+        "ITER02.iter": {
+          "sha256": "dcd49021ef231e7a4d22446b0561017ee8dac9f406e40e31853af27f36325b89",
+          "size_bytes": 20804
+        },
+        "ITER03.iter": {
+          "sha256": "4fa5a03279bdb6b1bfb564266d3f32ebc8cdd474f6a0bee09d3bd466344d446b",
+          "size_bytes": 20804
+        },
+        "ITER04.iter": {
+          "sha256": "d483ba09d1b44a93c45e612624b2cde7b83141d0cfc745a16ae4e19bf061f479",
+          "size_bytes": 20804
+        },
+        "ITER05.iter": {
+          "sha256": "d3acd0a10588acfecb467373433dbaeb82c2af55d8a5406cddb3d03018074bd9",
+          "size_bytes": 20804
+        },
+        "ITER06.iter": {
+          "sha256": "802fccabd03bbd6fa55c18b1187a68ca2bc3030482da053af1b87e29062abb84",
+          "size_bytes": 20804
+        },
+        "ITER07.iter": {
+          "sha256": "24886de0b5f231f1d60e5595a07d5bffe54c8fef78da4ae444929e61d98025bc",
+          "size_bytes": 20804
+        },
+        "ITER08.iter": {
+          "sha256": "0eef6d9d2fef250990e12803022afbb4ccfc410e5eddf1d700b7086e43dad702",
+          "size_bytes": 20804
+        },
+        "ITER09.iter": {
+          "sha256": "19cc873572f1fe91c549a33d55ac5f488cde649fb8085b3c9136b1878b508806",
+          "size_bytes": 20804
+        },
+        "ITER10.iter": {
+          "sha256": "0ed66e21b6cc6afd2874e179fc6cb3d69b3ead146311504cb2fdec67463cfd2b",
+          "size_bytes": 20804
+        },
+        "ITER11.iter": {
+          "sha256": "1b00152e368f0190bdb30908e80f9dbec7a475a2646e3796ca0e14dbda908054",
+          "size_bytes": 20804
+        },
+        "ITER12.iter": {
+          "sha256": "dff97bc6fb619ac2299442bd602e96eb07309d935bb409343a8f1d2388b27afe",
+          "size_bytes": 20804
+        },
+        "ITER13.iter": {
+          "sha256": "31107739a16ab87084ac5568feee2e37b342925bbb768e0945870ad232816ab7",
+          "size_bytes": 20804
+        },
+        "ITER14.iter": {
+          "sha256": "761b444436aa7de57003ec68ece5c59f33a959490be9f155ecc85c99cd03883a",
+          "size_bytes": 20804
+        },
+        "ITER15.iter": {
+          "sha256": "7d0eec7554e0a329ff425f41de2608404675a17cee25f49543b29b3d7924b37a",
+          "size_bytes": 20804
+        },
+        "ITER16.iter": {
+          "sha256": "0dd7c3ba2a6e7937d9a5dff878cc6e780dfc736a483c095a83a5f5270be27396",
+          "size_bytes": 20804
+        },
+        "ITER17.iter": {
+          "sha256": "2c6c5c58044952c688e91c73f5a8ff94518079c1532f6afb3e0c627d3267ebf0",
+          "size_bytes": 20804
+        },
+        "ITER18.iter": {
+          "sha256": "d13bdd370cd501aed3acf25b9e8d8d17cee9d6eace2ea01b5e88eb29680ea91e",
+          "size_bytes": 20804
+        },
+        "ITER19.iter": {
+          "sha256": "7469987433ff9ada99b80c2ca1340aa875e0f5360e6a4602d3d5401933351e60",
+          "size_bytes": 20804
+        },
+        "ITER20.iter": {
+          "sha256": "1d9e67ad4b435d67407f7c65294b9611a6dbc197cd37be520080cb4fd73f07a6",
+          "size_bytes": 20804
+        },
+        "ITER21.iter": {
+          "sha256": "87eeb8bfbdf4feb94eb032e398ab6b0ab15cc0ff57cc692c925c728ae4c4efad",
+          "size_bytes": 20804
+        },
+        "ITER22.iter": {
+          "sha256": "f3355372fe6c7fca5623d8a7739aa625c6a28fd260bf48efa4327ace75251964",
+          "size_bytes": 20804
+        },
+        "ITER23.iter": {
+          "sha256": "8e3340d16dcba2755f909387d68fb0724ed2d5ed36c65cd40a5c66a67e62a4d0",
+          "size_bytes": 20804
+        },
+        "ITER24.iter": {
+          "sha256": "f9dbc35b0d20663b65f02b7fe3abf5ecf70f0256b098336c84c94d573bcd8d7b",
+          "size_bytes": 20804
+        },
+        "ITER25.iter": {
+          "sha256": "e66022f3c37329a64a32acae23fb63d4064e90b3a14cdda6c64897fb2ec00283",
+          "size_bytes": 20804
+        },
+        "LogFile.logfile": {
+          "sha256": "c3daa8831fa05c03e5300b7c102dd7d8437093f2501f32bc98280c12bb2c9182",
+          "size_bytes": 32331
+        },
+        "Occam2DMesh": {
+          "sha256": "01e061c924616ebf8f25da597f03c57ad01aac5c61118bd17d8214ee342913f7",
+          "size_bytes": 12711
+        },
+        "Occam2DModel": {
+          "sha256": "5dae233d29a198998f3a8f805a6ab76a1aa08df98b4eb903087bdfba12cc5ec4",
+          "size_bytes": 6706
+        },
+        "OccamDataFile.dat": {
+          "sha256": "d54657233c826dcc7bc433452a37fcbce907b0ae4d46219740e9b070d70ba45c",
+          "size_bytes": 105877
+        },
+        "RESP00.resp": {
+          "sha256": "b4e60a40c27260de9db90d429d7a3802a35c9479e99a309c0c3d456b6da89297",
+          "size_bytes": 252280
+        },
+        "RESP01.resp": {
+          "sha256": "5a672d7a638b2109c7d1f6eb9a4ba0625937b9719bcb4d2fbaa70d1b2c4c9d2d",
+          "size_bytes": 252280
+        },
+        "RESP02.resp": {
+          "sha256": "7cede0161b787d36b0080de9a05547fc64b8a647eba33b075a0ac55e1c4e0d8f",
+          "size_bytes": 252280
+        },
+        "RESP03.resp": {
+          "sha256": "6349f75a20ec547d16d5f085843fc7a64e7bfda768019c5fb5599716c376a5af",
+          "size_bytes": 252280
+        },
+        "RESP04.resp": {
+          "sha256": "881d50cea171c46ad09dcd05ca191e4f1764ecc7b8f7ae466d225e088a3f5fe0",
+          "size_bytes": 252280
+        },
+        "RESP05.resp": {
+          "sha256": "07017809b6106d1b16d521781177f648411fbfc652cc0f91445a4e21e3b76d32",
+          "size_bytes": 252280
+        },
+        "RESP06.resp": {
+          "sha256": "3c77f071c943f7ec16246cb34fc179010a5ac6dd586287f9f2513bdf46a44def",
+          "size_bytes": 252280
+        },
+        "RESP07.resp": {
+          "sha256": "671ba65bd8b4eae160b909ec5f1e2437a383bbfedcdc9e941aa2400ec1d083b5",
+          "size_bytes": 252280
+        },
+        "RESP08.resp": {
+          "sha256": "0d2f2d5ffdfed3b7b494b5fd36bddec1d3f44dc0b76d092d9ad8054b35942371",
+          "size_bytes": 252280
+        },
+        "RESP09.resp": {
+          "sha256": "b9d65a8121e6805430a8372e72325769bec06afc2619f2df43d22fe96fdc2b0d",
+          "size_bytes": 252280
+        },
+        "RESP10.resp": {
+          "sha256": "09c1444c0f0b423ade1e935c04e77382fdebb57def6e8bbb81cd38fff466da0b",
+          "size_bytes": 252280
+        },
+        "RESP11.resp": {
+          "sha256": "36620bc054de17859b5f2b0319b49846b9314cd32f1b5a887f89a7f6fdbfb38c",
+          "size_bytes": 252280
+        },
+        "RESP12.resp": {
+          "sha256": "bfe3e9d2badfa8e7ec212165ac76d369f603402d57ea7ad04a4cf4da29e10695",
+          "size_bytes": 252280
+        },
+        "RESP13.resp": {
+          "sha256": "2a7fbd77d38009658fbcf96b94b230f6ef45c51a9f25d075e4f75a518abaa6d0",
+          "size_bytes": 252280
+        },
+        "RESP14.resp": {
+          "sha256": "d5f7acf04bfcc011f532fd720fe44f70f6b4b7a3598e0893166917b2e7d056d3",
+          "size_bytes": 252280
+        },
+        "RESP15.resp": {
+          "sha256": "0f5ce660ecb218ab6b5bb30722c30a462ec655f6ecd9cef343627e00b186f603",
+          "size_bytes": 252280
+        },
+        "RESP16.resp": {
+          "sha256": "e0e72d19282ee0d19e6db8d41c9b9a32fe0d36b81c94489f6cafed0f3ad41701",
+          "size_bytes": 252280
+        },
+        "RESP17.resp": {
+          "sha256": "5ba2f32eca0def8ed188d5d2a20c9362995c47c76f7aa978fbab75d27e6758e3",
+          "size_bytes": 252280
+        },
+        "RESP18.resp": {
+          "sha256": "1fb11f8e295c179c331dee59c004e7758224151f941bf36108c1690192bd3fcd",
+          "size_bytes": 252280
+        },
+        "RESP19.resp": {
+          "sha256": "8d3450e4be594ade500929ec21d8fa2d1d9dabd65c07ac1947e6ed74c22ae431",
+          "size_bytes": 252280
+        },
+        "RESP20.resp": {
+          "sha256": "42e86525047e513fc113c169bf24c943de3063e4226392a7e0069b68fc32efc1",
+          "size_bytes": 252280
+        },
+        "RESP21.resp": {
+          "sha256": "be668d833898e98c3d64cecfcda9486cab1c4f9b912481792b08e311af32dd8d",
+          "size_bytes": 252280
+        },
+        "RESP22.resp": {
+          "sha256": "61001d5cf45acac048bd8cd3e38c12f0f25b6213ea962b7830a6d339d7337203",
+          "size_bytes": 252280
+        },
+        "RESP23.resp": {
+          "sha256": "5d409358aeb2381ba50bb4182bcc419b1e534246b951ad1efbe1831924548df5",
+          "size_bytes": 252280
+        },
+        "RESP24.resp": {
+          "sha256": "1a07c7d376127da77ca162bed2ee9f27bce82cfa1305268957c269d2611c1fb8",
+          "size_bytes": 252280
+        },
+        "RESP25.resp": {
+          "sha256": "14c34ff48355186bb4f69dab9bff0d51d1e67aa3571202fe617df3edc27adcb8",
+          "size_bytes": 252280
+        },
+        "Startup": {
+          "sha256": "be44ba19e0753375cd1bc55f0dade5a584b70510295a413486fee10085e3b1e9",
+          "size_bytes": 11946
+        },
+        "occam_stderr.log": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        "occam_stdout.log": {
+          "sha256": "658bbba849b266cfb024a80c4cc555f277414305beba2805fea9b0ee78b0e5e2",
+          "size_bytes": 71344341
+        }
+      }
+    },
+    {
+      "sequence": 18,
+      "event": "review_gate",
+      "utc": "2026-11-07T10:06:52.110645+00:00",
+      "stage": "step",
+      "step": "inversion",
+      "decision": "blocked"
+    },
+    {
+      "sequence": 19,
+      "event": "workflow_outcome",
+      "utc": "2026-11-07T10:06:53.595615+00:00",
+      "status": "needs_review"
+    },
+    {
+      "sequence": 20,
+      "event": "request_finished",
+      "utc": "2026-11-07T10:06:53.617104+00:00",
+      "status": "needs_review"
+    }
+  ],
+  "recording_errors": [],
+  "credential_redaction": false
+}

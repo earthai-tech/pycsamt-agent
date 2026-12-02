@@ -1,0 +1,16 @@
+3600 executed scripts
+model             cond  n    uses_pycsamt  runs(any)  functional [95% CI]    failing pycsamt: API / signature / other
+gemma3:12b        B0   600        0.38       0.16    0.01 [0.00,0.01]      126 / 0 / 8
+gemma3:12b        B5   600        1.00       0.34    0.21 [0.15,0.27]      263 / 59 / 70
+llama3.1:8b       B0   600        0.00       0.00    0.00 [0.00,0.00]      0 / 0 / 0
+llama3.1:8b       B5   600        0.79       0.03    0.02 [0.01,0.04]      323 / 49 / 82
+qwen2.5-coder:7b  B0   600        0.06       0.00    0.00 [0.00,0.00]      34 / 0 / 0
+qwen2.5-coder:7b  B5   600        0.94       0.10    0.07 [0.04,0.11]      349 / 71 / 91
+
+outcome mix (pyCSAMT scripts): [('ModuleNotFoundError', 463), ('ok', 377), ('ImportError', 345), ('AttributeError', 287), ('TypeError', 179), ('FileNotFoundError', 67), ('NameError', 63), ('SyntaxError', 52), ('ValueError', 17), ('KeyError', 12)]
+
+Paired B5 - B0 functional (e2_exec_paired.py)
+model             n_req  B0     B5     B5-B0  [95% CI]        p_signflip
+gemma3:12b          120  0.005  0.208  +0.203 [+0.147,+0.265]  5.0e-05
+llama3.1:8b         120  0.000  0.022  +0.022 [+0.008,+0.038]  7.9e-03
+qwen2.5-coder:7b    120  0.000  0.073  +0.073 [+0.043,+0.107]  5.0e-05

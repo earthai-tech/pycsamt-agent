@@ -1,0 +1,12 @@
+{
+  "python": "3.11.16 (main, Sep 19 2026, 01:04:43) [GCC 14.2.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "packages": {
+    "pycsamt": "2.6.4",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "torch": "not installed",
+    "tensorflow": "not installed"
+  }
+}

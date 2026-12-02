@@ -1,0 +1,240 @@
+{"id": "paper-v2-224", "query": "run the workflow"}
+{"id": "paper-v2-225", "query": "process my data"}
+{"id": "paper-v2-226", "query": "fix the line"}
+{"id": "paper-v2-227", "query": "make the plot"}
+{"id": "paper-v2-228", "query": "do the inversion"}
+{"id": "paper-v2-229", "query": "analyse this survey"}
+{"id": "paper-v2-230", "query": "correct it"}
+{"id": "paper-v2-231", "query": "prepare files"}
+{"id": "paper-v2-232", "query": "run everything"}
+{"id": "paper-v2-233", "query": "use the checkpoint"}
+{"id": "paper-v2-013", "query": "write Python code to run QC for line L18PLT"}
+{"id": "paper-v2-014", "query": "generate a QC script for L18PLT"}
+{"id": "paper-v2-015", "query": "write Python code to run QC for line L22PLT"}
+{"id": "paper-v2-016", "query": "generate a QC script for L22PLT"}
+{"id": "paper-v2-017", "query": "write Python code to run QC for line L26PLT"}
+{"id": "paper-v2-018", "query": "generate a QC script for L26PLT"}
+{"id": "paper-v2-040", "query": "write the static shift code for line L18PLT"}
+{"id": "paper-v2-041", "query": "generate a script that applies AMA correction to L18PLT"}
+{"id": "paper-v2-042", "query": "write the static shift code for line L22PLT"}
+{"id": "paper-v2-043", "query": "generate a script that applies AMA correction to L22PLT"}
+{"id": "paper-v2-044", "query": "write the static shift code for line L26PLT"}
+{"id": "paper-v2-045", "query": "generate a script that applies AMA correction to L26PLT"}
+{"id": "paper-v2-067", "query": "generate code for dimensionality analysis on L18PLT"}
+{"id": "paper-v2-068", "query": "write a phase tensor plotting script for L18PLT"}
+{"id": "paper-v2-069", "query": "generate code for dimensionality analysis on L22PLT"}
+{"id": "paper-v2-070", "query": "write a phase tensor plotting script for L22PLT"}
+{"id": "paper-v2-071", "query": "generate code for dimensionality analysis on L26PLT"}
+{"id": "paper-v2-072", "query": "write a phase tensor plotting script for L26PLT"}
+{"id": "paper-v2-094", "query": "write code to denoise line L18PLT"}
+{"id": "paper-v2-095", "query": "generate a script for robust filtering on L18PLT"}
+{"id": "paper-v2-096", "query": "write code to denoise line L22PLT"}
+{"id": "paper-v2-097", "query": "generate a script for robust filtering on L22PLT"}
+{"id": "paper-v2-098", "query": "write code to denoise line L26PLT"}
+{"id": "paper-v2-099", "query": "generate a script for robust filtering on L26PLT"}
+{"id": "paper-v2-117", "query": "write code to prepare Occam2D inputs for L18PLT"}
+{"id": "paper-v2-118", "query": "generate a pre-inversion export script for L18PLT"}
+{"id": "paper-v2-119", "query": "write code to prepare Occam2D inputs for L22PLT"}
+{"id": "paper-v2-120", "query": "generate a pre-inversion export script for L22PLT"}
+{"id": "paper-v2-121", "query": "write code to prepare Occam2D inputs for L26PLT"}
+{"id": "paper-v2-122", "query": "generate a pre-inversion export script for L26PLT"}
+{"id": "paper-v2-140", "query": "write code to run AI inversion for L18PLT"}
+{"id": "paper-v2-141", "query": "generate a script to load the 1-D checkpoint"}
+{"id": "paper-v2-142", "query": "write code to run AI inversion for L22PLT"}
+{"id": "paper-v2-143", "query": "write code to run AI inversion for L26PLT"}
+{"id": "paper-v2-164", "query": "write code for tipper analysis on L18PLT"}
+{"id": "paper-v2-165", "query": "generate induction-arrow plotting code for L18PLT"}
+{"id": "paper-v2-166", "query": "write code for tipper analysis on L22PLT"}
+{"id": "paper-v2-167", "query": "generate induction-arrow plotting code for L22PLT"}
+{"id": "paper-v2-168", "query": "write code for tipper analysis on L26PLT"}
+{"id": "paper-v2-169", "query": "generate induction-arrow plotting code for L26PLT"}
+{"id": "paper-v2-190", "query": "write code for depth sensitivity on L18PLT"}
+{"id": "paper-v2-191", "query": "generate a depth-of-investigation script for L18PLT"}
+{"id": "paper-v2-192", "query": "write code for depth sensitivity on L22PLT"}
+{"id": "paper-v2-193", "query": "generate a depth-of-investigation script for L22PLT"}
+{"id": "paper-v2-194", "query": "write code for depth sensitivity on L26PLT"}
+{"id": "paper-v2-195", "query": "generate a depth-of-investigation script for L26PLT"}
+{"id": "paper-v2-204", "query": "what can you do"}
+{"id": "paper-v2-205", "query": "which workflows are supported"}
+{"id": "paper-v2-206", "query": "list the available agents"}
+{"id": "paper-v2-207", "query": "show me the assistant capabilities"}
+{"id": "paper-v2-208", "query": "what tasks can pyCSAMT-Agent run"}
+{"id": "paper-v2-209", "query": "which pipelines are available"}
+{"id": "paper-v2-210", "query": "summarise the supported workflow catalogue"}
+{"id": "paper-v2-211", "query": "what geophysical tools can you coordinate"}
+{"id": "paper-v2-212", "query": "list all processing agents"}
+{"id": "paper-v2-213", "query": "what are the main assistant modes"}
+{"id": "paper-v2-214", "query": "summarise the latest run metrics"}
+{"id": "paper-v2-215", "query": "show me the workflow output metrics"}
+{"id": "paper-v2-216", "query": "compare the inversion residuals"}
+{"id": "paper-v2-217", "query": "report the static-shift correction statistics"}
+{"id": "paper-v2-218", "query": "give me the QC metric summary"}
+{"id": "paper-v2-219", "query": "show the benchmark scores"}
+{"id": "paper-v2-220", "query": "summarise model misfit values"}
+{"id": "paper-v2-221", "query": "compare observed and predicted response metrics"}
+{"id": "paper-v2-222", "query": "report the replay equivalence error"}
+{"id": "paper-v2-223", "query": "show the generated artifact counts"}
+{"id": "paper-v2-019", "query": "plot QC score bars for line L18PLT"}
+{"id": "paper-v2-020", "query": "plot QC score bars for line L22PLT"}
+{"id": "paper-v2-046", "query": "plot before and after static-shift pseudosections for L18PLT"}
+{"id": "paper-v2-047", "query": "plot before and after static-shift pseudosections for L22PLT"}
+{"id": "paper-v2-073", "query": "plot phase tensor ellipses for L18PLT"}
+{"id": "paper-v2-074", "query": "plot phase tensor ellipses for L22PLT"}
+{"id": "paper-v2-100", "query": "plot denoised response curves for L18PLT"}
+{"id": "paper-v2-101", "query": "plot denoised response curves for L22PLT"}
+{"id": "paper-v2-123", "query": "plot inversion-preparation diagnostics for L18PLT"}
+{"id": "paper-v2-124", "query": "plot inversion-preparation diagnostics for L22PLT"}
+{"id": "paper-v2-144", "query": "plot AI inversion model curves for L18PLT"}
+{"id": "paper-v2-145", "query": "plot AI inversion model curves for L22PLT"}
+{"id": "paper-v2-170", "query": "plot induction arrows for L18PLT"}
+{"id": "paper-v2-171", "query": "plot induction arrows for L22PLT"}
+{"id": "paper-v2-196", "query": "plot sensitivity versus depth for L18PLT"}
+{"id": "paper-v2-197", "query": "plot sensitivity versus depth for L22PLT"}
+{"id": "paper-v2-021", "query": "what does the QC agent check before inversion"}
+{"id": "paper-v2-022", "query": "how are bad frequencies identified in pyCSAMT"}
+{"id": "paper-v2-023", "query": "what information is stored in the QC report"}
+{"id": "paper-v2-024", "query": "when should a station be rejected during preprocessing"}
+{"id": "paper-v2-048", "query": "what does StaticShiftAgent do"}
+{"id": "paper-v2-049", "query": "how does AMA estimate static-shift factors"}
+{"id": "paper-v2-050", "query": "why should phase be preserved during static-shift correction"}
+{"id": "paper-v2-051", "query": "which columns are returned by estimate_ss_ama"}
+{"id": "paper-v2-075", "query": "what does phase tensor skew indicate"}
+{"id": "paper-v2-076", "query": "how is geoelectric strike estimated"}
+{"id": "paper-v2-077", "query": "when should I treat a profile as 2-D rather than 1-D"}
+{"id": "paper-v2-078", "query": "what is the role of tensor rotation before inversion"}
+{"id": "paper-v2-102", "query": "what denoising methods are available"}
+{"id": "paper-v2-103", "query": "when should I use Hampel filtering"}
+{"id": "paper-v2-104", "query": "how is denoising different from QC"}
+{"id": "paper-v2-125", "query": "what files are needed for Occam2D preparation"}
+{"id": "paper-v2-126", "query": "how do I prepare data for a third-party 2-D inversion program"}
+{"id": "paper-v2-127", "query": "what checks happen before inversion export"}
+{"id": "paper-v2-146", "query": "what does AIInversionAgent return"}
+{"id": "paper-v2-147", "query": "how is the 1-D checkpoint validated"}
+{"id": "paper-v2-148", "query": "why should AI inversion be forward checked"}
+{"id": "paper-v2-172", "query": "what do induction arrows show"}
+{"id": "paper-v2-173", "query": "when is tipper analysis useful"}
+{"id": "paper-v2-174", "query": "how are vertical magnetic transfer functions interpreted"}
+{"id": "paper-v2-198", "query": "how far down can I trust my model"}
+{"id": "paper-v2-199", "query": "what controls depth of investigation"}
+{"id": "paper-v2-200", "query": "how is sensitivity estimated from frequency coverage"}
+{"id": "paper-v2-234", "query": "how do I load EDI files into Sites"}
+{"id": "paper-v2-235", "query": "what is ensure_sites"}
+{"id": "paper-v2-236", "query": "how do I access impedance Z values"}
+{"id": "paper-v2-237", "query": "what is the difference between qc and denoise"}
+{"id": "paper-v2-238", "query": "how are workflow plans validated"}
+{"id": "paper-v2-239", "query": "what does AgentCoordinator checkpoint"}
+{"id": "paper-v2-240", "query": "how do generated scripts stay reproducible"}
+{"id": "paper-v2-025", "query": "find bad frequencies and noisy stations"}
+{"id": "paper-v2-026", "query": "detect low confidence response samples"}
+{"id": "paper-v2-027", "query": "audit transfer-function quality before processing"}
+{"id": "paper-v2-052", "query": "my resistivity curves are shifted up and down between stations"}
+{"id": "paper-v2-053", "query": "parallel sounding curves are vertically offset"}
+{"id": "paper-v2-054", "query": "correct station-dependent galvanic offsets"}
+{"id": "paper-v2-079", "query": "which direction does the geology run"}
+{"id": "paper-v2-080", "query": "is my data one dimensional or three dimensional"}
+{"id": "paper-v2-081", "query": "inspect skew before choosing inversion dimensionality"}
+{"id": "paper-v2-105", "query": "clean up spikes and outliers before processing"}
+{"id": "paper-v2-106", "query": "remove noise and glitches from the sounding"}
+{"id": "paper-v2-107", "query": "denoise the time series to get rid of outliers"}
+{"id": "paper-v2-128", "query": "prepare my data for a third party 2D inversion program"}
+{"id": "paper-v2-129", "query": "make Occam input files from the profile"}
+{"id": "paper-v2-130", "query": "convert the processed line into inversion-ready files"}
+{"id": "paper-v2-149", "query": "run a neural network inversion"}
+{"id": "paper-v2-150", "query": "estimate a layered model with a trained inverter"}
+{"id": "paper-v2-151", "query": "load the pretrained 1-D inversion checkpoint"}
+{"id": "paper-v2-175", "query": "estimate the induction arrows"}
+{"id": "paper-v2-176", "query": "inspect vertical magnetic transfer functions"}
+{"id": "paper-v2-177", "query": "show where tipper vectors point"}
+{"id": "paper-v2-201", "query": "how deep can I actually see with this data"}
+{"id": "paper-v2-202", "query": "estimate reliable investigation depth"}
+{"id": "paper-v2-203", "query": "depth sensitivity from the available periods"}
+{"id": "paper-v2-001", "query": "run quality control on line L18PLT"}
+{"id": "paper-v2-002", "query": "inspect noisy stations and bad frequencies for L18PLT"}
+{"id": "paper-v2-003", "query": "build a QC report for L18PLT"}
+{"id": "paper-v2-004", "query": "run quality control on line L22PLT"}
+{"id": "paper-v2-005", "query": "inspect noisy stations and bad frequencies for L22PLT"}
+{"id": "paper-v2-006", "query": "build a QC report for L22PLT"}
+{"id": "paper-v2-007", "query": "run quality control on line L26PLT"}
+{"id": "paper-v2-008", "query": "inspect noisy stations and bad frequencies for L26PLT"}
+{"id": "paper-v2-009", "query": "build a QC report for L26PLT"}
+{"id": "paper-v2-010", "query": "run quality control on line L30PLT"}
+{"id": "paper-v2-011", "query": "inspect noisy stations and bad frequencies for L30PLT"}
+{"id": "paper-v2-012", "query": "build a QC report for L30PLT"}
+{"id": "paper-v2-028", "query": "run static shift correction on line L18PLT"}
+{"id": "paper-v2-029", "query": "estimate AMA static-shift factors for L18PLT"}
+{"id": "paper-v2-030", "query": "correct galvanic static shift for L18PLT"}
+{"id": "paper-v2-031", "query": "run static shift correction on line L22PLT"}
+{"id": "paper-v2-032", "query": "estimate AMA static-shift factors for L22PLT"}
+{"id": "paper-v2-033", "query": "correct galvanic static shift for L22PLT"}
+{"id": "paper-v2-034", "query": "run static shift correction on line L26PLT"}
+{"id": "paper-v2-035", "query": "estimate AMA static-shift factors for L26PLT"}
+{"id": "paper-v2-036", "query": "correct galvanic static shift for L26PLT"}
+{"id": "paper-v2-037", "query": "run static shift correction on line L30PLT"}
+{"id": "paper-v2-038", "query": "estimate AMA static-shift factors for L30PLT"}
+{"id": "paper-v2-039", "query": "correct galvanic static shift for L30PLT"}
+{"id": "paper-v2-055", "query": "run phase tensor and dimensionality analysis on L18PLT"}
+{"id": "paper-v2-056", "query": "estimate geoelectric strike for L18PLT"}
+{"id": "paper-v2-057", "query": "compute skew and dimensionality classes for L18PLT"}
+{"id": "paper-v2-058", "query": "run phase tensor and dimensionality analysis on L22PLT"}
+{"id": "paper-v2-059", "query": "estimate geoelectric strike for L22PLT"}
+{"id": "paper-v2-060", "query": "compute skew and dimensionality classes for L22PLT"}
+{"id": "paper-v2-061", "query": "run phase tensor and dimensionality analysis on L26PLT"}
+{"id": "paper-v2-062", "query": "estimate geoelectric strike for L26PLT"}
+{"id": "paper-v2-063", "query": "compute skew and dimensionality classes for L26PLT"}
+{"id": "paper-v2-064", "query": "run phase tensor and dimensionality analysis on L30PLT"}
+{"id": "paper-v2-065", "query": "estimate geoelectric strike for L30PLT"}
+{"id": "paper-v2-066", "query": "compute skew and dimensionality classes for L30PLT"}
+{"id": "paper-v2-082", "query": "denoise the survey data for L18PLT"}
+{"id": "paper-v2-083", "query": "remove spikes and outliers from L18PLT"}
+{"id": "paper-v2-084", "query": "apply robust filtering before QC on L18PLT"}
+{"id": "paper-v2-085", "query": "denoise the survey data for L22PLT"}
+{"id": "paper-v2-086", "query": "remove spikes and outliers from L22PLT"}
+{"id": "paper-v2-087", "query": "apply robust filtering before QC on L22PLT"}
+{"id": "paper-v2-088", "query": "denoise the survey data for L26PLT"}
+{"id": "paper-v2-089", "query": "remove spikes and outliers from L26PLT"}
+{"id": "paper-v2-090", "query": "apply robust filtering before QC on L26PLT"}
+{"id": "paper-v2-091", "query": "denoise the survey data for L30PLT"}
+{"id": "paper-v2-092", "query": "remove spikes and outliers from L30PLT"}
+{"id": "paper-v2-093", "query": "apply robust filtering before QC on L30PLT"}
+{"id": "paper-v2-108", "query": "prepare Occam2D inversion files for L18PLT"}
+{"id": "paper-v2-109", "query": "build inversion inputs for L18PLT"}
+{"id": "paper-v2-110", "query": "prepare the profile for ModEM export"}
+{"id": "paper-v2-111", "query": "prepare Occam2D inversion files for L22PLT"}
+{"id": "paper-v2-112", "query": "build inversion inputs for L22PLT"}
+{"id": "paper-v2-113", "query": "prepare Occam2D inversion files for L26PLT"}
+{"id": "paper-v2-114", "query": "build inversion inputs for L26PLT"}
+{"id": "paper-v2-115", "query": "prepare Occam2D inversion files for L30PLT"}
+{"id": "paper-v2-116", "query": "build inversion inputs for L30PLT"}
+{"id": "paper-v2-131", "query": "run a 1-D AI inversion on L18PLT"}
+{"id": "paper-v2-132", "query": "train a five-layer MT neural inverter"}
+{"id": "paper-v2-133", "query": "predict a 1-D resistivity model for L18PLT"}
+{"id": "paper-v2-134", "query": "run a 1-D AI inversion on L22PLT"}
+{"id": "paper-v2-135", "query": "predict a 1-D resistivity model for L22PLT"}
+{"id": "paper-v2-136", "query": "run a 1-D AI inversion on L26PLT"}
+{"id": "paper-v2-137", "query": "predict a 1-D resistivity model for L26PLT"}
+{"id": "paper-v2-138", "query": "run a 1-D AI inversion on L30PLT"}
+{"id": "paper-v2-139", "query": "predict a 1-D resistivity model for L30PLT"}
+{"id": "paper-v2-152", "query": "run tipper analysis on L18PLT"}
+{"id": "paper-v2-153", "query": "compute induction arrows for L18PLT"}
+{"id": "paper-v2-154", "query": "analyse vertical magnetic transfer functions on L18PLT"}
+{"id": "paper-v2-155", "query": "run tipper analysis on L22PLT"}
+{"id": "paper-v2-156", "query": "compute induction arrows for L22PLT"}
+{"id": "paper-v2-157", "query": "analyse vertical magnetic transfer functions on L22PLT"}
+{"id": "paper-v2-158", "query": "run tipper analysis on L26PLT"}
+{"id": "paper-v2-159", "query": "compute induction arrows for L26PLT"}
+{"id": "paper-v2-160", "query": "analyse vertical magnetic transfer functions on L26PLT"}
+{"id": "paper-v2-161", "query": "run tipper analysis on L30PLT"}
+{"id": "paper-v2-162", "query": "compute induction arrows for L30PLT"}
+{"id": "paper-v2-163", "query": "analyse vertical magnetic transfer functions on L30PLT"}
+{"id": "paper-v2-178", "query": "run depth sensitivity analysis on L18PLT"}
+{"id": "paper-v2-179", "query": "estimate depth of investigation for L18PLT"}
+{"id": "paper-v2-180", "query": "compute Bostick-style sensitivity for L18PLT"}
+{"id": "paper-v2-181", "query": "run depth sensitivity analysis on L22PLT"}
+{"id": "paper-v2-182", "query": "estimate depth of investigation for L22PLT"}
+{"id": "paper-v2-183", "query": "compute Bostick-style sensitivity for L22PLT"}
+{"id": "paper-v2-184", "query": "run depth sensitivity analysis on L26PLT"}
+{"id": "paper-v2-185", "query": "estimate depth of investigation for L26PLT"}
+{"id": "paper-v2-186", "query": "compute Bostick-style sensitivity for L26PLT"}
+{"id": "paper-v2-187", "query": "run depth sensitivity analysis on L30PLT"}
+{"id": "paper-v2-188", "query": "estimate depth of investigation for L30PLT"}
+{"id": "paper-v2-189", "query": "compute Bostick-style sensitivity for L30PLT"}

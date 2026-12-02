@@ -1,0 +1,30 @@
+{"id": "E2-001", "query": "Count the total number of measurement points on the measurement line that have been imported into the assistant"}
+{"id": "E2-005", "query": "Please calculate the spacing between each measuring point of L26PLT for me"}
+{"id": "E2-009", "query": "What assistance can you provide for me in processing AMT data?"}
+{"id": "E2-013", "query": "What language should I use to ask questions, can I only use English?"}
+{"id": "E2-017", "query": "Check the data quality of L26PLT."}
+{"id": "E2-021", "query": "Compare the L26PLT line with the L22PLT line."}
+{"id": "E2-025", "query": "Run again with the same set of parameters as last time."}
+{"id": "E2-029", "query": "How to choose the frequency band? Should I keep both 10 Hz and 10 kHz?"}
+{"id": "E2-033", "query": "When there is a significant difference in the results of one-dimensional and two-dimensional inversion, which one should be used as the standard?"}
+{"id": "E2-037", "query": "How to reduce the impact of field source effects\uff1f"}
+{"id": "E2-041", "query": "What 3D inversion tools can you use?"}
+{"id": "E2-045", "query": "Should I use TE inversion mode or TM inversion mode for the L22PLT line\uff1f"}
+{"id": "E2-049", "query": "Write a script that can rotate tensors to their orientation and export them as a new EDI."}
+{"id": "E2-053", "query": "Write a script to perform AI inversion on the 2D profile of L26PLT line and save the model as npz."}
+{"id": "E2-057", "query": "Write a script to run QC in batches and save the frac_ok of each station on the selected testing line as a table."}
+{"id": "E2-061", "query": "Write a script to complete the processing of L26PLT line data (QC, static-shift, rotation, phase-tensor analysis, inversion) and generate a processing report."}
+{"id": "E2-065", "query": "Write a script to resample the measurement points of L26PLT at a spacing of 50 meters and output a new coordinate table."}
+{"id": "E2-069", "query": "Calculate the phase tensor of each measurement point in L26PLT and provide skew and 3D judgment."}
+{"id": "E2-073", "query": "First, denoise the L22PLT data before proceeding with other tasks"}
+{"id": "E2-077", "query": "Perform one-dimensional AI inversion on L22PLT and output the layered model and fitting error for each measurement point."}
+{"id": "E2-081", "query": "Before performing 2D inversion on L30PLT, forcibly symmetrize the off-diagonal components."}
+{"id": "E2-085", "query": "The frequency points are too dense. Dilute L30PLT at logarithmic intervals to 8 points per decade and then invert."}
+{"id": "E2-089", "query": "Remove frequency points with low confidence in the L34PLT line and do not participate in inversion."}
+{"id": "E2-093", "query": "Compare the one-dimensional and two-dimensional inversion results of L26PLT together to see the differences."}
+{"id": "E2-097", "query": "Please judge the fitting effect based on the Occam2D inversion results of L26PLT."}
+{"id": "E2-101", "query": "Export the results of 3D inversion as CSV."}
+{"id": "E2-105", "query": "Generate a comparison table by comparing the results of AI inversion and direct inversion."}
+{"id": "E2-109", "query": "Draw the phase tensor ellipsoids of the five lines in blocks according to the measurement lines."}
+{"id": "E2-113", "query": "Draw the Bostick depth profile of L26PLT."}
+{"id": "E2-117", "query": "Draw the lines of L22PLT without static displacement correction and those with five different corrections together for comparison."}

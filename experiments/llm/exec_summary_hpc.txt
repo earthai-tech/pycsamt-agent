@@ -1,0 +1,13 @@
+1800 executed scripts
+model             cond  n    uses_pycsamt  runs(any)  functional [95% CI]    failing pycsamt: API / signature / other
+gemma3:12b        B0   200        0.28       0.14    0.04 [0.00,0.10]      26 / 0 / 2
+gemma3:12b        B1   200        0.58       0.07    0.02 [0.00,0.04]      84 / 3 / 17
+gemma3:12b        B5   200        1.00       0.33    0.20 [0.10,0.30]      74 / 17 / 44
+llama3.1:8b       B0   200        0.00       0.00    0.00 [0.00,0.00]      0 / 0 / 0
+llama3.1:8b       B1   200        0.29       0.00    0.00 [0.00,0.00]      58 / 0 / 1
+llama3.1:8b       B5   200        0.87       0.01    0.01 [0.00,0.03]      115 / 36 / 21
+qwen2.5-coder:7b  B0   200        0.08       0.00    0.00 [0.00,0.00]      16 / 0 / 0
+qwen2.5-coder:7b  B1   200        0.43       0.01    0.01 [0.00,0.01]      86 / 0 / 0
+qwen2.5-coder:7b  B5   200        0.91       0.08    0.07 [0.01,0.15]      88 / 23 / 54
+
+outcome mix (pyCSAMT scripts): [('ModuleNotFoundError', 197), ('ImportError', 196), ('AttributeError', 154), ('ok', 125), ('TypeError', 79), ('NameError', 44), ('FileNotFoundError', 30), ('ValueError', 20), ('IndexError', 15), ('KeyError', 12)]

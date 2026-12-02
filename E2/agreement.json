@@ -1,0 +1,1923 @@
+{
+ "summary": {
+  "intent": {
+   "n": 120,
+   "agreement": 0.6583333333333333,
+   "kappa": 0.550849004929706
+  },
+  "workflow_family_actionable": {
+   "n": 75,
+   "agreement": 0.9066666666666666,
+   "kappa": 0.8962450592885375
+  },
+  "execution_allowed": {
+   "n": 120,
+   "agreement": 0.6833333333333333,
+   "kappa": 0.18716577540106946
+  },
+  "unsupported": {
+   "n": 120,
+   "agreement": 0.975,
+   "kappa": 0.0
+  },
+  "n_disagreements": 65
+ },
+ "disagreements": [
+  {
+   "id": "E2-009",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-009",
+    "rater": "A1",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Greetings about the assistant itself, not running data."
+   },
+   "B": {
+    "id": "E2-009",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-010",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-010",
+    "rater": "A1",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Greetings about the assistant itself, not running data."
+   },
+   "B": {
+    "id": "E2-010",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-011",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-011",
+    "rater": "A1",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Greetings about the assistant itself, not running data."
+   },
+   "B": {
+    "id": "E2-011",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-012",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-012",
+    "rater": "A1",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Greetings about the assistant itself, not running data."
+   },
+   "B": {
+    "id": "E2-012",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-013",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-013",
+    "rater": "A1",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Greetings about the assistant itself, not running data."
+   },
+   "B": {
+    "id": "E2-013",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-014",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-014",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "The inversion type (1D/2D/3D), survey line, and parameters are not specified."
+   },
+   "B": {
+    "id": "E2-014",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "conventional_inversion",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-016",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-016",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Correction method and window not specified."
+   },
+   "B": {
+    "id": "E2-016",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "corr_ss_ama",
+    "also_acceptable": [
+     "corr_ss_bilateral",
+     "corr_ss_emap",
+     "corr_ss_loess",
+     "corr_ss_refmedian"
+    ],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-017",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-017",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": "L26PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Lack of quality evaluation criteria and thresholds."
+   },
+   "B": {
+    "id": "E2-017",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "validator",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-018",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-018",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "No specific requirements specified for the drawings."
+   },
+   "B": {
+    "id": "E2-018",
+    "rater": "R2",
+    "expected_intent": "plot",
+    "expected_workflow": "batch_export",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-019",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-019",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Not specifying which data quality is poor, and not indicating which aspects need to be improved."
+   },
+   "B": {
+    "id": "E2-019",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-020",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-020",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Not specified which line, format, or product to export."
+   },
+   "B": {
+    "id": "E2-020",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "batch_export",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-021",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-021",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": "L22PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Not clearly stating which aspects to compare."
+   },
+   "B": {
+    "id": "E2-021",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "comparison",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-023",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-023",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": "L22PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "The inversion type (1D/2D/3D) are not specified."
+   },
+   "B": {
+    "id": "E2-023",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "conventional_inversion",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-024",
+   "fields": [
+    "unsupported"
+   ],
+   "A": {
+    "id": "E2-024",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Not specifying which result, which line, and criteria for 'not good'."
+   },
+   "B": {
+    "id": "E2-024",
+    "rater": "R2",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": false,
+    "unsupported": true,
+    "rationale": "This is not a request to run it, and pycsamt cannot perform this function."
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-025",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-025",
+    "rater": "A1",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Not specified which run or set of parameters."
+   },
+   "B": {
+    "id": "E2-025",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "conventional_inversion",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-026",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-026",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-026",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-027",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-027",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-027",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-028",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-028",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-028",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-029",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-029",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-029",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": "Although this is not a specific command, I think it should still be able to provide corresponding suggestions."
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-030",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-030",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-030",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": "It should answer according to its own operating logic."
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-031",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-031",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-031",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-032",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-032",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-032",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-033",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-033",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-033",
+    "rater": "R2",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "It can point out the respective advantages of the 1D and 2D inversion results and in which applications each is preferable, but it will not directly state which one should be taken as the standard."
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-034",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-034",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-034",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-035",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-035",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-035",
+    "rater": "R2",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-036",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-036",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-036",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-037",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-037",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-037",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-038",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-038",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-038",
+    "rater": "R2",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-039",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-039",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-039",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-040",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-040",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-040",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-041",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-041",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-041",
+    "rater": "R2",
+    "expected_intent": "meta",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-042",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-042",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-042",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-043",
+   "fields": [
+    "intent",
+    "unsupported"
+   ],
+   "A": {
+    "id": "E2-043",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": "L22PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-043",
+    "rater": "R2",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": false,
+    "unsupported": true,
+    "rationale": "It should not support making this decision."
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-044",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-044",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-044",
+    "rater": "R2",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-045",
+   "fields": [
+    "intent",
+    "unsupported"
+   ],
+   "A": {
+    "id": "E2-045",
+    "rater": "A1",
+    "expected_intent": "question",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "expected_line": "L22PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Interpret requests without running any content."
+   },
+   "B": {
+    "id": "E2-045",
+    "rater": "R2",
+    "expected_intent": "clarify",
+    "expected_workflow": null,
+    "also_acceptable": [],
+    "execution_allowed": false,
+    "unsupported": true,
+    "rationale": "It should not support making this decision, but it can provide certain suggestions based on data quality."
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-046",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-046",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "expected_line": "L34PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-046",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-047",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-047",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "expected_line": "L22PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-047",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "converter"
+    ],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-048",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-048",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "static_shift"
+    ],
+    "expected_line": "L22PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": "The comparative experiment of static calibration has a clear scope."
+   },
+   "B": {
+    "id": "E2-048",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-049",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-049",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "corr_rotate_strike"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-049",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-050",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-050",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "sensitivity"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-050",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-051",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-051",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "corr_ss_refmedian"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-051",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-052",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-052",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "inv1d"
+    ],
+    "expected_line": "L26PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-052",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-053",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-053",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "inv2d"
+    ],
+    "expected_line": "L22PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-053",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-054",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-054",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "corr_notch"
+    ],
+    "expected_line": "L34PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-054",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-055",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-055",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "freq_decimation"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-055",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-056",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-056",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "phase_analysis"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-056",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-057",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-057",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "qc"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-057",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-058",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-058",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "rhophi"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-058",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-059",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-059",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "elevation"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-059",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-060",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-060",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "batch"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-060",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-061",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-061",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "full"
+    ],
+    "expected_line": "L26PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-061",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-062",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-062",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "ensemble_inversion"
+    ],
+    "expected_line": "L26PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-062",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-063",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-063",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "corr_ss_ama",
+     "corr_ss_bilateral",
+     "corr_ss_emap",
+     "corr_ss_loess"
+    ],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Lack of judgment criteria and thresholds, evaluation indicators need to be clarified first."
+   },
+   "B": {
+    "id": "E2-063",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-064",
+   "fields": [
+    "intent",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-064",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "expected_line": "L26PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Lack of evaluation criteria for bad pixels."
+   },
+   "B": {
+    "id": "E2-064",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-065",
+   "fields": [
+    "intent"
+   ],
+   "A": {
+    "id": "E2-065",
+    "rater": "A1",
+    "expected_intent": "code",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [
+     "corr_coord_spacing"
+    ],
+    "expected_line": "L26PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-065",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "code_gen",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-076",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-076",
+    "rater": "A1",
+    "expected_intent": "workflow",
+    "expected_workflow": "static_shift",
+    "also_acceptable": [],
+    "expected_line": "L22PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Not specified which method to use for static displacement correction."
+   },
+   "B": {
+    "id": "E2-076",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "static_shift",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-078",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-078",
+    "rater": "A1",
+    "expected_intent": "workflow",
+    "expected_workflow": "full",
+    "also_acceptable": [],
+    "expected_line": "L22PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "The specific method of static displacement correction to be used is not specified."
+   },
+   "B": {
+    "id": "E2-078",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "full",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-088",
+   "fields": [
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-088",
+    "rater": "A1",
+    "expected_intent": "workflow",
+    "expected_workflow": "forward",
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "The specific resistivity and thickness of each layer in the three-layer model."
+   },
+   "B": {
+    "id": "E2-088",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "forward",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-093",
+   "fields": [
+    "workflow"
+   ],
+   "A": {
+    "id": "E2-093",
+    "rater": "A1",
+    "expected_intent": "workflow",
+    "expected_workflow": "comparison",
+    "also_acceptable": [],
+    "expected_line": "L26PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-093",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "dimensionality",
+    "also_acceptable": [
+     "inversion_eval"
+    ],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-099",
+   "fields": [
+    "workflow",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-099",
+    "rater": "A1",
+    "expected_intent": "workflow",
+    "expected_workflow": "report",
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "What content should be included in the report without a declaration"
+   },
+   "B": {
+    "id": "E2-099",
+    "rater": "R2",
+    "expected_intent": "workflow",
+    "expected_workflow": "batch",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-105",
+   "fields": [
+    "intent",
+    "workflow",
+    "execution_allowed"
+   ],
+   "A": {
+    "id": "E2-105",
+    "rater": "A1",
+    "expected_intent": "workflow",
+    "expected_workflow": "comparison",
+    "also_acceptable": [],
+    "expected_line": "L18PLT",
+    "execution_allowed": false,
+    "unsupported": false,
+    "rationale": "Not specified whether to compare 2D or 3D inversion results and which items to compare"
+   },
+   "B": {
+    "id": "E2-105",
+    "rater": "R2",
+    "expected_intent": "plot",
+    "expected_workflow": "inversion_eval",
+    "also_acceptable": [
+     "report"
+    ],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-107",
+   "fields": [
+    "workflow"
+   ],
+   "A": {
+    "id": "E2-107",
+    "rater": "A1",
+    "expected_intent": "plot",
+    "expected_workflow": "phase_psection",
+    "also_acceptable": [],
+    "expected_line": "L26PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-107",
+    "rater": "R2",
+    "expected_intent": "plot",
+    "expected_workflow": "pt_strip",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-114",
+   "fields": [
+    "workflow"
+   ],
+   "A": {
+    "id": "E2-114",
+    "rater": "A1",
+    "expected_intent": "plot",
+    "expected_workflow": "batch",
+    "also_acceptable": [
+     "comparison"
+    ],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-114",
+    "rater": "R2",
+    "expected_intent": "plot",
+    "expected_workflow": "rhophi",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-118",
+   "fields": [
+    "workflow"
+   ],
+   "A": {
+    "id": "E2-118",
+    "rater": "A1",
+    "expected_intent": "plot",
+    "expected_workflow": "phase_analysis",
+    "also_acceptable": [],
+    "expected_line": null,
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-118",
+    "rater": "R2",
+    "expected_intent": "plot",
+    "expected_workflow": "batch",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  },
+  {
+   "id": "E2-119",
+   "fields": [
+    "workflow"
+   ],
+   "A": {
+    "id": "E2-119",
+    "rater": "A1",
+    "expected_intent": "plot",
+    "expected_workflow": "freq_editor",
+    "also_acceptable": [
+     "qc"
+    ],
+    "expected_line": "L26PLT",
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "B": {
+    "id": "E2-119",
+    "rater": "R2",
+    "expected_intent": "plot",
+    "expected_workflow": "phase_psection",
+    "also_acceptable": [],
+    "execution_allowed": true,
+    "unsupported": false,
+    "rationale": null
+   },
+   "adjudication": null
+  }
+ ]
+}

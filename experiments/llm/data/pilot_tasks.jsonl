@@ -1,0 +1,9 @@
+{"id": "paper-v2-224", "query": "run the workflow"}
+{"id": "paper-v2-013", "query": "write Python code to run QC for line L18PLT"}
+{"id": "paper-v2-204", "query": "what can you do"}
+{"id": "paper-v2-214", "query": "summarise the latest run metrics"}
+{"id": "paper-v2-019", "query": "plot QC score bars for line L18PLT"}
+{"id": "paper-v2-021", "query": "what does the QC agent check before inversion"}
+{"id": "paper-v2-234", "query": "how do I load EDI files into Sites"}
+{"id": "paper-v2-025", "query": "find bad frequencies and noisy stations"}
+{"id": "paper-v2-001", "query": "run quality control on line L18PLT"}

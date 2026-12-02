@@ -1,0 +1,63 @@
+{
+  "title": "pyCSAMT-Agent: experiment and figure code for the Computers & Geosciences paper",
+  "upload_type": "software",
+  "description": "<p>Experiment, analysis and figure code for the paper <em>pyCSAMT-Agent: A Code-Aware Retrieval-Augmented Framework for Reproducible Electromagnetic Processing and Inversion</em> (submitted to Computers &amp; Geosciences).</p><p>pyCSAMT-Agent turns a geophysical request into a typed plan that is validated, cross-checked and, when needed, approved before any numerical code runs, and records every step so that a run can be replayed. The agent is part of pyCSAMT 2.6.5 (10.5281/zenodo.24493348). This record holds the language-model experiment harness, the scoring, validation-gate and paired-statistics scripts, the independent request set with its labels, the retrieval evaluation, the cross-platform replay records, the field-case and figure scripts, and the cluster job scripts. An offline quick test (<code>python quick_test.py</code>) re-scores the stored records, checks them against the evaluation data record (10.5281/zenodo.24577789) and re-runs the deterministic router of pyCSAMT 2.6.5 on the 120 independent requests.</p><p>The Baohuashan AMT field data are not included; they are available from the corresponding author of the paper on reasonable request.</p>",
+  "creators": [
+    {
+      "name": "Kouadio, Kouao Laurent",
+      "affiliation": "Institut National Polytechnique Félix Houphouët-Boigny (INP-HB), Yamoussoukro, Côte d'Ivoire",
+      "orcid": "0000-0001-7259-7254"
+    },
+    {
+      "name": "Xiang, Yuan",
+      "affiliation": "Central South University, Changsha, China"
+    },
+    {
+      "name": "Shao, Kui",
+      "affiliation": "Guangdong Provincial Institute of Geophysical Exploration, Guangzhou, China"
+    },
+    {
+      "name": "Liu, Wenxiang",
+      "affiliation": "Central South University, Changsha, China",
+      "orcid": "0009-0000-5420-9924"
+    },
+    {
+      "name": "Liu, Rong",
+      "affiliation": "Central South University, Changsha, China",
+      "orcid": "0000-0003-2937-4658"
+    }
+  ],
+  "license": "LGPL-3.0-or-later",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "magnetotellurics",
+    "audio-magnetotellurics",
+    "large language models",
+    "retrieval-augmented generation",
+    "reproducibility",
+    "provenance",
+    "geophysical inversion",
+    "pyCSAMT"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24493348",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24577789",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/earthai-tech/pycsamt",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

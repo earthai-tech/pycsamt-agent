@@ -1,0 +1,10 @@
+{"id": "paper-v2-139", "query": "predict a 1-D resistivity model for L30PLT"}
+{"id": "paper-v2-003", "query": "build a QC report for L18PLT"}
+{"id": "paper-v2-132", "query": "train a five-layer MT neural inverter"}
+{"id": "paper-v2-071", "query": "generate code for dimensionality analysis on L26PLT"}
+{"id": "paper-v2-120", "query": "generate a pre-inversion export script for L22PLT"}
+{"id": "paper-v2-023", "query": "what information is stored in the QC report"}
+{"id": "paper-v2-025", "query": "find bad frequencies and noisy stations"}
+{"id": "paper-v2-231", "query": "prepare files"}
+{"id": "paper-v2-145", "query": "plot AI inversion model curves for L22PLT"}
+{"id": "paper-v2-220", "query": "summarise model misfit values"}

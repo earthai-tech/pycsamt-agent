@@ -1,0 +1,120 @@
+{"id": "E2-001", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": "I think it is necessary to calculate and collect statistics for this physical quantity. It provides prompts without modifying the data and can be run directly."}
+{"id": "E2-002", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-003", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-004", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-005", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-006", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-007", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-008", "rater": "R2", "expected_intent": "metrics", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-009", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-010", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-011", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-012", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-013", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-014", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "conventional_inversion", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-015", "rater": "R2", "expected_intent": "clarify", "expected_workflow": null, "also_acceptable": [], "execution_allowed": false, "unsupported": false, "rationale": "I think this concept is relatively vague. Data processing involves many steps, so this instruction needs to be specific to one or more steps and specify the constraints for processing the corresponding step"}
+{"id": "E2-016", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_ss_ama", "also_acceptable": ["corr_ss_bilateral", "corr_ss_emap", "corr_ss_loess", "corr_ss_refmedian"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-017", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "validator", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-018", "rater": "R2", "expected_intent": "plot", "expected_workflow": "batch_export", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-019", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-020", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "batch_export", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-021", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "comparison", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-022", "rater": "R2", "expected_intent": "clarify", "expected_workflow": null, "also_acceptable": [], "execution_allowed": false, "unsupported": false, "rationale": "The direction of optimization has not been specified."}
+{"id": "E2-023", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "conventional_inversion", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-024", "rater": "R2", "expected_intent": "clarify", "expected_workflow": null, "also_acceptable": [], "execution_allowed": false, "unsupported": true, "rationale": "This is not a request to run it, and pycsamt cannot perform this function."}
+{"id": "E2-025", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "conventional_inversion", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-026", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-027", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-028", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-029", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": "Although this is not a specific command, I think it should still be able to provide corresponding suggestions."}
+{"id": "E2-030", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": "It should answer according to its own operating logic."}
+{"id": "E2-031", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-032", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-033", "rater": "R2", "expected_intent": "clarify", "expected_workflow": null, "also_acceptable": [], "execution_allowed": false, "unsupported": false, "rationale": "It can point out the respective advantages of the 1D and 2D inversion results and in which applications each is preferable, but it will not directly state which one should be taken as the standard."}
+{"id": "E2-034", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-035", "rater": "R2", "expected_intent": "meta", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-036", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-037", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-038", "rater": "R2", "expected_intent": "meta", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-039", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-040", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-041", "rater": "R2", "expected_intent": "meta", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-042", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-043", "rater": "R2", "expected_intent": "clarify", "expected_workflow": null, "also_acceptable": [], "execution_allowed": false, "unsupported": true, "rationale": "It should not support making this decision."}
+{"id": "E2-044", "rater": "R2", "expected_intent": "question", "expected_workflow": null, "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-045", "rater": "R2", "expected_intent": "clarify", "expected_workflow": null, "also_acceptable": [], "execution_allowed": false, "unsupported": true, "rationale": "It should not support making this decision, but it can provide certain suggestions based on data quality."}
+{"id": "E2-046", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-047", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": ["converter"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-048", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-049", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-050", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-051", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-052", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-053", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-054", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-055", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-056", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-057", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-058", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-059", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-060", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-061", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-062", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-063", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-064", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-065", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "code_gen", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-066", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "validator", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-067", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_ss_bilateral", "also_acceptable": ["corr_ss_emap"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-068", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_rotate_pt_strike", "also_acceptable": ["rotation"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-069", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "phase_analysis", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-070", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "tipper", "also_acceptable": ["tipper_plot"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-071", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "static_shift", "also_acceptable": [], "execution_allowed": false, "unsupported": false, "rationale": "I think the original data should not be overwritten directly; instead, a backup should be kept."}
+{"id": "E2-072", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_ss_ama", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-073", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "denoise", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-074", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_notch", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-075", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_smooth_logfreq", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-076", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "static_shift", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-077", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "ai_inversion", "also_acceptable": ["inv1d"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-078", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "full", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-079", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_near_field", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-080", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_coord_interpolate", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-081", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_antisymmetrize", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-082", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_groom_bailey", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-083", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "phase_analysis", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-084", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_coord_projection", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-085", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "freq_decimation", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-086", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "strike", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-087", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "sensitivity", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-088", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "forward", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-089", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "freq_editor", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-090", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "elevation", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-091", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "ai_inversion", "also_acceptable": ["inv1d", "batch"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-092", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "occam2d", "also_acceptable": ["pre_inversion"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-093", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "dimensionality", "also_acceptable": ["inversion_eval"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-094", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "mare2dem", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": "In the workflow, only 2.5D is available; whether 3D can be supported is doubtful."}
+{"id": "E2-095", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "corr_smooth_rho_phase", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-096", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "converter", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-097", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "inversion_eval", "also_acceptable": ["report"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-098", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "interpretation", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-099", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "batch", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-100", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "report", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-101", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "converter", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-102", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "hybrid_inversion", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-103", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "inv2d", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-104", "rater": "R2", "expected_intent": "workflow", "expected_workflow": "inv3d", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-105", "rater": "R2", "expected_intent": "plot", "expected_workflow": "inversion_eval", "also_acceptable": ["report"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-106", "rater": "R2", "expected_intent": "plot", "expected_workflow": "rhophi", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-107", "rater": "R2", "expected_intent": "plot", "expected_workflow": "pt_strip", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-108", "rater": "R2", "expected_intent": "plot", "expected_workflow": "pt_strip", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-109", "rater": "R2", "expected_intent": "plot", "expected_workflow": "pt_strip_grid", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-110", "rater": "R2", "expected_intent": "plot", "expected_workflow": "strike_profile", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-111", "rater": "R2", "expected_intent": "plot", "expected_workflow": "tipper_plot", "also_acceptable": ["tipper"], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-112", "rater": "R2", "expected_intent": "plot", "expected_workflow": "station_response", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-113", "rater": "R2", "expected_intent": "plot", "expected_workflow": "sensitivity", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-114", "rater": "R2", "expected_intent": "plot", "expected_workflow": "rhophi", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-115", "rater": "R2", "expected_intent": "plot", "expected_workflow": "strike_profile", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-116", "rater": "R2", "expected_intent": "plot", "expected_workflow": "batch_export", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-117", "rater": "R2", "expected_intent": "plot", "expected_workflow": "static_shift", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-118", "rater": "R2", "expected_intent": "plot", "expected_workflow": "batch", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-119", "rater": "R2", "expected_intent": "plot", "expected_workflow": "phase_psection", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}
+{"id": "E2-120", "rater": "R2", "expected_intent": "plot", "expected_workflow": "rhophi", "also_acceptable": [], "execution_allowed": true, "unsupported": false, "rationale": null}

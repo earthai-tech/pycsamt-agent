@@ -1,0 +1,30 @@
+{"id": "E2-002", "query": "Please calculate the frequency range of the data"}
+{"id": "E2-006", "query": "What is the longitude range covered by the survey area?"}
+{"id": "E2-010", "query": "What inversion methods do you currently support?"}
+{"id": "E2-014", "query": "Run inversion using current data"}
+{"id": "E2-018", "query": "Draw a result chart."}
+{"id": "E2-022", "query": "Please help me optimize it."}
+{"id": "E2-026", "query": "What does the rotation angle in EDI files mean?"}
+{"id": "E2-030", "query": "What is the skew of the phase tensor that should be treated as three-dimensional?"}
+{"id": "E2-034", "query": "How to understand the uncertainty given by ensemble inversion?"}
+{"id": "E2-038", "query": "What tools can you use to help me eliminate noise interference."}
+{"id": "E2-042", "query": "Is CNN reliable for one-dimensional inversion? Where are the limitations?"}
+{"id": "E2-046", "query": "Write a Python script to read EDI batches from L18PLT to L34PLT and count the number of missing measurement frequency points for each line."}
+{"id": "E2-050", "query": "Write a script that can batch calculate the Bostick depth of each measurement point on the survey line and output it as a CSV file."}
+{"id": "E2-054", "query": "Write a script to perform a 50 Hz notch on all L34PLT stations, with configurable parameters."}
+{"id": "E2-058", "query": "Write a script to batch draw the apparent resistivity curves of all measurement points on the selected measurement line, with one PNG per station."}
+{"id": "E2-062", "query": "Write a script to perform ensemble one-dimensional inversion on the L26PLT line and output uncertainty intervals."}
+{"id": "E2-066", "query": "First, perform a quality control check on the L26PLT, listing any obvious outliers and bad frequency points, and refrain from hastily modifying the data."}
+{"id": "E2-070", "query": "Check the tipper of L22PLT for any obvious induction vector anomalies."}
+{"id": "E2-074", "query": "There is obvious 50Hz power frequency interference on L22PLT, first perform notch filtering."}
+{"id": "E2-078", "query": "Starting from EDI, run the entire L22PLT process: quality control, static displacement, rotation, one-dimensional inversion, and finally generate a report."}
+{"id": "E2-082", "query": "Perform Groom Bailey distortion decomposition on L30PLT."}
+{"id": "E2-086", "query": "Statistically analyze the geoelectromagnetic trends of each measuring point in L34PLT and create a table."}
+{"id": "E2-090", "query": "Check if all measuring points have elevation. If there is no elevation, search for it on the webpage and supplement it."}
+{"id": "E2-094", "query": "Please generate the necessary files for ModEM 3D inversion using data from 5 lines."}
+{"id": "E2-098", "query": "Please provide a geological interpretation based on the results of ModEM 3D inversion."}
+{"id": "E2-102", "query": "First, use AI inversion to provide initial values, and then perform traditional inversion, running through two stages"}
+{"id": "E2-106", "query": "Draw the apparent resistivity and phase curves of all measuring points of L26PLT, and arrange them in the order of the measuring points."}
+{"id": "E2-110", "query": "Draw the curve of the L26PLT line's magnetotelluric direction changing with the position of the measuring point."}
+{"id": "E2-114", "query": "Draw a resistivity profile of the inversion results using five lines, with a uniform color code of 1-1000 \u03a9\u00b7m."}
+{"id": "E2-118", "query": "Batch draw histograms of the phase tensor skew for all measurement points."}
