@@ -7,7 +7,7 @@
 Reproducible Electromagnetic Processing and Inversion*<br>
 (submitted to *Computers & Geosciences*)
 
-[![pyCSAMT 2.6.5](https://img.shields.io/badge/pyCSAMT-2.6.5-blueviolet)](https://pypi.org/project/pycsamt/2.6.5/)
+[![pyCSAMT >=2.6.5](https://img.shields.io/badge/pyCSAMT-%E2%89%A52.6.5-blueviolet)](https://pypi.org/project/pycsamt/)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB)](https://www.python.org/)
 [![Code DOI](https://img.shields.io/badge/code%20DOI-10.5281%2Fzenodo.24493348-blue)](https://doi.org/10.5281/zenodo.24493348)
 [![Data DOI](https://img.shields.io/badge/data%20DOI-10.5281%2Fzenodo.24577789-blue)](https://doi.org/10.5281/zenodo.24577789)
@@ -71,17 +71,19 @@ git clone https://github.com/earthai-tech/pycsamt-agent.git
 cd pycsamt-agent
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt    # pycsamt==2.6.5 and numpy
+pip install -r requirements.txt    # pycsamt>=2.6.5 and numpy
 python quick_test.py               # offline, about a minute
 ```
 
-pyCSAMT 2.6.5 supports Python 3.9 and newer; Python 3.10 to 3.12 is
-recommended. The quick test is described in
+The code works with pyCSAMT 2.6.5 and newer. The paper used 2.6.5, which
+supports Python 3.9 and newer; from 2.6.6 pyCSAMT needs Python 3.10 or
+newer, and Python 3.10 to 3.12 is recommended. To reproduce the paper's
+environment exactly, install `pip install pycsamt==2.6.5`. The quick test is described in
 [How to run the test](#how-to-run-the-test).
 
 ## Examples
 
-The scripts in [`examples/`](examples) run offline with pyCSAMT 2.6.5 and
+The scripts in [`examples/`](examples) run offline with pyCSAMT 2.6.5 or newer and
 need no language model, API key or field data. Click an example to open
 it.
 
@@ -379,7 +381,7 @@ checks that:
 2. the statistics scripts, run again on the stored records, print exactly
    the stored output behind Tables 2 and 4 and the gate numbers on the
    independent requests;
-3. the offline router of the installed pyCSAMT 2.6.5 gives the archived
+3. the offline router of the installed pyCSAMT (2.6.5 or newer) gives the archived
    intent and workflow for all 120 independent requests.
 
 Expected output:

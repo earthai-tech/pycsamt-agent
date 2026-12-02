@@ -13,7 +13,7 @@ field data. It checks three things:
    stored records, and their output is compared with the stored output
    behind Tables 2 and 4 of the paper (blank lines
    and a byte-order mark are ignored).
-3. Routing with pyCSAMT 2.6.5: the deterministic offline router of the
+3. Routing with pyCSAMT (2.6.5 or newer): the deterministic offline router of the
    installed package classifies the 120 frozen independent requests, and
    the intent and workflow of every request are compared with the
    archived router rows (``experiments/llm/e2_router_rows.jsonl``).
@@ -156,14 +156,20 @@ def main() -> int:
     try:
         import pycsamt
     except ImportError:
-        print("pyCSAMT is not installed: pip install pycsamt==2.6.5")
+        print("pyCSAMT is not installed: pip install 'pycsamt>=2.6.5'")
         return 1
     where = Path(pycsamt.__file__).parent
     print(f"pyCSAMT {pycsamt.__version__} from {where}")
     print(f"Python {sys.version.split()[0]}")
+    release = tuple(int(x) for x in
+                    re.findall(r"\d+", pycsamt.__version__)[:3])
+    if release < (2, 6, 5):
+        print("pyCSAMT 2.6.5 or newer is needed: "
+              "pip install 'pycsamt>=2.6.5'")
+        return 1
     if not re.match(r"2\.6\.5$", pycsamt.__version__):
         print("note: the archived records were produced with pyCSAMT "
-              "2.6.5; other versions may route some requests "
+              "2.6.5; a newer version may route some requests "
               "differently")
     results = [check_integrity(), check_rescore(), check_router()]
     passed = all(results)

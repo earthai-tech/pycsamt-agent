@@ -1,2 +1,2 @@
-pycsamt==2.6.5
+pycsamt>=2.6.5
 numpy
