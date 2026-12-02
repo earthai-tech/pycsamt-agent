@@ -73,9 +73,40 @@ def check_integrity() -> bool:
     return not bad
 
 
+def _archived_files(folder: Path) -> dict[Path, bytes]:
+    """Bytes of the manifest files under ``folder``.
+
+    Some analysis scripts rewrite a stored summary as a side effect (for
+    example ``e1_paired.py`` writes ``paired_summary.json``, with the line
+    endings of the current platform). The archived bytes are restored after
+    re-scoring so that the integrity check still passes on the next run.
+    """
+    files = {}
+    for line in (ROOT / "MANIFEST_sha256.txt").read_text(
+            encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        path = ROOT / line.split("  ", 1)[1]
+        if folder in path.parents:
+            files[path] = path.read_bytes()
+    return files
+
+
 def check_rescore() -> bool:
     ok = True
     print("[2] re-scoring the stored records")
+    archived = _archived_files(LLM)
+    try:
+        ok = _rescore()
+    finally:
+        for path, data in archived.items():
+            if path.read_bytes() != data:
+                path.write_bytes(data)
+    return ok
+
+
+def _rescore() -> bool:
+    ok = True
     for script, args, stored, item in RESCORE:
         t0 = time.time()
         res = subprocess.run(
