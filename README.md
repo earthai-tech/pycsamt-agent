@@ -3,8 +3,7 @@
 # pyCSAMT-Agent
 
 **Experiment, analysis and figure code for the paper**<br>
-*Retrieval is not enough: validated workflow registries for reliable
-large language model agents in scientific software*
+*Retrieval is not enough for reliable LLM agents in scientific software*
 
 [![pyCSAMT >=2.6.5](https://img.shields.io/badge/pyCSAMT-%E2%89%A52.6.5-blueviolet)](https://pypi.org/project/pycsamt/)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.9-3776AB)](https://www.python.org/)

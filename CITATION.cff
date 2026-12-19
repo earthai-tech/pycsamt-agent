@@ -4,8 +4,7 @@ message: >-
   pyCSAMT 2.6.5 release and the evaluation data.
 title: >-
   pyCSAMT-Agent: experiment and figure code for the paper "Retrieval is
-  not enough: validated workflow registries for reliable large language
-  model agents in scientific software"
+  not enough for reliable LLM agents in scientific software"
 type: software
 authors:
   - family-names: Kouadio
